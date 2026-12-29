@@ -15,7 +15,8 @@ See your PC in 3D before you buy it.
 - 88 monitors, 134 keyboards and 179 mice that stand on the desk beside your PC, sorted by brand, or by Hz or size
 - Only shows parts that fit together, and says why when one does not
 - Dated South African prices, from all stores or from Evetech only
-- Custom cable colours and styles, and a link to share your PC
+- An RGB controller for the PC, keyboard and mouse: ready-made light shows, any colour, speed and brightness
+- Custom cable colours and styles, and a link to share your PC with its lights
 
 It is a static site: plain JavaScript and [three.js](https://threejs.org) (MIT licence, in `vendor/three`), with no build step. The 3D models were made in Blender.
 

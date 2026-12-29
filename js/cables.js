@@ -1,5 +1,5 @@
 // Cable styling: colours per wire, sleeving, light-up cables, combs and plug colour. Works on any model whose cables sit under a Cable_ node.
-import * as T from '../vendor/three/three.module.js';
+import * as T from '../vendor/three/three.module.js'; import { glsl } from './lights.js';
 export const COLOURS = [['black', 'Black', 0x0b0b0d], ['white', 'White', 0xe4e4e6], ['grey', 'Grey', 0x5c5f66], ['red', 'Red', 0xc3121c], ['orange', 'Orange', 0xe5630b], ['yellow', 'Yellow', 0xe6b800], ['green', 'Green', 0x14893b], ['teal', 'Teal', 0x0aa5a0], ['blue', 'Blue', 0x1550d0], ['purple', 'Purple', 0x6426c4], ['pink', 'Pink', 0xe85aa6], ['sand', 'Sand', 0xb08d62]];
 export const OPTIONS = { style: [['plain', 'Standard'], ['sleeved', 'Sleeved'], ['light', 'Light-up']], pattern: [['one', 'One colour'], ['stripes', 'Stripes'], ['half', 'Half and half'], ['middle', 'Centre band'], ['edges', 'Edge lines'], ['fade', 'Fade']], comb: [['none', 'None'], ['clear', 'Clear'], ['black', 'Black'], ['white', 'White']], plug: [['black', 'Black'], ['white', 'White']] };
 export const PLAIN = { style: 'plain', pattern: 'one', a: 'black', b: 'white', comb: 'none', plug: 'black' };
@@ -42,7 +42,7 @@ function study(o, own, toCase) {
 }
 const HOLD = { clear: [0xdfe6ee, .38], black: [0x0c0c0e, 1], white: [0xe2e2e4, 1] };
 export class Cables {
-  constructor(hue) { this.look = { ...PLAIN }; this.hue = hue; this.fades = new Set(); this.used = false; }
+  constructor(lights) { this.look = { ...PLAIN }; this.lights = lights; this.fades = new Set(); this.used = false; }
   // dresses the cables of one part. `toCase` turns a mesh's own points into the case's space
   dress(g, toCase, now) {
     if (!this.used && !pack(this.look)) return; this.used = true;
@@ -57,13 +57,13 @@ export class Cables {
     this.combs(o, S);
   }
   cloth(unit) {
-    const m = new T.MeshStandardMaterial({ name: 'CableBlack', vertexColors: true, roughness: .62 }), u = m.userData.u = { sleeve: { value: 0 }, lit: { value: 0 }, hue: this.hue, perMm: { value: unit } }; m.customProgramCacheKey = () => 'cable';
-    m.onBeforeCompile = s => { Object.assign(s.uniforms, u);
+    const m = new T.MeshStandardMaterial({ name: 'CableBlack', vertexColors: true, roughness: .62 }), u = m.userData.u = { sleeve: { value: 0 }, lit: { value: 0 }, perMm: { value: unit } }; m.customProgramCacheKey = () => 'cable';
+    m.onBeforeCompile = s => { Object.assign(s.uniforms, u); this.lights.hook(s, 'pc');
       s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vP; uniform float sleeve,lit,perMm;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvP=position*perMm; transformed+=normalize(normal)*(sleeve*.32+lit*.3)/perMm;');
-      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vP; uniform float sleeve,lit,hue;\nfloat weave(vec3 p){ return sin((p.x+p.y+p.z)*5.2)*sin((p.x-p.y+p.z*.6)*5.2); }\nvec3 spectrum(float h){ vec3 c=clamp(abs(fract(h+vec3(0.,.6667,.3333))*6.-3.)-1.,0.,1.); return c*c*(3.-2.*c); }')
+      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vP; uniform float sleeve,lit;\nfloat weave(vec3 p){ return sin((p.x+p.y+p.z)*5.2)*sin((p.x-p.y+p.z*.6)*5.2); }\n' + glsl('vec3 spec(float h){ vec3 c=clamp(abs(fract(h+vec3(0.,.6667,.3333))*6.-3.)-1.,0.,1.); return c*c*(3.-2.*c); }', 2))
         .replace('#include <color_fragment>', '#include <color_fragment>\nfloat fine=1.-smoothstep(.12,.55,length(fwidth(vP))); float knit=weave(vP)*fine*sleeve; diffuseColor.rgb*=1.+knit*.42;')
         .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\nroughnessFactor=mix(roughnessFactor,.88,sleeve);')
-        .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\ntotalEmissiveRadiance+=lit*(spectrum((vP.x+vP.y*.7+vP.z)*.009+hue*2.)*.95+.04);'); }; return m;
+        .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\ntotalEmissiveRadiance+=lit*(paint((vP.x+vP.y*.7+vP.z)*.009)*.95+.04);'); }; return m;
   }
   combs(o, S) {
     const h = HOLD[this.look.comb]; for (const c of S.combs) {

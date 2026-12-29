@@ -34,6 +34,7 @@
       <ul id="items"></ul>
     </section>
     <section id="cables" role="tabpanel" hidden></section>
+    <section id="rgb" role="tabpanel" hidden></section>
     <section id="mine" hidden></section>
     <section id="perf" role="tabpanel" hidden></section>
     <section id="help" aria-label="Helper" hidden></section>
@@ -58,6 +59,8 @@
 <div id="glow" aria-hidden="true"></div>
 <button id="theme" aria-label="Switch to light mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 <button id="helper" aria-expanded="false" aria-controls="help"><i aria-hidden="true">?</i><span>Need help?</span></button>
+<button id="wipe" aria-label="Delete everything and start over" title="Delete everything" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg></button>
+<dialog id="sure" aria-labelledby="sureh"><h2 id="sureh">Delete everything?</h2><p></p><button id="keep">Keep my PC</button><button id="gone">Yes, delete everything</button></dialog>
 <p id="tell" role="status"></p>
 <div id="load"><b id="logo">dreamPC</b><p>Setting up the table</p><div id="bar"><i></i></div></div>
 <noscript>This page needs JavaScript to show the 3D view.</noscript>

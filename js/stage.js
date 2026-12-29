@@ -5,6 +5,7 @@ import { GLTFLoader } from '../vendor/three/addons/loaders/GLTFLoader.js';
 import { backdrop, studio, Table, LITE } from './void.js';
 import { Orbit } from './orbit.js';
 import { Cables, COLOURS } from './cables.js';
+import { Lights, glsl, VIVID, SOFT } from './lights.js';
 import { drives, kindOf, sata, mounts, plugs, port, dataPath, powerPath, cross, FACE } from './bays.js';
 import { strip, SHAPE } from './leads.js';
 import { Airflow } from './airflow.js';
@@ -55,7 +56,7 @@ export class Stage {
     light(0xffdcf6, .8, 1.5, .8, -1.4); light(0xdcf6ff, .9, -1.1, .8, -1.2);     // pink and cyan from behind, to trace the edges
     this.brush = noise(512, 512, x => { x.fillStyle = '#999'; x.fillRect(0, 0, 512, 512); for (let i = 0; i < 5200; i++) { const v = 90 + Math.random() * 130 | 0; x.fillStyle = `rgba(${v},${v},${v},.35)`; const a = Math.random() * 512, w = 60 + Math.random() * 240, y = Math.random() * 512; x.fillRect(a, y, w, 1); x.fillRect(a - 512, y, w, 1); } });
     this.grain = noise(256, 256, x => { const d = x.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { d.data[i] = d.data[i + 1] = d.data[i + 2] = 110 + Math.random() * 60; d.data[i + 3] = 255; } x.putImageData(d, 0, 0); }); this.grain.repeat.set(5, 5);
-    this.hue = { value: 0 }; this.cables = new Cables(this.hue);
+    this.lights = new Lights(); this.cables = new Cables(this.lights);
     this.orb = new Orbit(this.cv, { ...this.world(VIEWS.side), yaw: .9, dist: 1.9, pmin: -.04, pmax: 1.35, min: .16, max: 1.9 }); this.hands = new Hands(this); this.blown = {}; this.puffs = [];
     addEventListener('resize', () => this.size()); this.size(); let last = performance.now(); R.setAnimationLoop(t => { const dt = Math.min(.05, (t - last) / 1000); last = t; this.step(dt); });
   }
@@ -124,8 +125,8 @@ export class Stage {
       if (/^Sand/.test(n)) { m.color.multiplyScalar(.5); m.metalness = .35; }     // the table lights are strong, so the sand colour starts darker
       if (n === 'Backplate') { m.roughnessMap = m.bumpMap = this.brush; m.bumpScale = .8; m.roughness = .8; m.metalness = .55; m.color.setRGB(.055, .056, .060); }
       if (n === 'Fin') { m.metalness = .55; m.color.setRGB(.55, .55, .56); } if (/^(Shroud|Frame|Heatsink|SilverPlate|CaseSteel|CasePlastic)$/.test(n)) { m.bumpMap = this.grain; m.bumpScale = .2; }
-      if (lit && /^Cap[AMX]$/.test(n)) this.under(o);
-      if (n === 'Screen') this.picture(o); if (/^Argb/.test(n)) this.glow(o, n.slice(4)); });
+      if (lit && /^Cap[AMX]$/.test(n)) this.under(o, kind);
+      if (n === 'Screen') this.picture(o); if (/^Argb/.test(n)) this.glow(o, n.slice(4), kind); });
     if (kind === 'case') { this.caseBits = { covers, side }; if (named.PsuCover) { g.updateMatrixWorld(true); g.userData.hi = new T.Box3().setFromObject(named.PsuCover).max.x * 1000; } } return fans;
   }
   // a switched-on screen: glass waves that drift through the colours of the site, with the monitor's own speed, response time and size floating in them
@@ -156,20 +157,22 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.32, roll=time*.028, up=b
     const L = [[p.fits.hz, 'Hz', 'Refresh rate'], quick && [quick[1], 'ms', 'Response' + (quick[2] ? ', ' + quick[2] : '')], [size, 'inch', p.tag.split(', ')[1]]].filter(Boolean); let at = 12;
     for (const [n, unit, word] of L) { x.font = '600 150px Unbounded, sans-serif'; x.fillText(n, at, 178); const w = x.measureText(n).width; x.font = '600 70px Unbounded, sans-serif'; x.fillText(unit, at + w + 18, 178); const all = w + 18 + x.measureText(unit).width; x.font = '700 70px Manrope, sans-serif'; x.fillText(word, at + 6, 296); at += Math.max(all, x.measureText(word).width) + 110; }
     o.userData.tex.needsUpdate = true; }
+  // how many lights a part of the setup has: pc, keyboard, mouse or monitor
+  lit(zone) { let n = 0; const L = zone === 'pc' ? [...Object.values(this.parts), ...Object.values(this.blown)] : this.out[zone] ? [this.out[zone]] : []; for (const x of L) x.g.traverse(o => { if (o.isMesh && o.material.name === 'Argb') n++; }); return n + (zone === 'pc' && this.cables.look.style === 'light' && (this.parts.psu || this.parts.gpu) ? 1 : 0); }
   // the light in ARGB parts stays still while the blades turn through it, like the real lamps in the hub
-  under(o) {      // light from below catches the sides of the keycaps
-    const m = o.material; o.geometry.computeBoundingSphere(); const unit = o.geometry.boundingSphere.radius > 2 ? .001 : 1; m.customProgramCacheKey = () => 'keycap'; m.onBeforeCompile = s => { s.uniforms.unit = { value: unit }; s.uniforms.hue = this.hue; s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vL,vU;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvL=position; vU=normal;');
-      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vL,vU; uniform float hue,unit;\nvec3 vivid(float h){ vec3 c=clamp(abs(fract(h+vec3(0.,.6667,.3333))*6.-3.)-1.,0.,1.); return c*c*(3.-2.*c)*.96+.04; }').replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance+=vivid((vL.x*3.-vL.z*2.)*unit+hue)*smoothstep(.62,.12,normalize(vU).y)*.42;'); };
+  under(o, zone) {      // light from below catches the sides of the keycaps
+    const m = o.material; o.geometry.computeBoundingSphere(); const unit = o.geometry.boundingSphere.radius > 2 ? .001 : 1; m.customProgramCacheKey = () => 'keycap'; m.onBeforeCompile = s => { s.uniforms.unit = { value: unit }; this.lights.hook(s, zone); s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vL,vU;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvL=position; vU=normal;');
+      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vL,vU; uniform float unit;\n' + glsl(VIVID)).replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance+=paint((vL.x*3.-vL.z*2.)*unit)*smoothstep(.62,.12,normalize(vU).y)*.42;'); };
   }
-  glow(o, part) {
+  glow(o, part, zone) {
     o.userData.part = part;     let c = o.parent, fan = null; while (c && !fan) { if (/^Fan_\d$/.test(c.name)) fan = c; c = c.parent; } const turn = { value: 0 }; if (fan) (fan.userData.turns ||= []).push(turn);
     o.geometry.computeBoundingSphere(); const unit = o.geometry.boundingSphere.radius > 2 ? .001 : 1;     // some parts are stored in mm, some in metres
     const m = o.material = new T.MeshStandardMaterial({ name: 'Argb', color: part ? 0x15151a : 0x2a2830, roughness: part === 'Face' ? .25 : .5, vertexColors: o.geometry.hasAttribute('color') });
-    m.customProgramCacheKey = () => 'argb' + (part || (fan ? 'fan' : 'bar')); m.onBeforeCompile = s => { s.uniforms.turn = turn; s.uniforms.unit = { value: unit }; s.uniforms.hue = this.hue; s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vL;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvL=position;');
-      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vL; uniform float turn,hue,unit;\nvec3 rainbow(float h){ return .5+.5*cos(6.28318*(h+vec3(0.,.33,.67))); }\nvec3 vivid(float h){ vec3 c=clamp(abs(fract(h+vec3(0.,.6667,.3333))*6.-3.)-1.,0.,1.); return c*c*(3.-2.*c)*.96+.04; }')
-        .replace('#include <emissivemap_fragment>', part ? { Keys: 'totalEmissiveRadiance+=vivid((vL.x*3.-vL.z*2.)*unit+hue)*3.2;', Bed: 'totalEmissiveRadiance+=vivid((vL.x*3.-vL.z*2.)*unit+hue)*1.7;', Line: 'totalEmissiveRadiance+=vivid((vL.x*5.+vL.y*3.)*unit+hue)*1.15;', Ring: 'totalEmissiveRadiance+=vivid(atan(vL.y*2.6,vL.x)/6.28318+hue)*1.5;', Dim: 'totalEmissiveRadiance+=vivid(atan(vL.y*2.6,vL.x)/6.28318+hue)*.4;', Face: 'totalEmissiveRadiance+=vivid(atan(vL.y,vL.x)/6.28318+hue)*.8;' }[part] : fan
-        ? 'float ang=atan(vL.y,vL.x)+turn, rad=length(vL.xy)*1000.; totalEmissiveRadiance+=vivid(ang/6.28318+hue)*mix(1.25,.5,smoothstep(16.,56.,rad));'
-        : 'totalEmissiveRadiance+=pow(rainbow(vL.y*6.+hue),vec3(1.6))*1.3;'); };
+    m.customProgramCacheKey = () => 'argb' + (part || (fan ? 'fan' : 'bar')); m.onBeforeCompile = s => { s.uniforms.turn = turn; s.uniforms.unit = { value: unit }; this.lights.hook(s, zone); s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vL;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvL=position;');
+      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vL; uniform float turn,unit;\n' + glsl(part || fan ? VIVID : SOFT))
+        .replace('#include <emissivemap_fragment>', part ? { Keys: 'totalEmissiveRadiance+=paint((vL.x*3.-vL.z*2.)*unit)*3.2;', Bed: 'totalEmissiveRadiance+=paint((vL.x*3.-vL.z*2.)*unit)*1.7;', Line: 'totalEmissiveRadiance+=paint((vL.x*5.+vL.y*3.)*unit)*1.15;', Ring: 'totalEmissiveRadiance+=paint(atan(vL.y*2.6,vL.x)/6.28318)*1.5;', Dim: 'totalEmissiveRadiance+=paint(atan(vL.y*2.6,vL.x)/6.28318)*.4;', Face: 'totalEmissiveRadiance+=paint(atan(vL.y,vL.x)/6.28318)*.8;' }[part] : fan
+        ? 'float ang=atan(vL.y,vL.x)+turn, rad=length(vL.xy)*1000.; totalEmissiveRadiance+=paint(ang/6.28318)*mix(1.25,.5,smoothstep(16.,56.,rad));'
+        : 'totalEmissiveRadiance+=paint(vL.y*6.)*1.3;'); };
   }
   load(p) { if (!this.cache.has(p.model)) { const j = unzip(p.model).then(b => new GLTFLoader().parseAsync(unpack(b), '')).then(g => { const s = g.scene; s.userData.fans = this.dress(s, p.kind); if (bare(p)) this.vent(s, p); s.userData.bits = this.caseBits; s.userData.id = p.id; if (p.kind === 'cooler') s.userData.low = new T.Box3().setFromObject(s).min.y; return s; }); j.catch(() => this.cache.delete(p.model)); this.cache.set(p.model, j); } const j = this.cache.get(p.model); this.cache.delete(p.model); this.cache.set(p.model, j); return j; }     // newest last
   // forget the models tried longest ago, so browsing a big shop never fills up a phone's memory
@@ -325,7 +328,7 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.32, roll=time*.028, up=b
     this.leads(dt, busy); const lift = new Set(here.psu && (busy('psu') || this.look === 'psu') ? ['PsuCover'] : []); for (const k of drives(here)) { const q = this.nest[k]; if (!q || !(busy(k) || this.look === k || here[k].g.userData.named.OwnCooler || this.wires[k]?.t < .9)) continue; if (q.bay) { if (q.bay[0] !== 'shelf' || this.wires[k]?.t < .9) lift.add('PsuCover'); } else if (q.m[3]) lift.add('M2Cover' + (q.m[3] > 1 ? q.m[3] : '')); }
     for (const host of ['board', 'case']) for (const [n, o] of Object.entries(here[host]?.g.userData.named || {})) { if (!LID.test(n)) continue; const to = lift.has(n) ? 1 : 0, was = this.open[n] || 0; this.open[n] = was + (to - was) * (1 - Math.exp(-dt * (to ? 10 : 5))); if (Math.abs(to - was) > .002) this.rest = 0; else this.open[n] = to; const a = 1 - this.open[n]; o.position.z = (1 - a) * (n === 'PsuCover' && this.room().psu ? -.06 : .05); o.visible = a > .02; o.traverse(c => { if (c.isMesh) { c.material.transparent = a < 1; c.material.opacity = a; } }); }
     set('board', 'SocketCover', !here.cpu); set('case', 'RoofFans', !(here.cooler?.p.fits.rad >= 240)); const wired = here.case && here.psu && !busy('psu'); set('psu', 'Cable_board', !!(wired && here.board && !busy('board'))); set('psu', 'Cable_cpu', !!(wired && here.board && !busy('board'))); const lead = !!(wired && here.gpu && !busy('gpu')), own = !!here.gpu?.g.userData.named.Cable_own; set('psu', 'Cable_gpu', lead && !own && !here.gpu.p.fits.noplug); set('gpu', 'Cable_own', lead);     // cards with their socket somewhere else bring their own cable
-    this.speed += ((this.spin ? 1 : 0) - this.speed) * (1 - Math.exp(-dt * 1.6)); if (!calm) this.hue.value = (this.hue.value + dt * .03) % 1;
+    this.speed += ((this.spin ? 1 : 0) - this.speed) * (1 - Math.exp(-dt * 1.6)); if (this.lights.step(dt, calm)) this.rest = 0;
     for (const f of this.fanList) { f.rotation.z += dt * this.speed * 7 * (f.userData.spin || 1); for (const u of f.userData.turns || []) u.value = f.rotation.z; }
     if (this.wind.on && !this.moves.length && !this.puffs.length && Math.abs(this.lift - this.base) < 1e-3) { const key = [...Object.entries(this.parts), ...Object.entries(this.blown)].map(([k, x]) => k + x.p.id).join(); if (key !== this.wind.key && Object.values(this.parts).every(x => x.g.position.distanceTo(x.at) < 1e-3)) { this.wind.key = key; this.wind.set(this.flow()); this.onair?.(this.wind.count); } }
     this.wind.step(dt, this.wind.on && !!this.wind.key, .25 + .75 * this.speed, innerHeight * this.R.getPixelRatio() / 2);
