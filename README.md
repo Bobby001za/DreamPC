@@ -4,7 +4,8 @@ See your PC in 3D before you buy it.
 
 **Open it: https://bobby001za.github.io/DreamPC/**
 
-- 915 real PC parts, every one with a 3D model, including 225 motherboards sorted by chipset or size
+- 976 real PC parts, every one with a 3D model, including 225 motherboards sorted by chipset or size
+- As many drives as your motherboard and case can hold: M.2 2280 and 2230, 2.5" and 3.5", shown in their slots and bays with their SATA and power cables
 - Pick how many memory sticks you want, then how much memory, up to what your board takes
 - 88 monitors, 58 keyboards and 109 mice that stand on the desk beside your PC, sorted by brand, or by Hz or size
 - Only shows parts that fit together, and says why when one does not

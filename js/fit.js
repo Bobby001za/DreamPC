@@ -1,5 +1,6 @@
 // Build rules: what is picked, what fits, what it costs. No graphics in here, so it can be tested on its own.
 import { pick } from './offers.js';
+import { drives, freeKey, sata, needs, holds, bayText } from './bays.js';
 export const STEPS = [['case', 'Case'], ['board', 'Motherboard'], ['cpu', 'Processor'], ['cooler', 'Cooler'], ['ram', 'Memory'], ['gpu', 'Graphics card'], ['ssd', 'Storage'], ['psu', 'Power supply']];
 // not part of the PC itself, so the PC is complete without them
 export const DESK = [['monitor', 'Monitor'], ['keyboard', 'Keyboard'], ['mouse', 'Mouse']];
@@ -18,7 +19,22 @@ export function clash(p, build) {
   if (c?.fits.sfx && psu && !psu.fits.sfx) return p.kind === 'psu' ? 'This case needs a small SFX power supply' : 'Needs a small SFX power supply, yours is full size';
   if (c && psu?.fits.length && c.fits.psu && psu.fits.length > c.fits.psu) return `${psu.fits.length} mm long, this case takes ${c.fits.psu} mm`;
   if (psu && gpu?.fits.watts && psu.fits.watts < gpu.fits.watts) return p.kind === 'psu' ? `${psu.fits.watts} W, your card needs ${gpu.fits.watts} W` : `Needs a ${gpu.fits.watts} W power supply`;
+  return storage(p, build);
+}
+// drives share the board's M.2 slots and SATA ports and the bays of the case. A drive that is not in the build yet counts as one more.
+function storage(p, build) {
+  const mine = p.kind === 'ssd', b = p.kind === 'board' ? p : build.board, c = p.kind === 'case' ? p : build.case, L = drives(build).map(k => build[k]); if (mine && !L.includes(p)) L.push(p); if (!L.length || !(mine || p === b || p === c)) return '';
+  const [m2, wired, big, thin] = needs(L), s = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
+  if (!b && mine && (sata(p) ? wired : m2) > 1) return 'Choose a motherboard first to add more drives';
+  if (b && m2 > b.fits.m2 && !(mine && sata(p)) && p !== c) return mine ? b.fits.m2 === 1 ? 'The only M.2 slot is taken' : `All ${b.fits.m2} M.2 slots are taken` : `Has ${s(b.fits.m2, 'M.2 slot')}, you picked ${m2} M.2 drives`;
+  if (b && wired > b.fits.sata && (!mine || sata(p)) && p !== c) return mine ? `All ${b.fits.sata} SATA ports are taken` : `Has ${s(b.fits.sata, 'SATA port')}, you picked ${wired} SATA drives`;
+  if (c && (!mine || sata(p)) && p !== b && !holds(c.fits.bays, big, thin)) { if (!mine) return `Holds ${bayText(c.fits.bays)}, too few for your drives`; const z = p.fits.bay === 3.5 ? 0 : 1; return c.fits.bays.every(l => l[z] === 0) ? `Your case has no ${p.fits.bay}" bay` : `No free ${p.fits.bay}" bay left in your case`; }
   return '';
+}
+// where a new drive goes: a free place, or the place of the last drive of the same kind when all are taken
+export function place(p, build) {
+  const one = { ...p }, why = clash(one, build); if (!why) return { key: freeKey(build) };
+  for (const k of drives(build).reverse()) if (sata(build[k]) === sata(p)) { const rest = { ...build }; delete rest[k]; if (!clash(one, rest)) return { key: k, swap: build[k] }; } return { why };
 }
 // how many sticks a kit has, and how big each one is
 export const sticks = p => ((p.tag || '').match(/(\d) x (\d+) GB/) || [0, 1, 0]).slice(1).map(Number);
@@ -35,7 +51,7 @@ export function total(build, mode) {
   return { sum, missing, stores: [...stores] };
 }
 // a graphics card can wait when the processor has its own graphics
-export const nextStep = build => STEPS.map(s => s[0]).find(k => !build[k] && !(k === 'gpu' && build.cpu?.fits.gfx)) || null;
+export const nextStep = build => STEPS.map(s => s[0]).find(k => !(k === 'ssd' ? drives(build).length : build[k]) && !(k === 'gpu' && build.cpu?.fits.gfx)) || null;
 // The aisles of the shop. Every kind has a few big categories, and group(p) says which one a part is in, then its smaller group inside it.
 export const AISLES = {
   case: [['Mid tower', 'The usual size'], ['Large mid tower', 'More room inside'], ['Full tower', 'The biggest'], ['Small tower', 'Takes less space']],
@@ -44,7 +60,7 @@ export const AISLES = {
   cooler: [['Liquid coolers', 'Radiator and pump'], ['Air coolers', 'Heatsink and fan']],
   ram: [['DDR5', 'For newer motherboards'], ['DDR4', 'For older motherboards']],
   gpu: [['NVIDIA GeForce', 'RTX cards'], ['AMD Radeon', 'RX cards'], ['Intel Arc', 'Arc cards']],
-  ssd: [['500 GB or less', 'Windows and a few games'], ['1 TB', 'A small game library'], ['2 TB', 'A big game library'], ['4 TB and up', 'Games, videos and work']],
+  ssd: [['M.2 2280', 'The fastest. Plugs into the board'], ['M.2 2230', 'Short M.2 drives, 30 mm long'], ['2.5" drives', 'Slim SATA drives with a cable'], ['3.5" hard drives', 'The most space for the price']],
   psu: [['Up to 650 W', ''], ['700 to 850 W', ''], ['1000 to 1200 W', ''], ['1250 W and up', '']],
   monitor: ['Lenovo', 'ASUS', 'Dell', 'ViewSonic', 'MSI', 'Samsung', 'LG', 'AOC', 'HP', 'Dahua'].map(b => [b, '']),
   keyboard: ['Logitech', 'Razer', 'SteelSeries', 'Marvo', 'Lorgar', 'Glorious', 'Apple', 'ASUS', 'Corsair', 'HP', 'AULA', 'Pulsar', 'Turtle Beach', 'Promate'].map(b => [b, '']),
@@ -57,10 +73,12 @@ export const MICE = [['Small', 'Under 113 mm long'], ['Medium', '113 to 123 mm l
 export const HERTZ = [['60 to 75 Hz', 'Work and films'], ['100 to 120 Hz', 'Smooth everyday use'], ['144 to 165 Hz', 'Good for gaming'], ['175 to 210 Hz', 'Fast gaming'], ['240 to 250 Hz', 'Competitive gaming'], ['280 Hz and up', 'The fastest']];
 // motherboards by size, biggest first
 export const FORMS = [['E-ATX', 'The biggest, for large cases'], ['ATX', 'The usual full size'], ['Micro-ATX', 'Shorter, fits small cases too'], ['Mini-ITX', 'The smallest']];
+// drives by how much they hold
+export const SPACE = [['500 GB or less', 'Windows and a few games'], ['1 TB', 'A small game library'], ['2 TB', 'A big game library'], ['4 to 8 TB', 'Games, videos and work'], ['10 TB and up', 'Huge collections and backups']];
 export const chipset = p => p.name.match(/\b([ABHQXZ]\d{3})(E?)/)?.slice(1).join('');
 const band = hz => HERTZ[[75, 120, 165, 210, 250, Infinity].findIndex(m => hz <= m)][0];
 // what the switch above the list says, and the categories it shows
-export const WAYS = { board: ['By size', FORMS], monitor: ['By Hz', HERTZ], keyboard: ['By size', KEYS], mouse: ['By size', MICE] };
+export const WAYS = { board: ['By size', FORMS], monitor: ['By Hz', HERTZ], keyboard: ['By size', KEYS], mouse: ['By size', MICE], ssd: ['By space', SPACE] };
 export function group(p, alt) {
   const f = p.fits, t = p.tag || '', n = p.name;
   if (p.kind === 'monitor') return alt ? [band(f.hz), p.brand] : [p.brand, band(f.hz)];
@@ -70,7 +88,7 @@ export function group(p, alt) {
   if (p.kind === 'gpu') { const m = /\b(RTX|RX) (\d{4})(?: (Ti|XT|GRE)\b)?/.exec(n); return m?.[1] === 'RTX' ? ['NVIDIA GeForce', m[0]] : m ? ['AMD Radeon', m[2] < 9000 ? `RX ${m[2][0]}000 series` : m[0]] : ['Intel Arc', /Arc [AB]/.exec(n)?.[0] + ' series']; }
   if (p.kind === 'cooler') return f.rad ? ['Liquid coolers', `${f.rad} mm`] : ['Air coolers', f.height < 140 ? 'Small' : 'Tall'];
   if (p.kind === 'ram') { const m = t.match(/(\d) x (\d+) GB/), g = m ? m[1] * m[2] : +(t.match(/(\d+) GB/) || [])[1] || 0; return [f.mem, `${g} GB`]; }
-  if (p.kind === 'ssd') { const [, a, u] = n.match(/(\d+(?:\.\d+)?) ?([TG]B)/) || [], g = a * (u === 'TB' ? 1000 : 1); return [g < 900 ? '500 GB or less' : g < 1900 ? '1 TB' : g < 3000 ? '2 TB' : '4 TB and up', /PCIe \d/.exec(t + ' ' + p.specs.flat().join(' '))?.[0].replace(/$/, '.0') || 'Other']; }
+  if (p.kind === 'ssd') { const [, a, u] = n.match(/(\d+(?:\.\d+)?) ?([TG]B)/) || [], g = a * (u === 'TB' ? 1000 : 1); const room = SPACE[[900, 1900, 3000, 9000, Infinity].findIndex(x => g < x)][0], size = f.bay ? f.bay === 3.5 ? '3.5" hard drives' : '2.5" drives' : `M.2 ${f.long}`; return alt ? [room, size] : [size, room]; }
   if (p.kind === 'psu') { const w = f.watts; return [w <= 650 ? 'Up to 650 W' : w <= 850 ? '700 to 850 W' : w <= 1200 ? '1000 to 1200 W' : '1250 W and up', /80 Plus (Bronze|Silver|Gold|Platinum|Titanium)/i.exec(t)?.[1] || 'Other ratings']; }
   const size = t.split(',')[0]; return [/^(Micro|Mini|Small)/.test(size) ? 'Small tower' : size, /pink|green|silver|camo/i.test(n) ? 'Other colours' : /white|snow|arctic|stealth ice/i.test(n) && !/black/i.test(n) || p.id === 'evetech-nova-tempered-glass' ? 'White' : 'Black'];     // names that give no colour were checked against their pictures
 }
@@ -81,6 +99,8 @@ export function advice(build) {
   if (cpu && !gpu) out.push(cpu.fits.gfx ? 'Your processor has its own graphics, so a graphics card is optional. You need one to play big games.' : 'Your processor has no graphics of its own. Without a graphics card your screen stays black.');
   if (cpu && cooler && watts(cpu) >= 120 && (cooler.fits.rad ? cooler.fits.rad < 240 : cooler.fits.height < 150)) out.push(`Your processor can use ${watts(cpu)} W. A bigger cooler would keep it cooler and quieter.`);
   if (gpu && cpu && /RTX 50[89]0/.test(gpu.tag) && +((cpu.specs || []).find(s => s[0] === 'Cores')?.[1].match(/\d+/) || [9])[0] < 6) out.push('This graphics card is much faster than your processor, so some of its speed goes unused.');
+  const D = drives(build).map(k => build[k]); if (D.length && D.every(p => p.fits.hdd)) out.push('Your only storage is a hard drive. Add an SSD for Windows and your games, so they load much faster.');
+  if (board && needs(D)[0] === board.fits.m2 && board.fits.m2 > 1 && needs(D)[1]) out.push('Every M.2 slot is in use. Some boards switch off a SATA port when that happens, so check the manual of yours.');
   return out;
 }
 // whole PCs to start from

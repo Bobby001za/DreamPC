@@ -4,7 +4,9 @@ import { unpack } from './pack.js';
 import { GLTFLoader } from '../vendor/three/addons/loaders/GLTFLoader.js';
 import { backdrop, studio, Table, LITE } from './void.js';
 import { Orbit } from './orbit.js';
-import { Cables } from './cables.js';
+import { Cables, COLOURS } from './cables.js';
+import { drives, kindOf, sata, mounts, plugs, port, dataPath, powerPath, cross, FACE } from './bays.js';
+import { strip, SHAPE } from './leads.js';
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, small = Math.min(innerWidth, innerHeight) < 700;
 const mm = (x, y, z) => new T.Vector3(x / 1000, z / 1000, -y / 1000);     // case frame to three.js
 // where each kind of part sits, which way it glides in from (toward the glass side), and a close-up view of it
@@ -20,10 +22,12 @@ export const PLACE = {
   psu: { at: mm(0, 0, 0), from: mm(0, -340, 0), low: .026, view: { yaw: -.2, pitch: .16, dist: .74, x: .11, y: .1, z: .03 } }
 };
 // Where things sit on the board every part was first modelled on, in mm from its rear and top edges. Other boards bring their own list, and the parts move by the difference.
-const HOME = { W: 243.84, H: 304.8, cpu: [129.6, 89.9], ram: [197.2, 217.6, 91.5], ssd: [57.4, 163], atx: [238.85, 96.75], eps: [[47.8, 6], [66.9, 6]], slot: 1 };
+const HOME = { W: 243.84, H: 304.8, cpu: [129.6, 89.9], ram: [197.2, 217.6, 91.5], ssd: [57.4, 163], m2: [[57.4, 163, 0, 1, 0], [70, 202.6, 0, 2, 0], [70, 226.4, 0, 2, 0], [70, 263.5, 0, 3, 0]], sata: [[246.2, 198.8, 11.5, 1], [246.2, 198.8, 4.9, 1], [246.2, 215.4, 11.5, 1], [246.2, 215.4, 4.9, 1]], atx: [238.85, 96.75], eps: [[47.8, 6], [66.9, 6]], slot: 1 };
 const soft = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
-// covers that open to show a part: whose slot, which part carries the cover, its name
-const HATCH = [['ssd', 'board', 'M2Cover'], ['psu', 'case', 'PsuCover']];
+// covers that open to show what is under them: the shields over the drives on a board, and the cover of the power supply
+const LID = /^(M2Cover\d*|PsuCover)$/;
+// a second drive of the same model shares its shapes with the first
+const twin = g => { const u = g.userData; g.userData = {}; const c = g.clone(true); g.userData = u; c.userData = { fans: [], id: u.id, named: Object.fromEntries(Object.keys(u.named).map(n => [n, c.getObjectByName(n)])) }; return c; };
 // behind the board, where two-room cases keep the power supply
 const BACKROOM = { from: mm(0, 330, 0), view: { yaw: 2.62, pitch: .12, dist: .95, x: .17, y: .2, z: -.1 } };
 const VIEWS = { cables: { yaw: .3, pitch: .1, dist: .8, x: .225, y: .33, z: 0 }, side: { yaw: .4, pitch: .02, dist: 1.24, x: .235, y: .24, z: 0 }, front: { yaw: 1.05, pitch: .14, dist: 1.42, x: .235, y: .235, z: 0 }, rear: { yaw: -2.0, pitch: .16, dist: 1.42, x: .235, y: .235, z: 0 } };
@@ -34,7 +38,7 @@ const unzip = async u => { const r = await fetch(u); if (!r.ok) throw Error(`${u
 const noise = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d')); const t = new T.CanvasTexture(c); t.wrapS = t.wrapT = T.RepeatWrapping; t.anisotropy = 8; return t; };
 export class Stage {
   constructor(cv, panel) {
-    this.cv = cv; this.panel = panel; this.parts = {}; this.moves = []; this.cache = new Map(); this.want = {}; this.fanList = []; this.bends = new Set(); this.spin = !calm; this.speed = 0; this.glassOn = true; this.slide = 0; this.n = 0; this.base = 0; this.lift = 0; this.look = ''; this.open = { ssd: 0, psu: 0 }; this.out = {}; this.gone = []; this.pose = { x: 0, a: 0, p: .235, w: .39, d: .39, n: 2, to: { x: 0, a: 0, p: .235, w: .39, d: .39, n: 2 } };
+    this.cv = cv; this.panel = panel; this.parts = {}; this.moves = []; this.cache = new Map(); this.want = {}; this.fanList = []; this.bends = new Set(); this.spin = !calm; this.speed = 0; this.glassOn = true; this.slide = 0; this.n = 0; this.base = 0; this.lift = 0; this.look = ''; this.open = {}; this.nest = {}; this.wires = {}; this.out = {}; this.gone = []; this.pose = { x: 0, a: 0, p: .235, w: .39, d: .39, n: 2, to: { x: 0, a: 0, p: .235, w: .39, d: .39, n: 2 } };
     const R = this.R = new T.WebGLRenderer({ canvas: cv, antialias: true, powerPreference: 'high-performance' }); R.setPixelRatio(Math.min(devicePixelRatio, small ? 2 : 1.75)); R.toneMapping = T.ACESFilmicToneMapping; R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap;
     this.S = new T.Scene(); this.cam = new T.PerspectiveCamera(34, 1, .02, 60);
   }
@@ -90,12 +94,12 @@ export class Stage {
   // the whole PC in view: steps back for a tall or deep case
   whole(n) { if (n === 'setup' && this.any) return this.desk(); if (n === 'setup') n = 'side'; const v = VIEWS[n], q = this.room(); if (!q.top || n === 'cables') return v; const h = q.top - q.low, k = Math.max(1, h / 500, q.deep / 520); this.orb.max = 1.9 * k * this.far(); return { ...v, dist: v.dist * k, x: v.x + Math.max(0, q.deep - 480) / 2000, y: Math.max(v.y, (q.top + q.low) / 2000) }; }
   see(n, now) { this.look = ''; const v = this.whole(n); this.orb.go(this.world(v)); this.last = [v, n]; this.onview?.(n); if (now) Object.assign(this.orb, this.orb.to, { yaw: this.orb.to.yaw + .5, dist: this.orb.to.dist * 1.15 }); }
-  focus(k) { if (k === 'monitor') return this.see('setup'); if (this.out[k]) { const v = this.lean(k); this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); return; } let v = PLACE[k]?.view; if (!v) return; if (k === 'psu' && this.room().psu) { v = BACKROOM.view; this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); return; } if (v === 'side') return this.see('side'); const s = this.spots(), [dx, dz] = k === 'board' ? [(s.W - HOME.W) / 2, (HOME.H - s.H) / 2] : k === 'cooler' && !this.tower() ? [0, 0] : this.off(k); v = { ...v, x: v.x + dx / 1000, y: v.y + dz / 1000 }; this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); }
+  focus(k) { if (k === 'monitor') return this.see('setup'); if (this.out[k]) { const v = this.lean(k); this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); return; } const seat = this.nest[k]; let v = seat?.bay ? this.bayView(seat.bay) : PLACE[kindOf(k)]?.view; if (seat?.bay) { this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); return; } if (!v) return; if (k === 'psu' && this.room().psu) { v = BACKROOM.view; this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); return; } if (v === 'side') return this.see('side'); const s = this.spots(), [dx, dz] = k === 'board' ? [(s.W - HOME.W) / 2, (HOME.H - s.H) / 2] : k === 'cooler' && !this.tower() ? [0, 0] : this.off(k); v = { ...v, x: v.x + dx / 1000, y: v.y + dz / 1000 }; this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); }
   size() { const w = innerWidth, h = innerHeight, c = this.cam; this.R.setSize(w, h, false); c.aspect = w / h; c.fov = w < h ? 40 : 34; if (w > 820) c.setViewOffset(w, h, this.panel.offsetWidth / 2, 0, w, h); else c.setViewOffset(w, h, 0, h * .2, w, h); this.orb.max = 1.9 * this.far(); c.updateProjectionMatrix(); const u = this.back.material.uniforms, wide = w > 820; u.aspect.value = w / h; u.mid.value.set(wide ? .5 - this.panel.offsetWidth / 2 / w : .5, wide ? .5 : .7); const r = this.R.getPixelRatio(); this.table.size(w * r, h * r); if (this.last) this.orb.go(this.world(this.last[1] ? this.whole(this.last[1]) : this.last[0])); }
   dress(g, kind) {
     const fans = [], covers = [], named = g.userData.named = {}; let side = null, lit = false; if (kind === 'keyboard') g.traverse(o => { lit ||= o.material?.name === 'ArgbKeys' || o.material?.name === 'ArgbBed'; });
-    for (const [, , n] of HATCH) g.getObjectByName(n)?.traverse(o => { if (o.isMesh) o.material = o.material.clone(); });
-    g.traverse(o => { if (/^(M2Cover|PsuCover|SocketCover|OwnCooler|RoofFans|Cable_[a-z]+)$/.test(o.name)) named[o.name] = o; if (/^Fan_\d$/.test(o.name)) fans.push(o); if (/^Cover_\d$/.test(o.name)) covers.push(o); if (o.name === 'SidePanel') side = o; if (!o.isMesh) return; const m = o.material, n = m.name; o.castShadow = o.receiveShadow = true;
+    g.traverse(c => { if (LID.test(c.name)) c.traverse(o => { if (o.isMesh) o.material = o.material.clone(); }); });
+    g.traverse(o => { if (/^(M2Cover\d*|PsuCover|SocketCover|OwnCooler|RoofFans|Cable_[a-z]+)$/.test(o.name)) named[o.name] = o; if (/^Fan_\d$/.test(o.name)) fans.push(o); if (/^Cover_\d$/.test(o.name)) covers.push(o); if (o.name === 'SidePanel') side = o; if (!o.isMesh) return; const m = o.material, n = m.name; o.castShadow = o.receiveShadow = true;
       if (n === 'Glass') { o.material = new T.MeshPhysicalMaterial({ name: 'Glass', color: 0x0b0b10, roughness: .02, metalness: 0, transparent: true, opacity: .13, depthWrite: false, envMapIntensity: .9 }); o.castShadow = false; o.renderOrder = 5; }
       if (n === 'MirrorBlack' || n === 'CoolerBlack') { const q = new T.MeshPhysicalMaterial({ name: n, color: m.color, roughness: n[0] === 'M' ? .25 : .6, metalness: 0, vertexColors: m.vertexColors }); q.specularIntensity = n[0] === 'M' ? .12 : .3; o.material = q; }     // no hard white spots from the soft fill lights
       if (n === 'HexMesh') { m.side = T.DoubleSide; }
@@ -104,7 +108,7 @@ export class Stage {
       if (n === 'Fin') { m.metalness = .55; m.color.setRGB(.55, .55, .56); } if (/^(Shroud|Frame|Heatsink|SilverPlate|CaseSteel|CasePlastic)$/.test(n)) { m.bumpMap = this.grain; m.bumpScale = .2; }
       if (lit && /^Cap[AMX]$/.test(n)) this.under(o);
       if (n === 'Screen') this.picture(o); if (/^Argb/.test(n)) this.glow(o, n.slice(4)); });
-    if (kind === 'case') this.caseBits = { covers, side }; return fans;
+    if (kind === 'case') { this.caseBits = { covers, side }; if (named.PsuCover) { g.updateMatrixWorld(true); g.userData.hi = new T.Box3().setFromObject(named.PsuCover).max.x * 1000; } } return fans;
   }
   // a switched-on screen: a slow liquid wallpaper with the monitor's own size and speed in the corner
   picture(o) {
@@ -161,18 +165,45 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=p*1.5; for(in
     const o = this.pose, t = o.to; let far = 0; for (const n of ['x', 'a', 'p', 'w', 'd', 'n']) { const d = n === 'a' ? Math.atan2(Math.sin(t.a - o.a), Math.cos(t.a - o.a)) : t[n] - o[n]; far = Math.max(far, Math.abs(d)); o[n] = Math.abs(d) < 1e-5 || k === 1 ? t[n] : o[n] + d * k; }
     this.seat.position.x = o.p + o.x; this.seat.rotation.y = o.a; this.rig.position.x = -o.p; this.table.shape(o.w, o.d, o.n); if (far > 1e-4) this.rest = 0;
   }
-  async add(p, quiet) {
-    if (!PLACE[p.kind]) return this.screen(p, quiet); const k = p.kind, P = PLACE[k]; this.want[k] = p; const g = await this.load(p); if (this.want[k] !== p) return;      // the person changed their mind while it loaded
-    if (this.parts[k]) this.rig.remove(this.parts[k].g); this.moves = this.moves.filter(m => m.k !== k); this.parts[k] = { g, p }; if (k === 'ram') this.sticks(g, p); g.quaternion.copy(P.turn || new T.Quaternion()); this.rig.add(g); this.arrange(k, quiet); this.settle(quiet); this.plan(); if (quiet) this.place(1); const at = this.parts[k].at;
-    if (quiet || calm) { g.position.copy(at); } else { const f = k === 'psu' && this.room().psu ? BACKROOM.from : P.from; g.position.copy(at).add(f); this.moves.push({ k, g, t: 0, f, x: this.parts[k] }); this.focus(k); }
+  async add(p, quiet, k = p.kind) {
+    if (!PLACE[p.kind]) return this.screen(p, quiet); const P = PLACE[p.kind]; this.want[k] = p; let g = await this.load(p); if (this.want[k] !== p) return; if (Object.entries(this.parts).some(([j, x]) => j !== k && x.g === g)) g = twin(g);      // the person changed their mind while it loaded
+    if (this.parts[k]) this.rig.remove(this.parts[k].g); this.moves = this.moves.filter(m => m.k !== k); this.parts[k] = { g, p, wired: !!quiet }; if (k === 'ram') this.sticks(g, p); g.quaternion.copy(P.turn || new T.Quaternion()); this.rig.add(g); this.arrange(k, quiet); this.settle(quiet); this.plan(); if (quiet) this.place(1); const at = this.parts[k].at;
+    if (quiet || calm) { g.position.copy(at); } else { const f = (k === 'psu' || this.nest[k]?.bay) && this.room().psu ? BACKROOM.from : this.nest[k]?.bay ? PLACE.psu.from : P.from; g.position.copy(at).add(f); this.moves.push({ k, g, t: 0, f, x: this.parts[k] }); this.focus(k); }
     this.fanList = Object.values(this.parts).flatMap(x => x.g.userData.fans); this.trim();
   }
-  remove(k) { delete this.want[k]; if (!PLACE[k]) { const m = this.out[k]; if (!m) return; delete this.out[k]; this.unplug(m); if (calm) this.S.remove(m.g); else this.gone.push(m); this.plan(); this.rest = 0; this.see(this.any ? 'setup' : 'side'); return; } const x = this.parts[k]; if (!x) return; this.moves = this.moves.filter(m => m.k !== k); this.rig.remove(x.g); delete this.parts[k]; if (k === 'board' || k === 'case') this.arrange(); this.settle(); this.plan(); this.fanList = Object.values(this.parts).flatMap(y => y.g.userData.fans); this.see('side'); }
+  remove(k) { delete this.want[k]; if (!PLACE[kindOf(k)]) { const m = this.out[k]; if (!m) return; delete this.out[k]; this.unplug(m); if (calm) this.S.remove(m.g); else this.gone.push(m); this.plan(); this.rest = 0; this.see(this.any ? 'setup' : 'side'); return; } const x = this.parts[k]; if (!x) return; this.moves = this.moves.filter(m => m.k !== k); this.rig.remove(x.g); delete this.parts[k]; if (k === 'board' || k === 'case' || kindOf(k) === 'ssd') this.arrange(); this.settle(); this.plan(); this.fanList = Object.values(this.parts).flatMap(y => y.g.userData.fans); this.see('side'); }
   spots() { return this.parts.board?.p.spots || HOME; }
   // how far a part moves to reach its place on this board: mm to the front, mm up
-  off(k) { const s = this.spots(), d = (a, b) => [a[0] - b[0], b[1] - a[1]]; return k === 'board' ? [0, HOME.H - s.H] : k === 'cpu' || k === 'cooler' ? d(s.cpu, HOME.cpu) : k === 'ram' ? s.turn ? d(s.turn, [HOME.ram[0], HOME.ram[2]]) : [s.ram[0] - HOME.ram[0], HOME.ram[2] - s.ram[2]] : k === 'ssd' ? d(s.ssd, HOME.ssd) : k === 'gpu' ? [0, (HOME.slot - s.slot) * 20.32] : [0, 0]; }
+  off(k) { const s = this.spots(), d = (a, b) => [a[0] - b[0], b[1] - a[1]]; return k === 'board' ? [0, HOME.H - s.H] : k === 'cpu' || k === 'cooler' ? d(s.cpu, HOME.cpu) : k === 'ram' ? s.turn ? d(s.turn, [HOME.ram[0], HOME.ram[2]]) : [s.ram[0] - HOME.ram[0], HOME.ram[2] - s.ram[2]] : this.nest[k]?.m ? d(this.nest[k].m, HOME.ssd) : k === 'gpu' ? [0, (HOME.slot - s.slot) * 20.32] : [0, 0]; }
   // a few boards hold the memory and the processor sideways, or the drive the other way round. Gives the turn, and the point on the home board it turns about.
-  twist(k) { const s = this.spots(), a = s.turn && (k === 'ram' || k === 'cpu') ? Math.PI / 2 : k === 'ssd' && s.ssd[2] ? Math.PI : 0, h = k === 'ram' ? [HOME.ram[0], HOME.ram[2]] : HOME[k]; return a ? { q: new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 0, 1), a), c: mm(h[0], 0, HOME.H - h[1]) } : null; }
+  twist(k) { const s = this.spots(), m = this.nest[k]?.m; if (m?.[4]) return { q: new T.Quaternion().setFromAxisAngle(new T.Vector3(m[2] ? 0 : 1, m[2] ? 1 : 0, 0), Math.PI), c: mm(HOME.ssd[0], .8, HOME.H - HOME.ssd[1]) }; /* on the back of the board */ if (kindOf(k) === 'ssd') return m?.[2] ? { q: new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 0, 1), Math.PI), c: mm(HOME.ssd[0], 0, HOME.H - HOME.ssd[1]) } : null; const a = s.turn && (k === 'ram' || k === 'cpu') ? Math.PI / 2 : 0, h = k === 'ram' ? [HOME.ram[0], HOME.ram[2]] : HOME[k]; return a ? { q: new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 0, 1), a), c: mm(h[0], 0, HOME.H - h[1]) } : null; }
+  // every drive in its order: M.2 drives take the slots of the board, the others take the bays of the case
+  seats() {
+    const s = this.spots(), M = s.m2?.filter(m => m[4] !== 2) || [], bay = [], out = {}; let n = 0; if (!M.length) M.push([s.ssd[0], s.ssd[1], s.ssd[2] || 0, 1, 0]);
+    for (const k of drives(this.parts)) if (sata(this.parts[k].p)) bay.push(k); else { out[k] = { m: M[Math.min(n, M.length - 1)] }; n++; }
+    const q = this.room(), L = mounts({ hi: this.parts.case?.g.userData.hi || 417, psu: q.psu, top: q.top, low: q.low }, bay.map(k => this.parts[k].p.fits.bay)); bay.forEach((k, i) => out[k] = { bay: L[i], port: i }); this.nest = out;
+  }
+  bayView([zone, x, , z]) { return zone === 'back' ? { ...BACKROOM.view, dist: .9, x: x / 1000 - .02, y: Math.min(.36, z / 1000 - .03) } : zone === 'cage' ? { yaw: .12, pitch: .56, dist: .78, x: x / 1000 - .03, y: .15, z: .02 } : { yaw: .1, pitch: .42, dist: .68, x: x / 1000 - .02, y: .18, z: .02 }; }
+  // the way a drive or a plug is turned, from where its wide side, its far end and its face look
+  turned(wide, far) { const v = a => mm(...a).multiplyScalar(1000); return new T.Quaternion().setFromRotationMatrix(new T.Matrix4().makeBasis(v(wide), v(far), v(cross(wide, far)))); }
+  // the cables of each SATA drive: one to the board, one to the power supply. The plugs go in first, then the cable runs to its other end
+  leads(dt, busy) {
+    const here = this.parts, b = here.board && !busy('board'), u = here.psu && !busy('psu') ? here.psu : null, keys = here.case && !busy('case') ? drives(here).filter(k => this.nest[k]?.bay) : [], last = {}; for (const k of Object.keys(this.wires)) if (!keys.includes(k)) this.unwire(k); if (!keys.length) return;
+    if (!this.ends) { if (this.ends === undefined) { this.ends = null; Promise.all(['data', 'power'].map(n => unzip(`assets/sata_${n}.glb.gz`).then(a => new GLTFLoader().parseAsync(unpack(a), '')))).then(L => { for (const g of L) g.scene.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); this.ends = { data: L[0].scene, power: L[1].scene }; this.rest = 0; }).catch(() => setTimeout(() => this.ends = undefined, 4000)); } return; }
+    for (const k of keys) {
+      const x = here[k], { bay, port: i } = this.nest[k], d = plugs(bay, x.p.fits.jack), from = last[bay[0]]; if (busy(k) || !x.g.position.equals(x.at)) { this.unwire(k); continue; } last[bay[0]] = d;
+      const to = b ? port(this.spots(), i) : null, key = [bay, to?.at, u?.p.id, from?.power, this.cables.look.a].join('|'); let w = this.wires[k]; if (w && w.key !== key) { this.unwire(k); w = null; } w ||= this.connect(k, x, d, to, u, from, key);
+      if (w.t < 1) { w.t = Math.min(1, w.t + dt / 2.2); this.rest = 0; if (w.t === 1) x.wired = true; for (const m of w.L) { if (m.out) { const a = m.late ? soft(.74, 1, w.t) : soft(0, .24, w.t); m.g.visible = m.late ? w.t > .74 : true; m.g.position.copy(m.at).addScaledVector(m.out, (1 - a) * .026); } else { const G = m.g.geometry; G.setDrawRange(0, Math.round(G.userData.steps * soft(.16, .84, w.t)) * G.userData.ring); } } }
+    }
+  }
+  connect(k, x, d, to, u, from, key) {
+    const w = this.wires[k] = { key, t: x.wired || calm ? .999 : 0, L: [], g: new T.Group() }, zone = this.nest[k].bay[0], hue = COLOURS.find(c => c[0] === this.cables.look.a)[2], coat = w.coat = new T.MeshStandardMaterial({ color: hue, roughness: .55 }), far = FACE[zone][0], floor = 443 - this.spots().H, side = { x: 11 + (u?.p.fits.length || 150), z: this.room().psu || 71 };
+    const end = (kind, at, wide, into, late) => { const g = this.ends[kind].clone(true); g.quaternion.copy(this.turned(wide, into)); w.g.add(g); w.L.push({ g, at: mm(...at), out: mm(...into.map(v => -v)).multiplyScalar(1000), late }); }, line = (P, a, b, kind) => { const m = new T.Mesh(strip(P, a, b, SHAPE[kind]), coat); m.castShadow = m.receiveShadow = true; w.g.add(m); w.L.push({ g: m }); };
+    if (to) { end('data', d.data, d.wide, far); end('data', to.at, to.wide, to.out.map(v => -v), true); line(dataPath(zone, d, to, this.nest[k].port, floor), d.wide, to.wide, 'data'); }
+    if (u) { end('power', d.power, d.wide, far); line(powerPath(zone, d, from, side), d.wide, from ? from.wide : zone === 'back' ? [0, 0, 1] : [0, 1, 0], 'power'); }
+    this.rig.add(w.g); this.rest = 0; return w;
+  }
+  unwire(k) { const w = this.wires[k]; if (!w) return; this.rig.remove(w.g); for (const m of w.L) if (!m.out) m.g.geometry.dispose(); w.coat.dispose(); delete this.wires[k]; this.rest = 0; }
   tower() { return !!this.parts.cooler?.p.fits.height; }
   // the power supply lies under its cover, or stands on edge behind the board
   stand(g) {
@@ -181,8 +212,8 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=p*1.5; for(in
   }
   // puts every part where this board needs it. `fresh` is the part that is just arriving, so it is shaped at once.
   arrange(fresh, now) {
-    const s = this.spots(), [cx, cz] = this.off('cooler'), [ax, az] = [s.atx[0] - HOME.atx[0], HOME.atx[1] - s.atx[1]], up = this.off('gpu')[1], gap = s.ram[1] - s.ram[0] - (HOME.ram[1] - HOME.ram[0]);
-    for (const [k, x] of Object.entries(this.parts)) { const [dx, dz] = k === 'cooler' && !this.tower() ? [0, 0] : this.off(k); x.at = PLACE[k].at.clone().add(mm(dx, 0, dz)); if (!PLACE[k].turn) { const w = this.twist(k); x.q = w ? w.q : new T.Quaternion(); if (w) x.at.add(w.c).sub(w.c.clone().applyQuaternion(w.q)); if (k === fresh || now) x.g.quaternion.copy(x.q); } }
+    this.seats(); const s = this.spots(), [cx, cz] = this.off('cooler'), [ax, az] = [s.atx[0] - HOME.atx[0], HOME.atx[1] - s.atx[1]], up = this.off('gpu')[1], gap = s.ram[1] - s.ram[0] - (HOME.ram[1] - HOME.ram[0]);
+    for (const [k, x] of Object.entries(this.parts)) { const bay = this.nest[k]?.bay; if (bay) { const [far, up] = FACE[bay[0]]; x.at = mm(...bay.slice(1)); x.q = this.turned(cross(far, up), far); if (k === fresh || now) x.g.quaternion.copy(x.q); continue; } const P = PLACE[kindOf(k)], [dx, dz] = k === 'cooler' && !this.tower() ? [0, 0] : this.off(k); x.at = P.at.clone().add(mm(dx, 0, dz)); if (!P.turn) { const w = this.twist(k); x.q = w ? w.q : new T.Quaternion(); if (w) x.at.add(w.c).sub(w.c.clone().applyQuaternion(w.q)); if (k === fresh || now) x.g.quaternion.copy(x.q); } }
     const plug = up => (x, y, z) => { const w = 1 - soft(-40, 62, y); return [0, 0, up * w]; };
     const twin = (x, y, z) => {      // two processor leads: each goes to its own socket, and spare ones are folded away
       const n = x < 73.4 + Math.max(0, z - 441) * .22 ? 0 : 1, e = s.eps[n], w = 1 - soft(443.5, 458, z), c = [63.8, 82.9][n]; if (!e) return [63.8 - x, 50 - y, 437 - z];
@@ -220,7 +251,7 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=p*1.5; for(in
       H.setIndex(want.flatMap((_, w) => I.map(i => i + w * V.length))); H.computeBoundingSphere(); H.computeBoundingBox(); if (o.geometry !== G) o.geometry.dispose(); o.geometry = H; o.userData.home = o.userData.ease = null; this.bends.delete(o); }
   }
   // with no case, the lowest part stands on the table instead of hanging in the air
-  settle(now) { this.rest = 0; const low = Math.min(...Object.keys(this.parts).map(k => k === 'cooler' ? this.parts[k].g.userData.low + (this.tower() ? this.off(k)[1] / 1000 : 0) : PLACE[k].low + this.off(k)[1] / 1000)); this.base = this.parts.case ? -(this.room().low || 0) / 1000 : !isFinite(low) ? 0 : .006 - low; if (now) this.lift = this.base; const b = this.parts.case?.g.userData.bits; if (b) { const s = this.spots().slot; b.covers.forEach(c => { const n = +c.name.slice(-1); c.visible = !(this.parts.gpu && (n === s + 1 || n === s + 2)); }); } }
+  settle(now) { this.rest = 0; const low = Math.min(...Object.keys(this.parts).map(k => k === 'cooler' ? this.parts[k].g.userData.low + (this.tower() ? this.off(k)[1] / 1000 : 0) : this.nest[k]?.bay ? (this.nest[k].bay[3] - (this.nest[k].bay[0] === 'back' ? 51 : 0)) / 1000 : PLACE[kindOf(k)].low + this.off(k)[1] / 1000)); this.base = this.parts.case ? -(this.room().low || 0) / 1000 : !isFinite(low) ? 0 : .006 - low; if (now) this.lift = this.base; const b = this.parts.case?.g.userData.bits; if (b) { const s = this.spots().slot; b.covers.forEach(c => { const n = +c.name.slice(-1); c.visible = !(this.parts.gpu && (n === s + 1 || n === s + 2)); }); } }
   glass(on) { this.glassOn = on; this.onglass?.(on); return on; }
   fans(on) { this.spin = on; return on; }
   step(dt) {
@@ -237,7 +268,8 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=p*1.5; for(in
     // the glass slides forward and off while a part goes in, and whenever it is switched off
     const s = this.parts.case?.g.userData.bits?.side; if (s) { const inside = this.moves.some(m => m.k !== 'case'), to = this.glassOn && !inside ? 0 : 1; this.slide += (to - this.slide) * (1 - Math.exp(-dt * (to ? 9 : 4))); s.position.set(0, 0, this.slide * .16); s.traverse(o => { if (o.isMesh) { const m = o.material; if (m.name === 'Glass') m.opacity = .13 * (1 - this.slide); else { m.transparent = true; m.opacity = 1 - this.slide; } } }); s.visible = this.slide < .985; }
     const here = this.parts, busy = k => this.moves.some(m => m.k === k), set = (k, n, on) => { const o = here[k]?.g.userData.named[n]; if (o && o.visible !== on) { o.visible = on; this.rest = 0; } };
-    for (const [k, host, n] of HATCH) { const o = here[host]?.g.userData.named[n]; if (!o) continue; const to = here[k] && (busy(k) || this.look === k || here[k].g.userData.named.OwnCooler) ? 1 : 0, was = this.open[k]; this.open[k] += (to - was) * (1 - Math.exp(-dt * (to ? 10 : 5))); if (Math.abs(to - was) > .002) this.rest = 0; else this.open[k] = to; const a = 1 - this.open[k]; o.position.z = (1 - a) * (n === 'PsuCover' && this.room().psu ? -.06 : .05); o.visible = a > .02; o.traverse(c => { if (c.isMesh) { c.material.transparent = a < 1; c.material.opacity = a; } }); }
+    this.leads(dt, busy); const lift = new Set(here.psu && (busy('psu') || this.look === 'psu') ? ['PsuCover'] : []); for (const k of drives(here)) { const q = this.nest[k]; if (!q || !(busy(k) || this.look === k || here[k].g.userData.named.OwnCooler || this.wires[k]?.t < .9)) continue; if (q.bay) { if (q.bay[0] !== 'shelf' || this.wires[k]?.t < .9) lift.add('PsuCover'); } else if (q.m[3]) lift.add('M2Cover' + (q.m[3] > 1 ? q.m[3] : '')); }
+    for (const host of ['board', 'case']) for (const [n, o] of Object.entries(here[host]?.g.userData.named || {})) { if (!LID.test(n)) continue; const to = lift.has(n) ? 1 : 0, was = this.open[n] || 0; this.open[n] = was + (to - was) * (1 - Math.exp(-dt * (to ? 10 : 5))); if (Math.abs(to - was) > .002) this.rest = 0; else this.open[n] = to; const a = 1 - this.open[n]; o.position.z = (1 - a) * (n === 'PsuCover' && this.room().psu ? -.06 : .05); o.visible = a > .02; o.traverse(c => { if (c.isMesh) { c.material.transparent = a < 1; c.material.opacity = a; } }); }
     set('board', 'SocketCover', !here.cpu); set('case', 'RoofFans', !(here.cooler?.p.fits.rad >= 240)); const wired = here.case && here.psu && !busy('psu'); set('psu', 'Cable_board', !!(wired && here.board && !busy('board'))); set('psu', 'Cable_cpu', !!(wired && here.board && !busy('board'))); const lead = !!(wired && here.gpu && !busy('gpu')), own = !!here.gpu?.g.userData.named.Cable_own; set('psu', 'Cable_gpu', lead && !own && !here.gpu.p.fits.noplug); set('gpu', 'Cable_own', lead);     // cards with their socket somewhere else bring their own cable
     this.speed += ((this.spin ? 1 : 0) - this.speed) * (1 - Math.exp(-dt * 1.6)); if (!calm) this.hue.value = (this.hue.value + dt * .03) % 1;
     for (const f of this.fanList) { f.rotation.z += dt * this.speed * 7 * (f.userData.spin || 1); for (const u of f.userData.turns || []) u.value = f.rotation.z; }
