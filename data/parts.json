@@ -5791,9 +5791,9 @@
    "tag": "Large mid tower, 4 fans included",
    "model": "assets/case_asus_hyperionw.glb.gz",
    "room": {
-    "top": 639,
+    "top": 574,
     "deep": 639,
-    "low": 0
+    "low": -65
    },
    "fits": {
     "boards": [
@@ -46988,9 +46988,9 @@
    "tag": "Full tower, 3 fans included",
    "model": "assets/case_cor_7000w.glb.gz",
    "room": {
-    "top": 600,
+    "top": 568,
     "deep": 550,
-    "low": 0
+    "low": -32
    },
    "fits": {
     "boards": [
@@ -47052,9 +47052,9 @@
    "tag": "Full tower, 3 fans included",
    "model": "assets/case_cor_7000b.glb.gz",
    "room": {
-    "top": 600,
+    "top": 568,
     "deep": 550,
-    "low": 0
+    "low": -32
    },
    "fits": {
     "boards": [
@@ -47107,9 +47107,9 @@
    "tag": "Full tower, 4 fans included",
    "model": "assets/case_cor_7000xw.glb.gz",
    "room": {
-    "top": 600,
+    "top": 568,
     "deep": 550,
-    "low": 0
+    "low": -32
    },
    "fits": {
     "boards": [
@@ -47161,9 +47161,9 @@
    "tag": "Full tower, 4 fans included",
    "model": "assets/case_cor_7000xb.glb.gz",
    "room": {
-    "top": 600,
+    "top": 568,
     "deep": 550,
-    "low": 0
+    "low": -32
    },
    "fits": {
     "boards": [
@@ -49222,9 +49222,9 @@
    "tag": "Full tower, no fans included",
    "model": "assets/case_inw_915.glb.gz",
    "room": {
-    "top": 645,
+    "top": 580,
     "deep": 595,
-    "low": 0
+    "low": -65
    },
    "fits": {
     "boards": [
@@ -49324,9 +49324,9 @@
    "tag": "Full tower, no fans included",
    "model": "assets/case_inw_915s.glb.gz",
    "room": {
-    "top": 645,
+    "top": 580,
     "deep": 595,
-    "low": 0
+    "low": -65
    },
    "fits": {
     "boards": [
@@ -49945,9 +49945,9 @@
    "tag": "Full tower, 4 fans included",
    "model": "assets/case_gb_c601.glb.gz",
    "room": {
-    "top": 592,
+    "top": 568,
     "deep": 565,
-    "low": 0
+    "low": -24
    },
    "fits": {
     "boards": [
@@ -50031,9 +50031,9 @@
    "tag": "Full tower, 5 fans included",
    "model": "assets/case_gb_c700g.glb.gz",
    "room": {
-    "top": 612,
+    "top": 568,
     "deep": 580,
-    "low": 0
+    "low": -44
    },
    "fits": {
     "boards": [
@@ -50510,9 +50510,9 @@
    "tag": "Full tower, 3 fans included",
    "model": "assets/case_asus_pa602.glb.gz",
    "room": {
-    "top": 593,
+    "top": 568,
     "deep": 560,
-    "low": 0
+    "low": -25
    },
    "fits": {
     "boards": [
@@ -52761,9 +52761,9 @@
    "tag": "Full tower, 3 fans included",
    "model": "assets/case_tt_t500w.glb.gz",
    "room": {
-    "top": 615,
+    "top": 568,
     "deep": 516,
-    "low": 0
+    "low": -47
    },
    "fits": {
     "boards": [
