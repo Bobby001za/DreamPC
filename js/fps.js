@@ -15,18 +15,28 @@ const CPU = {
   'Ryzen 9 9950X3D2 Dual Edition': 95.5, 'Ryzen 7 9700X': 74, 'Ryzen 9 PRO 9945': 72, 'Ryzen 7 PRO 9745': 72, 'Ryzen 5 9600': 71, 'Ryzen 5 PRO 9645': 70, 'Ryzen 5 7500X3D': 78, 'Ryzen 5 7400': 61, 'Ryzen 7 8700G': 58, 'Ryzen 7 8700F': 58, 'Ryzen 5 8600G': 55, 'Ryzen 5 8400F': 55, 'Ryzen 5 8500G': 52, 'Ryzen 9 5900XT': 57, 'Ryzen 5 5600XT': 54.5, 'Ryzen 5 5600': 53, 'Ryzen 5 5500': 45, 'Ryzen 5 5500F': 45, 'Ryzen 5 4500': 36, 'Ryzen 3 4100': 33, 'Ryzen 3 PRO 4350G': 33, 'Ryzen 3 3200G': 27, 'Athlon 3000G': 18,
   'Core Ultra 5 250KF': 73.3, 'Core Ultra 9 285': 70, 'Core Ultra 7 265': 68.5, 'Core i9-14900KS': 79, 'Core i9-14900F': 76, 'Core i7-14700': 74, 'Core i9-12900KS': 68, 'Core i9-12900K': 67, 'Core i7-12700': 63, 'Core i3-14100': 50, 'Core i3-12100': 48, 'Pentium Gold G7400': 28, 'Celeron G6900': 22
 };
+// low = the same for low settings. GTA V has none, because no trustworthy test at low settings was found.
 // cpu = the FPS a Ryzen 7 9800X3D can feed in that game, the chip used in nearly all of these tests. top = the limit built into the game. at = tested FPS, [1080p, 1440p, 4K].
 export const GAMES = [
-  { name: 'Fortnite', set: 'High', cpu: 220, at: { 'RTX 5090': [, 141], 'RTX 5080': [, 116], 'RTX 5070 Ti': [, 108], 'RTX 5070': [, 94.1], 'RTX 5060 Ti 16': [, 75.8], 'RTX 5060 Ti 8': [, 72.8], 'RTX 5060': [, 65.5], 'RTX 5050': [, 51.9], 'RX 9070 XT': [, 120], 'RX 9070': [, 109], 'RX 9070 GRE': [, 92.6], 'RX 9060 XT': [, 72.3] } },
-  { name: 'Call of Duty: Warzone', set: 'Extreme', cpu: 300, rough: 'Based on Black Ops 6', at: { 'RTX 5060 Ti 16': [89], 'RTX 5060 Ti 8': [89], 'RTX 5060': [75], 'RTX 5050': [60], 'RTX 3050 8': [41], 'RX 9060 XT': [120], 'RX 7600': [81], 'RX 6700 XT': [78], 'RX 6650 XT': [65], 'Arc B580': [67] } },
-  { name: 'Apex Legends', set: 'Maximum', cpu: 480, top: 300, rough: 'Few cards tested', at: { 'RTX 5070 Ti': [, , 233], 'RX 9070 XT': [, , 211] } },
-  { name: 'Marvel Rivals', set: 'Ultra', cpu: 180, at: { 'RTX 5070 Ti': [, 84, 48], 'RTX 5060 Ti 16': [77], 'RTX 5060 Ti 8': [72], 'RTX 5060': [69], 'RTX 5050': [50], 'RTX 3050 8': [32], 'RX 9070 XT': [, 84, 48], 'RX 9060 XT': [70], 'RX 6700 XT': [53], 'RX 7600': [40], 'RX 6650 XT': [34], 'Arc B580': [50] } },
-  { name: 'Overwatch', set: 'Epic', cpu: 600, rough: 'Few cards tested', at: { 'RTX 5070 Ti': [, 300, 169], 'RX 9070 XT': [, 258, 137] } },
-  { name: 'Counter-Strike 2', set: 'High', cpu: 750, at: { 'RTX 5090': [, 623], 'RTX 5080': [, 470], 'RTX 5070 Ti': [, 429], 'RTX 5070': [, 356], 'RTX 5060 Ti 16': [, 255], 'RTX 5060 Ti 8': [, 255], 'RTX 5060': [, 227], 'RTX 5050': [, 174], 'RX 9070 XT': [, 434], 'RX 9070': [, 405], 'RX 9070 GRE': [, 308], 'RX 9060 XT': [, 239] } },
-  { name: 'Minecraft', set: 'Java with shaders', cpu: 350, rough: 'One card tested', at: { 'RTX 5060': [111] } },
+  { name: 'Fortnite', set: 'High', cpu: 220, at: { 'RTX 5090': [, 141], 'RTX 5080': [, 116], 'RTX 5070 Ti': [, 108], 'RTX 5070': [, 94.1], 'RTX 5060 Ti 16': [, 75.8], 'RTX 5060 Ti 8': [, 72.8], 'RTX 5060': [, 65.5], 'RTX 5050': [, 51.9], 'RX 9070 XT': [, 120], 'RX 9070': [, 109], 'RX 9070 GRE': [, 92.6], 'RX 9060 XT': [, 72.3] },
+    low: { set: 'Performance mode', cpu: 800, rough: 'Few cards tested', at: { 'RTX 5070 Ti': [, 733, 638], 'RX 9070 XT': [, 728, 528] } } },
+  { name: 'Call of Duty: Warzone', set: 'Extreme', cpu: 300, rough: 'Based on Black Ops 6', at: { 'RTX 5060 Ti 16': [89], 'RTX 5060 Ti 8': [89], 'RTX 5060': [75], 'RTX 5050': [60], 'RTX 3050 8': [41], 'RX 9060 XT': [120], 'RX 7600': [81], 'RX 6700 XT': [78], 'RX 6650 XT': [65], 'Arc B580': [67] },
+    low: { set: 'Basic', cpu: 330, rough: 'Based on Black Ops 7', at: { 'RTX 5070 Ti': [, 252, 158], 'RX 9070 XT': [, 306, 257] } } },
+  { name: 'Apex Legends', set: 'Maximum', cpu: 480, top: 300, rough: 'Few cards tested', at: { 'RTX 5070 Ti': [, , 233], 'RX 9070 XT': [, , 211] },
+    low: { set: 'Medium to low', cpu: 480, rough: 'Few cards tested', at: { 'RTX 5070 Ti': [, , 264], 'RX 9070 XT': [, , 240] } } },
+  { name: 'Marvel Rivals', set: 'Ultra', cpu: 180, at: { 'RTX 5070 Ti': [, 84, 48], 'RTX 5060 Ti 16': [77], 'RTX 5060 Ti 8': [72], 'RTX 5060': [69], 'RTX 5050': [50], 'RTX 3050 8': [32], 'RX 9070 XT': [, 84, 48], 'RX 9060 XT': [70], 'RX 6700 XT': [53], 'RX 7600': [40], 'RX 6650 XT': [34], 'Arc B580': [50] },
+    low: { set: 'Medium', cpu: 205, at: { 'RTX 5070 Ti': [, 126, 70], 'RTX 5070': [160], 'RTX 5060': [107], 'RX 9070 XT': [, 130, 68] } } },
+  { name: 'Overwatch', set: 'Epic', cpu: 620, top: 600, rough: 'Few cards tested', at: { 'RTX 5070 Ti': [, 300, 169], 'RX 9070 XT': [, 258, 137] },
+    low: { set: 'Medium', cpu: 620, rough: 'Few cards tested', at: { 'RTX 5070 Ti': [, 569, 303], 'RX 9070 XT': [, 581, 291] } } },
+  { name: 'Counter-Strike 2', set: 'High', cpu: 750, at: { 'RTX 5090': [, 623], 'RTX 5080': [, 470], 'RTX 5070 Ti': [, 429], 'RTX 5070': [, 356], 'RTX 5060 Ti 16': [, 255], 'RTX 5060 Ti 8': [, 255], 'RTX 5060': [, 227], 'RTX 5050': [, 174], 'RX 9070 XT': [, 434], 'RX 9070': [, 405], 'RX 9070 GRE': [, 308], 'RX 9060 XT': [, 239] },
+    low: { set: 'Medium', cpu: 800, at: { 'RTX 5070 Ti': [, 637, 366], 'RTX 3050 8': [210], 'RTX 3050': [178], 'RX 9070 XT': [, 728, 455], 'RX 7600': [308], 'RX 6500 XT': [175] } } },
+  { name: 'Minecraft', set: 'Java with shaders', cpu: 350, rough: 'One card tested', at: { 'RTX 5060': [111] },
+    low: { set: 'Java, no shaders', cpu: 850, rough: 'One card tested', at: { 'RTX 5060': [760] } } },
   { name: 'GTA V Enhanced', set: 'Very High', cpu: 230, top: 160, rough: 'Few cards tested', at: { 'RTX 5070 Ti': [, , 139], 'RX 9070 XT': [, , 121] } },
-  { name: 'Forza Horizon 6', set: 'Extreme', cpu: 215, at: { 'RTX 5090': [204, 187, 151], 'RTX 5080': [172, 142, 108], 'RTX 5070 Ti': [163, 132, 99], 'RTX 5070': [139, 112, 81], 'RTX 5060 Ti 16': [108, 85, 61], 'RTX 5060 Ti 8': [83, 63, 45], 'RTX 5060': [74, 57, 37], 'RTX 5050': [50, 39, 26], 'RTX 3050 8': [39, 30, 22], 'RX 9070 XT': [136, 117, 90], 'RX 9070': [132, 112, 85], 'RX 9060 XT': [95, 77, 55], 'RX 6800': [76, 63, 46], 'RX 6750 XT': [71, 57, 41], 'RX 7600': [47, 36, 28], 'RX 6650 XT': [44, 33, 24], 'Arc B580': [83, 67, 49] } },
-  { name: 'Cyberpunk 2077', set: 'Ultra', cpu: 150, at: { 'RTX 5090': [157, 135, 61.5], 'RTX 5080': [143, 93.5, 42.6], 'RTX 5070 Ti': [126, 80.9, 35], 'RTX 5070': [119, 69.3, 31], 'RTX 5060 Ti 16': [86.5, 51.1, 22.5], 'RTX 5060 Ti 8': [86.7, 50.1, 20.8], 'RTX 5060': [70.7, 42.1, 17.2], 'RTX 5050': [59.2, 32.1, 12.6], 'RX 9070 XT': [128, 81.8, 37.2], 'RX 9070': [116, 73.5, 32], 'RX 9070 GRE': [100, 62.6, 26.8], 'RX 9060 XT': [79.2, 47.2, 20], 'Arc B580': [84.1, 56.5, 27.3] } }
+  { name: 'Forza Horizon 6', set: 'Extreme', cpu: 215, at: { 'RTX 5090': [204, 187, 151], 'RTX 5080': [172, 142, 108], 'RTX 5070 Ti': [163, 132, 99], 'RTX 5070': [139, 112, 81], 'RTX 5060 Ti 16': [108, 85, 61], 'RTX 5060 Ti 8': [83, 63, 45], 'RTX 5060': [74, 57, 37], 'RTX 5050': [50, 39, 26], 'RTX 3050 8': [39, 30, 22], 'RX 9070 XT': [136, 117, 90], 'RX 9070': [132, 112, 85], 'RX 9060 XT': [95, 77, 55], 'RX 6800': [76, 63, 46], 'RX 6750 XT': [71, 57, 41], 'RX 7600': [47, 36, 28], 'RX 6650 XT': [44, 33, 24], 'Arc B580': [83, 67, 49] },
+    low: { set: 'Low', cpu: 340, at: { 'RTX 5070 Ti': [, 255], 'RX 9070 XT': [, 226] } } },
+  { name: 'Cyberpunk 2077', set: 'Ultra', cpu: 150, at: { 'RTX 5090': [157, 135, 61.5], 'RTX 5080': [143, 93.5, 42.6], 'RTX 5070 Ti': [126, 80.9, 35], 'RTX 5070': [119, 69.3, 31], 'RTX 5060 Ti 16': [86.5, 51.1, 22.5], 'RTX 5060 Ti 8': [86.7, 50.1, 20.8], 'RTX 5060': [70.7, 42.1, 17.2], 'RTX 5050': [59.2, 32.1, 12.6], 'RX 9070 XT': [128, 81.8, 37.2], 'RX 9070': [116, 73.5, 32], 'RX 9070 GRE': [100, 62.6, 26.8], 'RX 9060 XT': [79.2, 47.2, 20], 'Arc B580': [84.1, 56.5, 27.3] },
+    low: { set: 'Low', cpu: 220, at: { 'RTX 3050 8': [76], 'RTX 3050': [58], 'RX 7600': [117], 'RX 6500 XT': [43] } } }
 ];
 export const SIZES = ['1080p', '1440p', '4K'];
 export function chip(p) {
@@ -38,24 +48,37 @@ export const pace = p => CPU[p.name] ?? CPU[p.name.replace(/F$/, '')] ?? null;
 function card(g, c, r) {
   const own = g.at[c], ratio = (a, b, i, j) => SPEED[a][i] / SPEED[b][j];
   if (own?.[r]) return own[r];
-  if (own) { const near = [0, 1, 2].filter(i => own[i]).sort((a, b) => Math.abs(a - r) - Math.abs(b - r))[0]; return own[near] * ratio(c, c, r, near); }
-  const maker = c.split(' ')[0], tested = Object.keys(g.at), like = tested.filter(k => k.startsWith(maker)), gap = k => Math.abs(Math.log(ratio(k, c, 0, 0))), from = (like.length ? like : tested).sort((a, b) => gap(a) - gap(b))[0];
-  return card(g, from, r) * ratio(c, from, r, r);
+  if (own) return own[near(own, r)] * ratio(c, c, r, near(own, r));
+  const from = like(g.at, c); return card(g, from, r) * ratio(c, from, r, r);
 }
+// the same at low settings: how much the closest tested card gained from them, applied to this card's own high settings FPS
+function cardLow(g, c, r) {
+  const own = g.low.at[c]; if (own?.[r]) return own[r];
+  if (own) { const n = near(own, r); return own[n] * card(g, c, r) / card(g, c, n); }
+  const from = like(g.low.at, c); return cardLow(g, from, r) * card(g, c, r) / card(g, from, r);
+}
+const near = (own, r) => [0, 1, 2].filter(i => own[i]).sort((a, b) => Math.abs(a - r) - Math.abs(b - r))[0];
+function like(at, c) { const L = Object.keys(at), same = L.filter(k => k.split(' ')[0] === c.split(' ')[0]), gap = k => Math.abs(Math.log(SPEED[k][0] / SPEED[c][0])); return (same.length ? same : L).sort((a, b) => gap(a) - gap(b))[0]; }
 // two limits at once: close to the lower one, and a little under it when they are near each other
 const both = (a, b) => (a ** -8 + b ** -8) ** (-1 / 8);
-function run(g, c, speed, r) {
-  let best = 0; for (let i = 2; i >= r; i--) { const raw = card(g, c, i); best = Math.max(best, raw * Math.min(1, both(raw, g.cpu * speed / 97) / both(raw, g.cpu))); }
+function run(g, c, speed, r, low) {
+  const m = low && g.low || g; let best = 0;
+  for (let i = 2; i >= r; i--) {
+    const raw = m === g ? card(g, c, i) : cardLow(g, c, i), feed = both(raw, m.cpu * speed / 97);
+    // a tested number already holds what the test's own processor could do, a worked out one does not
+    best = Math.max(best, m.at[c]?.[i] ? raw * Math.min(1, feed / both(raw, m.cpu)) : feed);
+  }
   return Math.min(best, g.top || Infinity);
 }
 export const neat = n => n < 60 ? Math.round(n) : Math.round(n / 5) * 5;
-// every game at one screen size (0, 1 or 2), or null when a part is missing
-export function fps(build, r) {
+const why = (g, low) => low && !g.low ? 'No test found at low settings' : (low ? g.low : g).rough ? `${(low ? g.low : g).rough}, so a rough guess` : '';
+// every game at one screen size (0, 1 or 2), at high or low settings, or null when a part is missing
+export function fps(build, r, low = false) {
   const c = build.gpu && chip(build.gpu), s = build.cpu && pace(build.cpu); if (!c || !s) return null;
-  return GAMES.map(g => ({ name: g.name, set: g.set, rough: g.rough || '', fps: neat(run(g, c, s, r)) }));
+  return GAMES.map(g => ({ name: g.name, set: (low && g.low || g).set, note: why(g, low), fps: neat(run(g, c, s, r, low)) }));
 }
 // how much of the card's speed the processor leaves unused at 1080p, 0 to 1
-export function held(build) {
+export function held(build, low = false) {
   const c = build.gpu && chip(build.gpu), s = build.cpu && pace(build.cpu); if (!c || !s) return 0;
-  return 1 - GAMES.reduce((a, g) => a + run(g, c, s, 0) / run(g, c, 97, 0), 0) / GAMES.length;
+  return Math.max(0, 1 - GAMES.reduce((a, g) => a + run(g, c, s, 0, low) / run(g, c, 97, 0, low), 0) / GAMES.length);
 }

@@ -2,7 +2,7 @@
 import * as T from '../vendor/three/three.module.js';
 import { unpack } from './pack.js';
 import { GLTFLoader } from '../vendor/three/addons/loaders/GLTFLoader.js';
-import { backdrop, studio, Table } from './void.js';
+import { backdrop, studio, Table, LITE } from './void.js';
 import { Orbit } from './orbit.js';
 import { Cables } from './cables.js';
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, small = Math.min(innerWidth, innerHeight) < 700;
@@ -50,6 +50,8 @@ export class Stage {
     this.orb = new Orbit(this.cv, { ...this.world(VIEWS.side), yaw: .9, dist: 1.9, pmin: -.04, pmax: 1.35, min: .16, max: 1.9 });
     addEventListener('resize', () => this.size()); this.size(); let last = performance.now(); R.setAnimationLoop(t => { const dt = Math.min(.05, (t - last) / 1000); last = t; this.step(dt); });
   }
+  // light or dark surroundings. One frame is drawn straight away, so the switch never shows a mix of the two
+  light(on) { LITE.value = +on; this.R.setClearColor(on ? 0xf0eef9 : 0, this.R.getClearAlpha()); this.table.dim.opacity = on ? .26 : .5; this.S.environmentIntensity = on ? 1.2 : .95; this.step(0); }
   far() { return this.cam.aspect < .8 ? 1.5 : 1; }
   room() { return this.parts.case?.p.room || {}; }
   // roof radiators hang under this case's own roof and clear its front glass: mm to the front, to the back, up
