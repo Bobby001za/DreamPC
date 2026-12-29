@@ -2,7 +2,7 @@
 import { pick } from './offers.js';
 import { drives, freeKey, sata, needs, holds, bayText } from './bays.js';
 import { fanClash } from './fans.js';
-export const STEPS = [['case', 'Case'], ['board', 'Motherboard'], ['cpu', 'Processor'], ['cooler', 'Cooler'], ['ram', 'Memory'], ['gpu', 'Graphics card'], ['ssd', 'Storage'], ['psu', 'Power supply']];
+export const STEPS = [['case', 'Case'], ['board', 'Motherboard'], ['cpu', 'Processor'], ['cooler', 'Cooler'], ['ram', 'Memory'], ['ssd', 'Storage'], ['gpu', 'Graphics card'], ['psu', 'Power supply']];
 // not part of the PC itself, so the PC is complete without them
 export const DESK = [['monitor', 'Monitor'], ['keyboard', 'Keyboard'], ['mouse', 'Mouse']];
 // why a part cannot go into this build, or '' when it fits
@@ -109,7 +109,7 @@ export function advice(build) {
 }
 // whole PCs to start from
 export const READY = [
-  ['First PC', 'gamdias-aura-gc2-elite-white msi-a520m-a-pro amd-ryzen-5-5500f gamdias-boreas-e1-410-mono-air-cooler klevv-bolt-x-16gb-3600mhz-ddr4 palit-geforce-rtx-3050-stormx-6gb kingspec-xg7000-1tb gamdias-helios-e1-750-750w'],
-  ['Gaming PC', 'antec-c3-argb-black msi-mag-b850-tomahawk-max-wifi-ii amd-ryzen-7-7800x3d antec-omni-matrix-360-argb-black teamgroup-t-force-delta-rgb-32gb-6000 asus-prime-5070ti-oc wd-blue-sn5100-2tb cooler-master-elite-gold-1000'],
-  ['Dream PC', 'asus-rog-hyperion-gr701-white asus-rog-crosshair-x870e-dark-hero amd-ryzen-9-9950x3d2-dual-edition antec-skeleton-matrix-360-argb-liquid-cooler-white klevv-cras-v-rgb-32gb-ddr5-7200-white asus-rog-astral-rtx-5090-oc-32gb western-digital-wd-blue-sn5100-4tb asus-rog-thor-1600w-titanium']
+  ['First PC', 'gamdias-aura-gc2-elite-white msi-a520m-a-pro amd-ryzen-5-5500f gamdias-boreas-e1-410-mono-air-cooler klevv-bolt-x-16gb-3600mhz-ddr4 kingspec-xg7000-1tb palit-geforce-rtx-3050-stormx-6gb gamdias-helios-e1-750-750w'],
+  ['Gaming PC', 'antec-c3-argb-black msi-mag-b850-tomahawk-max-wifi-ii amd-ryzen-7-7800x3d antec-omni-matrix-360-argb-black teamgroup-t-force-delta-rgb-32gb-6000 wd-blue-sn5100-2tb asus-prime-5070ti-oc cooler-master-elite-gold-1000'],
+  ['Dream PC', 'asus-rog-hyperion-gr701-white asus-rog-crosshair-x870e-dark-hero amd-ryzen-9-9950x3d2-dual-edition antec-skeleton-matrix-360-argb-liquid-cooler-white klevv-cras-v-rgb-32gb-ddr5-7200-white western-digital-wd-blue-sn5100-4tb asus-rog-astral-rtx-5090-oc-32gb asus-rog-thor-1600w-titanium']
 ].map(([n, s]) => [n, s.split(' ')]);
