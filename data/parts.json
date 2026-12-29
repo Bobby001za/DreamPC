@@ -53318,6 +53318,3380 @@
    ]
   },
   {
+   "id": "aerocool-p500c-black",
+   "kind": "case",
+   "brand": "AeroCool",
+   "name": "P500C Black",
+   "code": "P500C-G-BK-v1",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_aer_p500cb.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 475.8,
+    "low": 82,
+    "psu": 204
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 450,
+    "cooler": 162,
+    "psu": 229,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "475.8 x 285 x 398 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "450 mm"
+    ],
+    [
+     "Tallest cooler",
+     "162 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\", or 1 x 3.5\" and 2 x 2.5\", or 3 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/aerocool-p500c-g-bk-v1-p500c-curved-tempered-glass-steel-black-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "aerocool-p500c-white",
+   "kind": "case",
+   "brand": "AeroCool",
+   "name": "P500C White",
+   "code": "P500C-G-WT-v1",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_aer_p500cw.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 475.8,
+    "low": 82,
+    "psu": 204
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 450,
+    "cooler": 162,
+    "psu": 229,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "475.8 x 285 x 398 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "450 mm"
+    ],
+    [
+     "Tallest cooler",
+     "162 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\", or 1 x 3.5\" and 2 x 2.5\", or 3 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 886,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-P500C-ARGB-Panoramic-Tempered-Glass-Mid-Tower-ATX-Case-White"
+    },
+    {
+     "store": "Wootware",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/aerocool-p500c-g-wt-v1-p500c-curved-tempered-glass-steel-white-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "aerocool-b509a-flow-black",
+   "kind": "case",
+   "brand": "AeroCool",
+   "name": "B509A Flow Black",
+   "code": "B509A-FLOW",
+   "tag": "Mid tower, 6 fans included",
+   "model": "assets/case_aer_b509.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 400.55,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 340,
+    "cooler": 158,
+    "psu": 185,
+    "rad": 0,
+    "bays": [
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      5
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "400.55 x 206.5 x 450.5 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "340 mm"
+    ],
+    [
+     "Tallest cooler",
+     "158 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 140 mm ARGB, 3 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\", or 1 x 3.5\" and 5 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 716,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-B509A-FLOW-Fixed-Mode-ARGB-Tempered-Glass-Mid-Tower-ATX-Case-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 776,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/aerocool-b509a-flow-rgb-tempered-glass-steel-black-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "aerocool-p500a-black",
+   "kind": "case",
+   "brand": "AeroCool",
+   "name": "P500A Black",
+   "code": "ACL-P500A-BK-FRPB",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_aer_p500ab.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 460,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 420,
+    "cooler": 180,
+    "psu": 280,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "460 x 235 x 480 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "420 mm"
+    ],
+    [
+     "Tallest cooler",
+     "180 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 1 x 2.5\", or 1 x 3.5\" and 2 x 2.5\", or 3 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1274,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-P500A-ARGB-Tempered-Glass-Mid-Tower-ATX-Case-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 1327,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/aerocool-acl-p500a-bk-frpb-p500a-argb-tempered-glass-steel-black-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "aerocool-p500a-white",
+   "kind": "case",
+   "brand": "AeroCool",
+   "name": "P500A White",
+   "code": "ACL-P500A-WT-FRPW",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_aer_p500aw.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 460,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 420,
+    "cooler": 180,
+    "psu": 280,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "460 x 235 x 480 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "420 mm"
+    ],
+    [
+     "Tallest cooler",
+     "180 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 1 x 2.5\", or 1 x 3.5\" and 2 x 2.5\", or 3 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1274,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-P500A-ARGB-Tempered-Glass-Mid-Tower-ATX-Case-White"
+    },
+    {
+     "store": "Wootware",
+     "price": 1327,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/aerocool-acl-p500a-wt-frpw-p500a-argb-tempered-glass-steel-white-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "aerocool-trinity-mini-black",
+   "kind": "case",
+   "brand": "AeroCool",
+   "name": "Trinity Mini Black",
+   "code": "ACCS-PV32133.11",
+   "tag": "Micro-ATX tower, 3 fans included",
+   "model": "assets/case_aer_trin.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 297,
+    "cooler": 158,
+    "psu": 159,
+    "rad": 0,
+    "bays": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "353.4 x 206.5 x 385 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "297 mm"
+    ],
+    [
+     "Tallest cooler",
+     "158 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 140 mm RGB, 1 x 120 mm RGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 1 x 2.5\", or 1 x 3.5\" and 2 x 2.5\", or 3 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 716,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-TRINITY-MINI-ARGB-Tempered-Glass-Mini-Tower-Micro-ATX-Case-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 776,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/aerocool-accs-pv32133-11-trinity-mini-rgb-tempered-glass-black-micro-atx-mini-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "id-cooling-view-510-argb-black",
+   "kind": "case",
+   "brand": "ID-COOLING",
+   "name": "VIEW 510 ARGB Black",
+   "code": "VIEW-510-ARGB",
+   "tag": "Micro-ATX tower, 4 fans included",
+   "model": "assets/case_idc_view.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 440,
+    "low": 65,
+    "psu": 187
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 407,
+    "cooler": 162,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "428 x 280 x 415 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "407 mm"
+    ],
+    [
+     "Tallest cooler",
+     "162 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\", or 1 x 3.5\" and 1 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/id-cooling-view-510-argb-tempered-glass-steel-mesh-black-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "id-cooling-ware-310-argb-black",
+   "kind": "case",
+   "brand": "ID-COOLING",
+   "name": "WARE 310 ARGB Black",
+   "code": "WARE-310-ARGB",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_idc_ware.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 320,
+    "cooler": 160,
+    "rad": 0,
+    "bays": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "360 x 200 x 450 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "320 mm"
+    ],
+    [
+     "Tallest cooler",
+     "160 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "1 x 3.5\" and 1 x 2.5\", or 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/id-cooling-ware-310-argb-tempered-glass-steel-mesh-black-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "id-cooling-flow-500-air-black",
+   "kind": "case",
+   "brand": "ID-COOLING",
+   "name": "FLOW 500 AIR Black",
+   "code": "FLOW-500-AIR",
+   "tag": "Micro-ATX tower, 3 fans included",
+   "model": "assets/case_idc_flow.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 440,
+    "low": 130,
+    "psu": 252
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 403,
+    "cooler": 180,
+    "psu": 180,
+    "rad": 360,
+    "bays": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "435 x 242 x 350 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "403 mm"
+    ],
+    [
+     "Tallest cooler",
+     "180 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm"
+    ],
+    [
+     "About this 3D model",
+     "Power supply shown behind the board, so the model is 35 mm wider than the real case"
+    ],
+    [
+     "Drive bays",
+     "1 x 3.5\" and 1 x 2.5\", or 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1099,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/id-cooling-flow-500-air-tempered-glass-steel-mesh-black-micro-atx-mini-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "montech-king-15-pro-black",
+   "kind": "case",
+   "brand": "Montech",
+   "name": "KING 15 PRO Black",
+   "code": "KING-15-PRO-BK",
+   "tag": "Micro-ATX tower, 4 fans included",
+   "model": "assets/case_mon_king.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 450,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 435,
+    "cooler": 187,
+    "psu": 180,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "450 x 245 x 423 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "435 mm"
+    ],
+    [
+     "Tallest cooler",
+     "187 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "About this 3D model",
+     "Power supply shown at the bottom. The real case holds it behind the front panel, so it is lower"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\", or 1 x 3.5\" and 1 x 2.5\", or 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1349,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/montech-king-15-pro-argb-curved-tempered-glass-black-micro-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "montech-sky-3-black",
+   "kind": "case",
+   "brand": "Montech",
+   "name": "SKY 3 Black",
+   "code": "SKY-3-BK",
+   "tag": "Mid tower, 3 fans included",
+   "model": "assets/case_mon_sky.glb.gz",
+   "room": {
+    "top": 490.5,
+    "deep": 467.5,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 445,
+    "cooler": 185,
+    "psu": 160,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "467.5 x 240 x 490.5 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "445 mm"
+    ],
+    [
+     "Tallest cooler",
+     "185 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/montech-sky-3-tempered-glass-black-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "huntkey-gs450c-black",
+   "kind": "case",
+   "brand": "Huntkey",
+   "name": "GS450C Black",
+   "code": "GS450C",
+   "tag": "Mid tower, no fans included",
+   "model": "assets/case_hun_gs.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 320,
+    "cooler": 160,
+    "psu": 160,
+    "rad": 0,
+    "bays": [
+     [
+      2,
+      2
+     ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "360 x 200 x 450 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "320 mm"
+    ],
+    [
+     "Tallest cooler",
+     "160 mm"
+    ],
+    [
+     "Fans included",
+     "None"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 544,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/huntkey-gs450c-tempered-glass-black-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ],
+   "note": "Sold without fans. You can choose real ones under Case fans."
+  },
+  {
+   "id": "huntkey-bu530-black",
+   "kind": "case",
+   "brand": "Huntkey",
+   "name": "BU530 Black",
+   "code": "BU530",
+   "tag": "Mid tower, no fans included",
+   "model": "assets/case_hun_bu.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 320,
+    "cooler": 160,
+    "psu": 160,
+    "rad": 0,
+    "bays": [
+     [
+      2,
+      2
+     ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "365 x 200 x 445 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "320 mm"
+    ],
+    [
+     "Tallest cooler",
+     "160 mm"
+    ],
+    [
+     "Fans included",
+     "None"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 571,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/huntkey-bu530-black-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ],
+   "note": "Sold without fans. You can choose real ones under Case fans."
+  },
+  {
+   "id": "huntkey-gx760a-fortune-black",
+   "kind": "case",
+   "brand": "Huntkey",
+   "name": "GX760A Fortune Black",
+   "code": "GX760A",
+   "tag": "Mid tower, no fans included",
+   "model": "assets/case_hun_gx.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 440,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 400,
+    "cooler": 160,
+    "rad": 360,
+    "bays": [
+     [
+      1,
+      1
+     ]
+    ],
+    "fans": {
+     "side": "side",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "424 x 215 x 465 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "400 mm"
+    ],
+    [
+     "Tallest cooler",
+     "160 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "None listed by the shop"
+    ],
+    [
+     "Drive bays",
+     "1 x 3.5\" and 1 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 919,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/huntkey-gx760a-fortune-tempered-glass-black-steel-atx-mid-tower-desktop-chassis-710-434760d4r6.html"
+    }
+   ],
+   "note": "Sold without fans. You can choose real ones under Case fans."
+  },
+  {
+   "id": "lian-li-lancool-207-digital-black",
+   "kind": "case",
+   "brand": "Lian Li",
+   "name": "LANCOOL 207 Digital Black",
+   "code": "G99.LAN207DX.00",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_lian_207d.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 460,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 375,
+    "cooler": 180,
+    "psu": 160,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "455.6 x 219 x 456 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "375 mm"
+    ],
+    [
+     "Tallest cooler",
+     "180 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 140 mm, 2 x 120 mm"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\", or 1 x 3.5\" and 1 x 2.5\", or 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 2199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/lian-li-g99-lan207dx-00-lancool-207-digital-clear-tempered-glass-black-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "apnx-v1-black",
+   "kind": "case",
+   "brand": "APNX",
+   "name": "V1 Black",
+   "code": "V1-BK-v1",
+   "tag": "Mid tower, no fans included",
+   "model": "assets/case_apx_v1b.glb.gz",
+   "room": {
+    "top": 485.5,
+    "deep": 500,
+    "low": 0,
+    "psu": 122
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 395,
+    "cooler": 170,
+    "psu": 220,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      4
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "fans": {
+     "side": "side",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "500 x 290 x 485.5 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "395 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "None listed by the shop"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1212,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-APNX-V1-Tempered-Glass-Mid-Tower-ATX-Case-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 1399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/apnx-v1-black-tempered-glass-steel-atx-mid-tower-desktop-chassis-v1-bk-v1.html"
+    }
+   ],
+   "note": "Sold without fans. You can choose real ones under Case fans."
+  },
+  {
+   "id": "apnx-v1-argb-black",
+   "kind": "case",
+   "brand": "APNX",
+   "name": "V1 ARGB Black",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_apx_v1ab.glb.gz",
+   "room": {
+    "top": 485.5,
+    "deep": 500,
+    "low": 0,
+    "psu": 122
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 395,
+    "cooler": 170,
+    "psu": 220,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      4
+     ],
+     [
+      0,
+      6
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "500 x 290 x 485.5 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "395 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1759,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-APNX-V1-ARGB-Tempered-Glass-Mid-Tower-ATX-Case-Black"
+    }
+   ]
+  },
+  {
+   "id": "apnx-v1-argb-white",
+   "kind": "case",
+   "brand": "APNX",
+   "name": "V1 ARGB White",
+   "code": "APCM-VI01443.21",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_apx_v1aw.glb.gz",
+   "room": {
+    "top": 485.5,
+    "deep": 500,
+    "low": 0,
+    "psu": 122
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 395,
+    "cooler": 170,
+    "psu": 220,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      4
+     ],
+     [
+      0,
+      6
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "500 x 290 x 485.5 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "395 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 2002,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-APNX-V1-ARGB-Tempered-Glass-Mid-Tower-ATX-Case-White"
+    }
+   ]
+  },
+  {
+   "id": "apnx-v1-argb-walnut-black",
+   "kind": "case",
+   "brand": "APNX",
+   "name": "V1 ARGB Black Walnut",
+   "code": "V1-W-BK-v3",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_apx_v1wb.glb.gz",
+   "room": {
+    "top": 485.5,
+    "deep": 500,
+    "low": 0,
+    "psu": 122
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 395,
+    "cooler": 170,
+    "psu": 220,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      4
+     ],
+     [
+      0,
+      6
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "500 x 290 x 485.5 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "395 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 2172,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-APNX-V1-ARGB-Tempered-Glass-Mid-Tower-ATX-Case-with-Wooden-Accents-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 2262,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/aerocool-v1-w-bk-v3-apnx-v1-tempered-glass-premium-black-solid-walnut-mid-tower-atx-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "apnx-v1-argb-wood-white",
+   "kind": "case",
+   "brand": "APNX",
+   "name": "V1 ARGB White Wood",
+   "code": "V1-W-WT-v3",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_apx_v1ww.glb.gz",
+   "room": {
+    "top": 485.5,
+    "deep": 500,
+    "low": 0,
+    "psu": 122
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 395,
+    "cooler": 170,
+    "psu": 220,
+    "rad": 360,
+    "bays": [
+     [
+      2,
+      4
+     ],
+     [
+      0,
+      6
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "500 x 290 x 485.5 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "395 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 2366,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-APNX-V1-ARGB-Tempered-Glass-Mid-Tower-ATX-Case-with-Wooden-Accents-White"
+    }
+   ]
+  },
+  {
+   "id": "apnx-c1-r-black",
+   "kind": "case",
+   "brand": "APNX",
+   "name": "C1-R ARGB Black",
+   "code": "C1-R-BK-v1",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_apx_c1b.glb.gz",
+   "room": {
+    "top": 502,
+    "deep": 464,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 395,
+    "cooler": 166,
+    "psu": 270,
+    "rad": 360,
+    "bays": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "464 x 230 x 502 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "395 mm"
+    ],
+    [
+     "Tallest cooler",
+     "166 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "3 x 3.5\", or 2 x 3.5\" and 1 x 2.5\", or 1 x 3.5\" and 2 x 2.5\", or 3 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1699,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/apnx-c1-r-bk-v1-c1-r-argb-tempered-glass-black-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "apnx-c1-r-white",
+   "kind": "case",
+   "brand": "APNX",
+   "name": "C1-R ARGB White",
+   "code": "C1-R-WT-V1",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_apx_c1w.glb.gz",
+   "room": {
+    "top": 502,
+    "deep": 464,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 395,
+    "cooler": 166,
+    "psu": 270,
+    "rad": 360,
+    "bays": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "464 x 230 x 502 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "395 mm"
+    ],
+    [
+     "Tallest cooler",
+     "166 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "3 x 3.5\", or 2 x 3.5\" and 1 x 2.5\", or 1 x 3.5\" and 2 x 2.5\", or 3 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1692,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/AeroCool-APNX-C1-R-ARGB-Tempered-Glass-Mid-Tower-ATX-Case-White"
+    },
+    {
+     "store": "Wootware",
+     "price": 1763,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/apnx-c1-r-wt-v1-c1-r-argb-tempered-glass-white-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "havn-bf-360-black",
+   "kind": "case",
+   "brand": "HAVN",
+   "name": "BF 360 Black",
+   "code": "HVN-CA-BF360-02",
+   "tag": "Large mid tower, no fans included",
+   "model": "assets/case_hav_bfb.glb.gz",
+   "room": {
+    "top": 522.6,
+    "deep": 515,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 410,
+    "cooler": 195,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120,
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "515 x 254 x 522.6 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "410 mm"
+    ],
+    [
+     "Tallest cooler",
+     "195 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "None"
+    ],
+    [
+     "Drive bays",
+     "3 x 3.5\", or 2 x 3.5\" and 2 x 2.5\", or 1 x 3.5\" and 4 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 2123,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/HAVN-BF-360-Tempered-Glass-Mid-Tower-E-ATX-Case-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 2199,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/havn-hvn-ca-bf360-02-bf-360-tempered-glass-black-sgcc-steel-e-atx-mid-tower-desktop-chassis.html"
+    },
+    {
+     "store": "FirstShop",
+     "price": 2750,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.firstshop.co.za/products/havn-bf-360-tempered-glass-e-atx-mid-tower-gaming-pc-case-black-hvn-ca-bf360-02-378802"
+    }
+   ],
+   "note": "Sold without fans. You can choose real ones under Case fans."
+  },
+  {
+   "id": "havn-bf-360-white",
+   "kind": "case",
+   "brand": "HAVN",
+   "name": "BF 360 White",
+   "code": "HVN-CA-BF360-01",
+   "tag": "Large mid tower, no fans included",
+   "model": "assets/case_hav_bfw.glb.gz",
+   "room": {
+    "top": 522.6,
+    "deep": 515,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 410,
+    "cooler": 195,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120,
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "515 x 254 x 522.6 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "410 mm"
+    ],
+    [
+     "Tallest cooler",
+     "195 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "None"
+    ],
+    [
+     "Drive bays",
+     "3 x 3.5\", or 2 x 3.5\" and 2 x 2.5\", or 1 x 3.5\" and 4 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 2123,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/HAVN-BF-360-Tempered-Glass-Mid-Tower-E-ATX-Case-White"
+    },
+    {
+     "store": "Wootware",
+     "price": 2199,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/havn-hvn-ca-bf360-01-bf-360-tempered-glass-white-sgcc-steel-e-atx-mid-tower-desktop-chassis.html"
+    },
+    {
+     "store": "FirstShop",
+     "price": 2750,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.firstshop.co.za/products/havn-bf-360-tempered-glass-e-atx-mid-tower-gaming-pc-case-white-378801"
+    }
+   ],
+   "note": "Sold without fans. You can choose real ones under Case fans."
+  },
+  {
+   "id": "havn-bf-360-flow-black",
+   "kind": "case",
+   "brand": "HAVN",
+   "name": "BF 360 Flow Black",
+   "code": "HVN-CA-BF360-04",
+   "tag": "Large mid tower, 3 fans included",
+   "model": "assets/case_hav_bffb.glb.gz",
+   "room": {
+    "top": 522.6,
+    "deep": 515,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 410,
+    "cooler": 195,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      6
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "515 x 254 x 522.6 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "410 mm"
+    ],
+    [
+     "Tallest cooler",
+     "195 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 180 mm, 1 x 140 mm"
+    ],
+    [
+     "Drive bays",
+     "3 x 3.5\", or 2 x 3.5\" and 2 x 2.5\", or 1 x 3.5\" and 4 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 3021,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/HAVN-BF-360-FLOW-Tempered-Glass-Mid-Tower-E-ATX-Case-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 3099,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/havn-hvn-ca-bf360-04-bf-360-flow-tempered-glass-black-sgcc-steel-e-atx-mid-tower-desktop-chassis.html"
+    },
+    {
+     "store": "FirstShop",
+     "price": 3899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.firstshop.co.za/products/havn-bf-360-flow-tempered-glass-e-atx-mid-tower-gaming-pc-case-black-hvn-ca-bf360-04-378804"
+    }
+   ]
+  },
+  {
+   "id": "havn-bf-360-flow-white",
+   "kind": "case",
+   "brand": "HAVN",
+   "name": "BF 360 Flow White",
+   "code": "HVN-CA-BF360-03",
+   "tag": "Large mid tower, 3 fans included",
+   "model": "assets/case_hav_bffw.glb.gz",
+   "room": {
+    "top": 522.6,
+    "deep": 515,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 410,
+    "cooler": 195,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      6
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "515 x 254 x 522.6 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "410 mm"
+    ],
+    [
+     "Tallest cooler",
+     "195 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 180 mm, 1 x 140 mm"
+    ],
+    [
+     "Drive bays",
+     "3 x 3.5\", or 2 x 3.5\" and 2 x 2.5\", or 1 x 3.5\" and 4 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 3021,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/HAVN-BF-360-FLOW-Tempered-Glass-Mid-Tower-E-ATX-Case-White"
+    },
+    {
+     "store": "Wootware",
+     "price": 3099,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/havn-hvn-ca-bf360-03-bf-360-flow-tempered-glass-white-sgcc-steel-e-atx-mid-tower-desktop-chassis.html"
+    },
+    {
+     "store": "FirstShop",
+     "price": 3899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.firstshop.co.za/products/havn-bf-360-flow-tempered-glass-e-atx-mid-tower-gaming-pc-case-white-hvn-ca-bf360-03-378803"
+    }
+   ]
+  },
+  {
+   "id": "havn-hs-420-black",
+   "kind": "case",
+   "brand": "HAVN",
+   "name": "HS 420 Black",
+   "code": "HVN-CA-HS420-06",
+   "tag": "Large mid tower, no fans included",
+   "model": "assets/case_hav_hs.glb.gz",
+   "room": {
+    "top": 547,
+    "deep": 541,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 480,
+    "cooler": 185,
+    "psu": 220,
+    "rad": 360,
+    "bays": [
+     [
+      4,
+      0
+     ],
+     [
+      0,
+      8
+     ]
+    ],
+    "fans": {
+     "side": "side",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120,
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "541 x 259.5 x 547 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "480 mm"
+    ],
+    [
+     "Tallest cooler",
+     "185 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "None"
+    ],
+    [
+     "Drive bays",
+     "4 x 3.5\", or 8 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 3189,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/havn-hvn-ca-hs420-06-hs-420-panoramic-unisheet-glass-black-sgcc-steel-e-atx-mid-tower-desktop-chassis.html"
+    }
+   ],
+   "note": "Sold without fans. You can choose real ones under Case fans."
+  },
+  {
+   "id": "arctic-xtender-vg-tinted-black",
+   "kind": "case",
+   "brand": "ARCTIC",
+   "name": "Xtender VG Tinted Black",
+   "code": "ACPCC00016A",
+   "tag": "Large mid tower, 5 fans included",
+   "model": "assets/case_arc_xb.glb.gz",
+   "room": {
+    "top": 529,
+    "deep": 529,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 482,
+    "cooler": 171,
+    "psu": 318,
+    "rad": 420,
+    "bays": [
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      0,
+      6
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "529 x 231 x 529 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "482 mm"
+    ],
+    [
+     "Tallest cooler",
+     "171 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 420 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 140 mm ARGB, 2 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\", or 1 x 3.5\" and 5 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 5076,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/arctic-acpcc00016a-xtender-vg-tinted-tempered-glass-black-e-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "arctic-xtender-white",
+   "kind": "case",
+   "brand": "ARCTIC",
+   "name": "Xtender White",
+   "code": "ACPCC00014A",
+   "tag": "Large mid tower, 5 fans included",
+   "model": "assets/case_arc_xw.glb.gz",
+   "room": {
+    "top": 529,
+    "deep": 529,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 482,
+    "cooler": 171,
+    "psu": 318,
+    "rad": 420,
+    "bays": [
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      0,
+      6
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "529 x 231 x 529 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "482 mm"
+    ],
+    [
+     "Tallest cooler",
+     "171 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 420 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 140 mm ARGB, 2 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\", or 1 x 3.5\" and 5 x 2.5\", or 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 4878,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/arctic-acpcc00014a-xtender-tinted-tempered-glass-white-e-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "corsair-warthog-black",
+   "kind": "case",
+   "brand": "Corsair",
+   "name": "WARTHOG Black",
+   "code": "CC-9011349-WW",
+   "tag": "Large mid tower, no fans included",
+   "model": "assets/case_cor_warb.glb.gz",
+   "room": {
+    "top": 546,
+    "deep": 534,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 430,
+    "cooler": 190,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      1,
+      2
+     ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "534 x 284 x 546 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "430 mm"
+    ],
+    [
+     "Tallest cooler",
+     "190 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "None"
+    ],
+    [
+     "Drive bays",
+     "1 x 3.5\" and 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 3458,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/Corsair-WARTHOG-Tempered-Glass-Mid-Tower-E-ATX-Case-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 3565,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-cc-9011349-ww-warthog-black-tempered-glass-airflow-mid-tower-desktop-chassis.html"
+    }
+   ],
+   "note": "Sold without fans. You can choose real ones under Case fans."
+  },
+  {
+   "id": "corsair-warthog-olive",
+   "kind": "case",
+   "brand": "Corsair",
+   "name": "WARTHOG Olive Drab",
+   "code": "CC-9011350-WW",
+   "tag": "Large mid tower, no fans included",
+   "model": "assets/case_cor_warg.glb.gz",
+   "room": {
+    "top": 546,
+    "deep": 534,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 430,
+    "cooler": 190,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      1,
+      2
+     ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "534 x 284 x 546 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "430 mm"
+    ],
+    [
+     "Tallest cooler",
+     "190 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "None"
+    ],
+    [
+     "Drive bays",
+     "1 x 3.5\" and 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 3458,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/Corsair-WARTHOG-Tempered-Glass-Mid-Tower-E-ATX-Case-Olive-Drab"
+    },
+    {
+     "store": "Wootware",
+     "price": 3565,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-cc-9011350-ww-warthog-olive-drab-tempered-glass-airflow-mid-tower-desktop-chassis.html"
+    }
+   ],
+   "note": "Sold without fans. You can choose real ones under Case fans."
+  },
+  {
+   "id": "corsair-warthog-rs-black",
+   "kind": "case",
+   "brand": "Corsair",
+   "name": "WARTHOG RS Black",
+   "code": "CC-9011351-WW",
+   "tag": "Large mid tower, 3 fans included",
+   "model": "assets/case_cor_warrb.glb.gz",
+   "room": {
+    "top": 546,
+    "deep": 534,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 405,
+    "cooler": 190,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "534 x 284 x 546 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "405 mm"
+    ],
+    [
+     "Tallest cooler",
+     "190 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 200 mm, 1 x 120 mm"
+    ],
+    [
+     "Drive bays",
+     "1 x 3.5\" and 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 4186,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/Corsair-WARTHOG-RS-Tempered-Glass-Mid-Tower-E-ATX-Case-Black"
+    }
+   ]
+  },
+  {
+   "id": "corsair-warthog-rs-olive",
+   "kind": "case",
+   "brand": "Corsair",
+   "name": "WARTHOG RS Olive Drab",
+   "code": "CC-9011352-WW",
+   "tag": "Large mid tower, 3 fans included",
+   "model": "assets/case_cor_warrg.glb.gz",
+   "room": {
+    "top": 546,
+    "deep": 534,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 405,
+    "cooler": 190,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "534 x 284 x 546 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "405 mm"
+    ],
+    [
+     "Tallest cooler",
+     "190 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 200 mm, 1 x 120 mm"
+    ],
+    [
+     "Drive bays",
+     "1 x 3.5\" and 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 4186,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/Corsair-WARTHOG-RS-Tempered-Glass-Mid-Tower-E-ATX-Case-Olive-Drab"
+    }
+   ]
+  },
+  {
+   "id": "xpg-invader-black",
+   "kind": "case",
+   "brand": "XPG",
+   "name": "Invader Black",
+   "code": "INVADER-BK",
+   "tag": "Mid tower, 2 fans included",
+   "model": "assets/case_xpg_invb.glb.gz",
+   "room": {
+    "top": 482,
+    "deep": 470,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 400,
+    "cooler": 170,
+    "psu": 225,
+    "rad": 240,
+    "bays": [
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "470 x 206 x 482 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "400 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 240 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 120 mm"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1538,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/ADATA-XPG-INVADER-Tempered-Glass-ARGB-Mid-Tower-ATX-Case-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 1588,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/xpg-invader-tempered-glass-black-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "xpg-invader-white",
+   "kind": "case",
+   "brand": "XPG",
+   "name": "Invader White",
+   "code": "INVADER-WT",
+   "tag": "Mid tower, 2 fans included",
+   "model": "assets/case_xpg_invw.glb.gz",
+   "room": {
+    "top": 482,
+    "deep": 470,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 400,
+    "cooler": 170,
+    "psu": 225,
+    "rad": 240,
+    "bays": [
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "470 x 206 x 482 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "400 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 240 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 120 mm"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 4 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1538,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/ADATA-XPG-INVADER-Tempered-Glass-ARGB-Mid-Tower-ATX-Case-White"
+    },
+    {
+     "store": "Wootware",
+     "price": 1588,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/xpg-invader-tempered-glass-white-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "xpg-starker-air-black",
+   "kind": "case",
+   "brand": "XPG",
+   "name": "Starker Air Black",
+   "code": "STARKERAIR-BK",
+   "tag": "Mid tower, 2 fans included",
+   "model": "assets/case_xpg_starb.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 400,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 320,
+    "cooler": 165,
+    "psu": 160,
+    "rad": 280
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "400 x 215 x 465 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "320 mm"
+    ],
+    [
+     "Tallest cooler",
+     "165 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 280 mm"
+    ],
+    [
+     "Fans included",
+     "1 x 120 mm, 1 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1588,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/xpg-starker-air-tempered-glass-black-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "xpg-starker-air-white",
+   "kind": "case",
+   "brand": "XPG",
+   "name": "Starker Air White",
+   "code": "STARKERAIR-WT",
+   "tag": "Mid tower, 2 fans included",
+   "model": "assets/case_xpg_starw.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 400,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 320,
+    "cooler": 165,
+    "psu": 160,
+    "rad": 280
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "400 x 215 x 465 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "320 mm"
+    ],
+    [
+     "Tallest cooler",
+     "165 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 280 mm"
+    ],
+    [
+     "Fans included",
+     "1 x 120 mm, 1 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1588,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/xpg-starker-air-tempered-glass-white-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "xpg-defender-white",
+   "kind": "case",
+   "brand": "XPG",
+   "name": "Defender White",
+   "code": "DEFENDER-WT",
+   "tag": "Large mid tower, 3 fans included",
+   "model": "assets/case_xpg_defw.glb.gz",
+   "room": {
+    "top": 492,
+    "deep": 460,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 380,
+    "cooler": 170,
+    "psu": 220,
+    "rad": 280
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "441 x 220 x 492 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "380 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 280 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1574,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/ADATA-XPG-DEFENDER-Tempered-Glass-Mid-Tower-E-ATX-Case-White"
+    },
+    {
+     "store": "Wootware",
+     "price": 1625,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/xpg-defender-tempered-glass-white-sgcc-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "xpg-battlecruiser-super-white",
+   "kind": "case",
+   "brand": "XPG",
+   "name": "BattleCruiser Super White",
+   "code": "BATTLECRUISER-SUPER-WT",
+   "tag": "Large mid tower, 4 fans included",
+   "model": "assets/case_xpg_batw.glb.gz",
+   "room": {
+    "top": 506,
+    "deep": 485,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 395,
+    "cooler": 175,
+    "psu": 225,
+    "rad": 360,
+    "bays": [
+     [
+      3,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "485 x 225 x 506 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "395 mm"
+    ],
+    [
+     "Tallest cooler",
+     "175 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "3 x 3.5\" and 5 x 2.5\", or 2 x 3.5\" and 6 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 2944,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/xpg-battlecruiser-super-tempered-glass-white-spcc-steel-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "msi-mag-pano-m100r-pz-black",
+   "kind": "case",
+   "brand": "MSI",
+   "name": "MAG PANO M100R PZ Black",
+   "code": "PANO-M100R-PZ",
+   "tag": "Micro-ATX tower, 4 fans included",
+   "model": "assets/case_msi_m100r.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 488,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 390,
+    "cooler": 175,
+    "psu": 200,
+    "rad": 360,
+    "bays": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "488 x 235 x 453 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "390 mm"
+    ],
+    [
+     "Tallest cooler",
+     "175 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "Drive bays",
+     "1 x 3.5\" and 1 x 2.5\", or 2 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1879,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Components/Computer-Cases/Cases/MSI-MAG-PANO-M100R-PZ-RGB-Tempered-Glass-Mini-Tower-Micro-ATX-Case-with-PROJECT-ZERO-Support-Black"
+    },
+    {
+     "store": "Wootware",
+     "price": 1957,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/msi-mag-pano-m100r-pz-black-clear-tempered-glass-steel-micro-atx-mid-tower-desktop-chassis.html"
+    }
+   ]
+  },
+  {
+   "id": "msi-pro-forge-m050a-black",
+   "kind": "case",
+   "brand": "MSI",
+   "name": "PRO FORGE M050A Black",
+   "code": "PRO-FORGE-M050A",
+   "tag": "Micro-ATX tower, 4 fans included",
+   "model": "assets/case_msi_m050.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 300,
+    "cooler": 160,
+    "psu": 170,
+    "rad": 240,
+    "bays": [
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      4
+     ]
+    ]
+   },
+   "alias": [],
+   "specs": [
+    [
+     "Size",
+     "388 x 200 x 423 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "300 mm"
+    ],
+    [
+     "Tallest cooler",
+     "160 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 240 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm Auto RGB"
+    ],
+    [
+     "Drive bays",
+     "2 x 3.5\" and 2 x 2.5\", or 1 x 3.5\" and 3 x 2.5\", or 4 x 2.5\""
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Matrix Warehouse",
+     "price": 660,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.matrixwarehouse.co.za/products/msi-pro-forge-m050a-micro-atx-gaming-chassis-black"
+    }
+   ]
+  },
+  {
    "id": "antec-luna-360-argb-black",
    "kind": "cooler",
    "brand": "Antec",
@@ -71019,6 +74393,3423 @@
    ]
   },
   {
+   "id": "kb-fizz-k617-black-133036",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Fizz K617, black",
+   "code": "RD-K617-RGB",
+   "tag": "60%, wired, linear mechanical",
+   "model": "assets/kb_fizz-k617-black-133036.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "292 x 99 x 36 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 424,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-fizz-k617-60-wired-mechanical-gaming-keyboard-black/"
+    }
+   ]
+  },
+  {
+   "id": "kb-fizz-k617-white-and-grey-121961",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Fizz K617, white and grey",
+   "code": "RD-K617-RGB-WG",
+   "tag": "60%, wired, linear mechanical",
+   "model": "assets/kb_fizz-k617-white-and-grey-121961.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "290 x 99 x 35.6 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 551,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k617-fizz-white-grey-60-wired-rgb-gaming-keyboard/"
+    }
+   ]
+  },
+  {
+   "id": "kb-k630w-white-116906",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "K630W, white",
+   "code": "RD-K632W-RGB",
+   "tag": "60%, wired, linear mechanical",
+   "model": "assets/kb_k630w-white-116906.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 723,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-rd-k632w-rgb-gaming-keyboard/"
+    }
+   ]
+  },
+  {
+   "id": "kb-draconic-k530-pro-130053",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Draconic K530 Pro",
+   "code": "RD-K530RGB-PRO",
+   "tag": "60%, wireless, mechanical",
+   "model": "assets/kb_draconic-k530-pro-130053.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 827,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-k530rgb-pro/"
+    },
+    {
+     "store": "Wootware",
+     "price": 894,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-draconic-k530-rgb-pro-red-switch-black-60-wireless-mechanical-gaming-keyboard-rd-k530rgb-pro.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-horus-mini-k632-130061",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Horus Mini K632",
+   "code": "RD-K632-RGB",
+   "tag": "60%, wired, low profile linear",
+   "model": "assets/kb_horus-mini-k632-130061.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Low profile linear"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 677,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-k632-rgb/"
+    },
+    {
+     "store": "Wootware",
+     "price": 676,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-horus-mini-61-key-60-outemu-low-profile-red-switch-rgb-black-wired-mechanical-gaming-keyboard-rd-k632-rgb.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-horus-mini-pro-k632-130059",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Horus Mini Pro K632",
+   "code": "RD-K632RGB-PRO",
+   "tag": "60%, wireless, low profile linear",
+   "model": "assets/kb_horus-mini-pro-k632-130059.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Low profile linear"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 885,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-k632rgb-pro/"
+    },
+    {
+     "store": "Wootware",
+     "price": 891,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-k632rgb-pro-k632-pro-rgb-red-switch-black-60-wireless-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-nova-k709-133042",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Nova K709",
+   "code": "RD-K709-RGB",
+   "tag": "65%, wired, linear mechanical",
+   "model": "assets/kb_nova-k709-133042.glb.gz",
+   "fits": {
+    "size": "65%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "65%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "336 x 119 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 654,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-nova-k709-65-wired-mechanical-gaming-keyboard/"
+    },
+    {
+     "store": "Wootware",
+     "price": 767,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-nova-k709-65-dragon-chant-switch-usb-wired-black-rgb-gasket-mechanical-gaming-keyboard-rd-k709-rgb.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-ucal-k673-pro-114733",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Ucal K673 Pro",
+   "code": "RD-K673WB-RGB-PRO",
+   "tag": "75%, wireless, linear mechanical",
+   "model": "assets/kb_ucal-k673-pro-114733.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 930,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-ucal-k673-pro-mechanical-wireless-gaming-keyboard-black/"
+    }
+   ]
+  },
+  {
+   "id": "kb-ucal-k673-magnetic-121963",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Ucal K673, magnetic",
+   "code": "RD-K673WB-RGB-M",
+   "tag": "75%, wired, magnetic",
+   "model": "assets/kb_ucal-k673-magnetic-121963.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "335 x 140 x 37 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 885,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k673-ucal-75-magnetic-ultramag-switch-wired-keyboard/"
+    },
+    {
+     "store": "Wootware",
+     "price": 889,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-ucal-k673-he-75-ultramag-magnetic-switch-usb-wired-black-rgb-gaming-keyboard-rd-k673wb-rgb-m.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-azure-k652-grey-135927",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Azure K652, grey",
+   "code": "RD-K652GG-RGB-PRO",
+   "tag": "75%, wireless, low profile linear",
+   "model": "assets/kb_azure-k652-grey-135927.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Low profile linear"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1126,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k652-azure-wireless-low-profile-mechanical-gaming-keyboard-grey/"
+    },
+    {
+     "store": "Wootware",
+     "price": 1275,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-k652gg-rgb-pro-k652-azure-75-mechanical-grey-wireless-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-kumara-k552-white-130063",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Kumara K552, white",
+   "code": "RD-K552W-RGB",
+   "tag": "TKL (80%), wired, mechanical",
+   "model": "assets/kb_kumara-k552-white-130063.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 690,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-k552w-rgb/"
+    }
+   ]
+  },
+  {
+   "id": "kb-kumara-k552-black-130065",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Kumara K552, black",
+   "code": "RD-K552RGB-1",
+   "tag": "TKL (80%), wired, mechanical",
+   "model": "assets/kb_kumara-k552-black-130065.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 654,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-k552rgb-1/"
+    },
+    {
+     "store": "Wootware",
+     "price": 676,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-k552rgb-1-kumara-rgb-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-shiva-pro-k516-125449",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Shiva Pro K516",
+   "code": "RD-K516RGB-PRO",
+   "tag": "TKL (80%), wireless, membrane",
+   "model": "assets/kb_shiva-pro-k516-125449.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Membrane"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 610,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k516rgb-pro-shiva-pro-black-wireless-keyboard-wireless-rgb/"
+    },
+    {
+     "store": "Wootware",
+     "price": 610,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-shiva-pro-87-key-tkl-3-mode-wireless-rgb-membrane-gaming-keyboard-black-rd-k516rgb-pro.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-surara-k582-130069",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Surara K582",
+   "code": "RD-K582RGB",
+   "tag": "Full size, wired, linear mechanical",
+   "model": "assets/kb_surara-k582-130069.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 781,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-k582rgb/"
+    },
+    {
+     "store": "Wootware",
+     "price": 807,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-k582rgb-surara-k582-rgb-outemu-red-linear-wired-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-wyvern-k689-114767",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Wyvern K689",
+   "code": "RD-K689WBB-RGB",
+   "tag": "Full size, wired, linear mechanical",
+   "model": "assets/kb_wyvern-k689-114767.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 666,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k689-wyvern-rgb-linear-dragon-chant-switch-wired-mechanical-keyboard/"
+    },
+    {
+     "store": "Wootware",
+     "price": 720,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-k689wbb-rgb-k689-wyvern-rgb-linear-dragon-chant-switch-wired-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-terraflare-k762-pro-with-screen-118559",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "TerraFlare K762 Pro, with screen",
+   "code": "RD-K762WB-RGB-PRO",
+   "tag": "Full size, wireless, linear mechanical",
+   "model": "assets/kb_terraflare-k762-pro-with-screen-118559.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1093,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k762wb-rgb-pro-lcd-full-size-gasket-mechanical-keyboard-black/"
+    },
+    {
+     "store": "Wootware",
+     "price": 1140,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-k762wb-rgb-pro-terraflare-lcd-display-full-size-gasket-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-antonium-k745-pro-white-and-black-121955",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Antonium K745 Pro, white and black",
+   "code": "RD-K745WB-RGB-PRO",
+   "tag": "Full size, wireless, linear mechanical",
+   "model": "assets/kb_antonium-k745-pro-white-and-black-121955.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "445 x 142 x 38 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1012,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k745-pro-antonium-full-size-mechanical-gaming-keyboard/"
+    },
+    {
+     "store": "Wootware",
+     "price": 1061,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-antonium-k745-pro-full-size-mint-mambo-switch-3-mode-rgb-gasket-mechanical-gaming-keyboard-rd-k745wb-rgb-pro.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-antonium-k745-pro-black-and-green-135931",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Antonium K745 Pro, black and green",
+   "code": "RD-K745BG-RGB-PRO",
+   "tag": "Full size, wireless, linear mechanical",
+   "model": "assets/kb_antonium-k745-pro-black-and-green-135931.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "445 x 142 x 38.1 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1172,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k745-pro-antonium-rgb-wireless-mechanical-gaming-keyboard-black-green/"
+    }
+   ]
+  },
+  {
+   "id": "kb-wyvern-k761-pro-white-and-green-121957",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Wyvern K761 Pro, white and green",
+   "code": "RD-K761WG-RGB-PRO",
+   "tag": "Full size, wireless, linear mechanical",
+   "model": "assets/kb_wyvern-k761-pro-white-and-green-121957.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "443 x 132 x 38 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1057,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-wyvern-k761-pro-full-size-rgb-wireless-mechanical-gaming-keyboard-white-green/"
+    },
+    {
+     "store": "Wootware",
+     "price": 1099,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-k761wg-rgb-pro-wyvern-k761-pro-full-size-rgb-linear-mint-mambo-switch-tri-mode-wireless-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-trundle-k668-white-135929",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Trundle K668, white",
+   "code": "RD-K668WBO-WL",
+   "tag": "Full size, wireless, mechanical",
+   "model": "assets/kb_trundle-k668-white-135929.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "444.5 x 137.2 x 35.1 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 850,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k668-trundle-rgb-wireless-mechanical-keyboard-white/"
+    }
+   ]
+  },
+  {
+   "id": "kb-shiva-k512-black-133031",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Shiva K512, black",
+   "code": "RD-K512RGB-1",
+   "tag": "Full size, wired, membrane",
+   "model": "assets/kb_shiva-k512-black-133031.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Membrane"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "464 x 213 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 482,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-shiva-k512-full-size-wired-membrane-gaming-keyboard-black/"
+    }
+   ]
+  },
+  {
+   "id": "kb-shiva-k512-white-133032",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Shiva K512, white",
+   "code": "RD-K512W-RGB-1",
+   "tag": "Full size, wired, membrane",
+   "model": "assets/kb_shiva-k512-white-133032.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Membrane"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "464 x 213 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 518,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-shiva-k512-full-size-wired-membrane-gaming-keyboard-white/"
+    },
+    {
+     "store": "Wootware",
+     "price": 611,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-k512w-shiva-104-key-rgb-26-key-anti-ghosting-white-wired-membrane-gaming-keyboard-rd-k512w-rgb-1.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-volcano-rm104-pro-133033",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Volcano RM104 Pro",
+   "code": "RD-K526-PRO",
+   "tag": "Full size, wireless, membrane",
+   "model": "assets/kb_volcano-rm104-pro-133033.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Membrane"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "446 x 140 x 39 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 447,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-rm104-pro-volcano-full-size-wireless-membrane-gaming-keyboard/"
+    }
+   ]
+  },
+  {
+   "id": "kb-bragi-k688-pro-133041",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Bragi K688 Pro",
+   "code": "RD-K688GB-RGB-PRO",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_bragi-k688-pro-133041.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 793,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-bragi-pro-k688-98-key-wireless-mechanical-gaming-keyboard/"
+    },
+    {
+     "store": "Wootware",
+     "price": 935,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-k688gb-rgb-pro-breagi-pro-k688-99-key-cream-linear-rgb-wireless-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-eisa-k768-cream-and-grey-133043",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Eisa K768, cream and grey",
+   "code": "RD-K768WGR-WL",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_eisa-k768-cream-and-grey-133043.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "411 x 141 x 45 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 931,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-eisa-100-retro-k768-wireless-mechanical-gaming-keyboard-cream-grey/"
+    }
+   ]
+  },
+  {
+   "id": "kb-artemis-k719-pro-anime-edition-125440",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Artemis K719 Pro, anime edition",
+   "code": "RD-K719AK-RGB-PRO",
+   "tag": "98%, wireless, mechanical",
+   "model": "assets/kb_artemis-k719-pro-anime-edition-125440.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1300,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-rd-k719ak-rgb-pro-k719ak-artemis-pro-rgb-mechanical-gaming-keyboard-mechanical-rgb/"
+    },
+    {
+     "store": "Wootware",
+     "price": 1346,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-k719ak-rgb-pro-k719ak-artemis-pro-rgb-anime-edition-tactile-mint-mambo-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-galatin-k719-pro-white-and-green-125442",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Galatin K719 Pro, white and green",
+   "code": "RD-K719WGB-RGB-PRO",
+   "tag": "98%, wireless, mechanical",
+   "model": "assets/kb_galatin-k719-pro-white-and-green-125442.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 976,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-k719wgb-galatin-rgb-pro-wireless-gaming-keyboard-wireless-mechanical-rgb/"
+    },
+    {
+     "store": "Wootware",
+     "price": 999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-k719wgb-rgb-pro-galatin-rgb-pro-mint-mambo-linear-rgb-tri-mode-wireless-gasket-mounted-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k2-he-black-132987",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K2 HE, black",
+   "code": "K2H-J1",
+   "tag": "75%, wireless, magnetic",
+   "model": "assets/kb_k2-he-black-132987.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "316.4 x 126.7 x 40.7 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2644,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-k2-he-75-wireless-magnetic-gaming-keyboard-nebula-switch/"
+    },
+    {
+     "store": "Wootware",
+     "price": 2852,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k2h-j1-k2-he-qmk-75-compact-rgb-gateron-double-rail-magnetic-switch-black-aluminium-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k2-he-special-edition-black-132986",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K2 HE Special Edition, black",
+   "code": "K2H-F1",
+   "tag": "75%, wireless, magnetic",
+   "model": "assets/kb_k2-he-special-edition-black-132986.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "320.5 x 126.7 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2908,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-k2-he-special-edition-75-wireless-magnetic-gaming-keyboard-black/"
+    },
+    {
+     "store": "Wootware",
+     "price": 3026,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k2h-f1-k2-he-special-edition-qmk-75-compact-rgb-gateron-double-rail-magnetic-switch-black-aluminium-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k2-he-special-edition-white-132988",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K2 HE Special Edition, white",
+   "code": "K2H-Q1",
+   "tag": "75%, wireless, magnetic",
+   "model": "assets/kb_k2-he-special-edition-white-132988.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "320.5 x 126.7 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 3000,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-k2-he-special-edition-75-wireless-magnetic-gaming-keyboard-white/"
+    },
+    {
+     "store": "Wootware",
+     "price": 3026,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k2h-q1-k2-he-special-edition-qmk-75-compact-rgb-gateron-double-rail-magnetic-switch-white-aluminium-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k4-he-black-132990",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K4 HE, black",
+   "code": "K4H-J1",
+   "tag": "98%, wireless, magnetic",
+   "model": "assets/kb_k4-he-black-132990.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "373 x 126 x 40.3 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2793,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-k4-he-96-wireless-magnetic-gaming-keyboard-nebula-switch/"
+    },
+    {
+     "store": "Wootware",
+     "price": 2199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k4-he-96-wireless-rgb-magnetic-switch-hot-swappable-keyboard-black.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k4-he-special-edition-black-132989",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K4 HE Special Edition, black",
+   "code": "K4H-F1",
+   "tag": "98%, wireless, magnetic",
+   "model": "assets/kb_k4-he-special-edition-black-132989.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "377 x 126 x 40.9 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2966,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-k4-he-special-edition-96-wireless-magnetic-gaming-keyboard-black/"
+    },
+    {
+     "store": "Wootware",
+     "price": 2299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k4h-f1-k4-he-qmk-96-rgb-gateron-double-rail-magnetic-switch-black-aluminium-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k4-he-special-edition-white-132991",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K4 HE Special Edition, white",
+   "code": "K4H-Q1",
+   "tag": "98%, wireless, magnetic",
+   "model": "assets/kb_k4-he-special-edition-white-132991.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "377 x 126 x 40.9 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 3023,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-k4-he-special-edition-96-wireless-magnetic-gaming-keyboard-white/"
+    },
+    {
+     "store": "Wootware",
+     "price": 2299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k4h-q1-k4-he-special-edition-qmk-96-rgb-gateron-double-rail-magnetic-switch-white-aluminium-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k10-he-black-132981",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K10 HE, black",
+   "code": "K10H-J1",
+   "tag": "Full size, wireless, magnetic",
+   "model": "assets/kb_k10-he-black-132981.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "440.2 x 129.2 x 40.3 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2875,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-k10-he-full-size-wireless-magnetic-gaming-keyboard-nebula-switch/"
+    },
+    {
+     "store": "Wootware",
+     "price": 2934,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k10h-j1-k10-he-gateron-double-rail-magnetic-nebula-linear-switch-rgb-wireless-black-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k10-he-special-edition-white-132982",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K10 HE Special Edition, white",
+   "code": "K10H-Q1",
+   "tag": "Full size, wireless, magnetic",
+   "model": "assets/kb_k10-he-special-edition-white-132982.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "444.6 x 129.2 x 39.5 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 3105,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-k10-he-special-edition-wireless-magnetic-gaming-keyboard-white-nebula-switch/"
+    },
+    {
+     "store": "Wootware",
+     "price": 3099,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k10h-q1-k10-he-gateron-double-rail-nebula-magnetic-rgb-tri-mode-wireless-full-size-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-q1-he-carbon-black-133000",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "Q1 HE, carbon black",
+   "code": "Q1H-M1",
+   "tag": "75%, wireless, magnetic",
+   "model": "assets/kb_q1-he-carbon-black-133000.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 4024,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-q1-he-75-wireless-magnetic-gaming-keyboard-carbon-black/"
+    }
+   ]
+  },
+  {
+   "id": "kb-q1-he-shell-white-133001",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "Q1 HE, shell white",
+   "code": "Q1H-P1",
+   "tag": "75%, wireless, magnetic",
+   "model": "assets/kb_q1-he-shell-white-133001.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 4024,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-q1-he-75-wireless-magnetic-gaming-keyboard-shell-white/"
+    }
+   ]
+  },
+  {
+   "id": "kb-q3-he-shell-white-133004",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "Q3 HE, shell white",
+   "code": "Q3H-P1",
+   "tag": "TKL (80%), wireless, magnetic",
+   "model": "assets/kb_q3-he-shell-white-133004.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 4059,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-q3-he-80-wireless-magnetic-gaming-keyboard-shell-white/"
+    }
+   ]
+  },
+  {
+   "id": "kb-q6-he-carbon-black-133007",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "Q6 HE, carbon black",
+   "code": "Q6H-M1",
+   "tag": "Full size, wireless, magnetic",
+   "model": "assets/kb_q6-he-carbon-black-133007.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 4198,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-q6-he-full-size-wireless-magnetic-gaming-keyboard-carbon-black/"
+    }
+   ]
+  },
+  {
+   "id": "kb-q6-he-shell-white-133008",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "Q6 HE, shell white",
+   "code": "Q6H-P1",
+   "tag": "Full size, wireless, magnetic",
+   "model": "assets/kb_q6-he-shell-white-133008.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 4198,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-q6-he-full-size-wireless-magnetic-gaming-keyboard-shell-white/"
+    },
+    {
+     "store": "Wootware",
+     "price": 4299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-q6h-p1-q6-he-qmk-full-size-wireless-magnetic-nebula-shell-white-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-one-2-pro-mini-white-132949",
+   "kind": "keyboard",
+   "brand": "Ducky",
+   "name": "One 2 Pro Mini, white",
+   "code": "DKON2061ST-AUSPDWWT2",
+   "tag": "60%, wired, mechanical",
+   "model": "assets/kb_one-2-pro-mini-white-132949.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "302 x 108 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1310,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/ducky-one-2-pro-mini-60-wired-mechanical-gaming-keyboard-white-cherry-mx-black/"
+    }
+   ]
+  },
+  {
+   "id": "kb-zero-6108-white-132953",
+   "kind": "keyboard",
+   "brand": "Ducky",
+   "name": "Zero 6108, white",
+   "code": "DK-ZERO6108-BLUE-WHT",
+   "tag": "Full size, wireless, mechanical",
+   "model": "assets/kb_zero-6108-white-132953.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "435 x 135 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1529,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/ducky-zero-6108-wireless-mechanical-gaming-keyboard-white-cherry-mx2a-blue-switch/"
+    },
+    {
+     "store": "Wootware",
+     "price": 1599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/ducky-dkze2408st3-ccuspdoecl2ww1-zero-6108-cherry-mx2a-blue-clicky-mechanical-wireless-white-rgb-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-aw420k-99191",
+   "kind": "keyboard",
+   "brand": "Alienware",
+   "name": "AW420K",
+   "code": "AW420K",
+   "tag": "TKL (80%), wired, linear mechanical",
+   "model": "assets/kb_aw420k-99191.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1851,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/aw420k/"
+    }
+   ]
+  },
+  {
+   "id": "kb-forge-gk600-tkl-wireless-sky-99195",
+   "kind": "keyboard",
+   "brand": "MSI",
+   "name": "Forge GK600 TKL Wireless, Sky",
+   "code": "GK600 TKL W SKY US",
+   "tag": "TKL (80%), wireless, linear mechanical",
+   "model": "assets/kb_forge-gk600-tkl-wireless-sky-99195.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1287,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/gk600-tkl-w-sky-us/"
+    },
+    {
+     "store": "Wootware",
+     "price": 1296,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/msi-forge-gk600-tkl-sky-argb-lcd-hot-swap-linear-tri-mode-wireless-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-level-20-rgb-black-133047",
+   "kind": "keyboard",
+   "brand": "Thermaltake",
+   "name": "Level 20 RGB, black",
+   "code": "KB-LVT-SSBRUS-01",
+   "tag": "Full size, wired, mechanical",
+   "model": "assets/kb_level-20-rgb-black-133047.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "482 x 186 x 43.9 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 3035,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/thermaltake-level-20-rgb-full-size-wired-mechanical-gaming-keyboard-black/"
+    },
+    {
+     "store": "Wootware",
+     "price": 2976,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/thermaltake-kb-lvt-ssbrus-01-level-20-rgb-led-backlit-cherry-mx-speed-switch-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-level-20-rgb-titanium-133048",
+   "kind": "keyboard",
+   "brand": "Thermaltake",
+   "name": "Level 20 RGB, titanium",
+   "code": "KB-LVT-SSSRUS-01",
+   "tag": "Full size, wired, mechanical",
+   "model": "assets/kb_level-20-rgb-titanium-133048.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "482 x 186 x 43.9 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 3035,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/thermaltake-level-20-rgb-full-size-wired-mechanical-gaming-keyboard-titanium/"
+    }
+   ]
+  },
+  {
+   "id": "kb-meka-pro-133049",
+   "kind": "keyboard",
+   "brand": "Thermaltake",
+   "name": "Meka Pro",
+   "code": "KB-MGP-BLBDUS-01",
+   "tag": "Full size, wired, clicky mechanical",
+   "model": "assets/kb_meka-pro-133049.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Clicky mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "449.8 x 142.6 x 37.7 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1390,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/thermaltake-meka-pro-wired-mechanical-gaming-keyboard-cherry-mx-blue-switch/"
+    }
+   ]
+  },
+  {
+   "id": "kb-poseidon-z-rgb-133051",
+   "kind": "keyboard",
+   "brand": "Thermaltake",
+   "name": "Poseidon Z RGB",
+   "code": "KB-PZR-KLBRUS-01",
+   "tag": "Full size, wired, clicky mechanical",
+   "model": "assets/kb_poseidon-z-rgb-133051.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Clicky mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "440 x 133 x 37 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1564,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/thermaltake-poseidon-z-rgb-wired-mechanical-gaming-keyboard-blue-switch/"
+    }
+   ]
+  },
+  {
+   "id": "kb-v3-ultra-carbon-black-200001",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "V3 Ultra, carbon black",
+   "code": "V3U-D1",
+   "tag": "TKL (80%), wireless, linear mechanical",
+   "model": "assets/kb_v3-ultra-carbon-black-200001.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "367.8 x 149 x 32.5 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-v3u-d1-v3-ultra-qmk-80-tkl-silk-pom-red-black-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-v6-max-carbon-black-200003",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "V6 Max, carbon black",
+   "code": "V6M-D1",
+   "tag": "Full size, wireless, linear mechanical",
+   "model": "assets/kb_v6-max-carbon-black-200003.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "447.9 x 149 x 32.5 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-v6m-d1-v6-max-qmk-via-rgb-gateron-jupiter-red-carbon-black-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-c3-pro-black-200005",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "C3 Pro, black",
+   "code": "C3P-A1",
+   "tag": "TKL (80%), wired, linear mechanical",
+   "model": "assets/kb_c3-pro-black-200005.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 749,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-c3-pro-80-red-led-red-switch-black-wired-mechanical-keyboard-c3p-a1.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k1-max-200021",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K1 Max",
+   "code": "K1M-H1",
+   "tag": "TKL (80%), wireless, low profile linear",
+   "model": "assets/kb_k1-max-200021.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Low profile linear"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "346 x 118 x 24 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 2076,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k1m-h1-k1-max-qmk-via-gateron-red-rgb-wireless-tkl-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k7-max-200020",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "K7 Max",
+   "code": "K7M-H1",
+   "tag": "65%, wireless, low profile linear",
+   "model": "assets/kb_k7-max-200020.glb.gz",
+   "fits": {
+    "size": "65%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "65%"
+    ],
+    [
+     "Switches",
+     "Low profile linear"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "306 x 97 x 23 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 2044,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-k7m-h1-k7-max-qmk-via-65-wireless-gateron-red-switches-tkl-black-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-j4-dark-blue-200022",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "J4, dark blue",
+   "code": "KJ4-H4Z",
+   "tag": "TKL (80%), wireless, linear mechanical",
+   "model": "assets/kb_j4-dark-blue-200022.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1485,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-j4-80-rgb-super-banana-switch-dark-blue-wireless-mechanical-keyboard-kj4-h4z.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-j2-black-200023",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "J2, black",
+   "code": "KJ2-H1",
+   "tag": "75%, wireless, linear mechanical",
+   "model": "assets/kb_j2-black-200023.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1480,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-j2-75-rgb-super-red-switch-black-wireless-mechanical-keyboard-kj2-h1.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-b1-pro-space-grey-200018",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "B1 Pro, space grey",
+   "code": "B1P-K1",
+   "tag": "75%, wireless, scissor",
+   "model": "assets/kb_b1-pro-space-grey-200018.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Scissor"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "296 x 130 x 15 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 813,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-b1p-k1-b1-pro-ultra-slim-75-space-grey-wireless-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-b6-pro-ivory-white-200027",
+   "kind": "keyboard",
+   "brand": "Keychron",
+   "name": "B6 Pro, ivory white",
+   "code": "B6P-K8",
+   "tag": "Full size, wireless, scissor",
+   "model": "assets/kb_b6-pro-ivory-white-200027.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Scissor"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "429 x 130 x 14.5 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 902,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-b6p-k8-b6-pro-ultra-slim-100-ivory-white-wireless-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-ut98-unbox-therapy-black-and-white-200002",
+   "kind": "keyboard",
+   "brand": "MCHOSE",
+   "name": "UT98 Unbox Therapy, black and white",
+   "code": "HW-UT98-2",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_ut98-unbox-therapy-black-and-white-200002.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "401.8 x 147.2 x 42.5 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/mchose-hw-ut98-2-mchose-x-unbox-therapy-ut98-98-rgb-silent-peach-v3-switch-classic-therapy-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-mix-87-gt-black-200004",
+   "kind": "keyboard",
+   "brand": "MCHOSE",
+   "name": "Mix 87, GT black",
+   "code": "MC-MIX87-9",
+   "tag": "TKL (80%), wired, magnetic",
+   "model": "assets/kb_mix-87-gt-black-200004.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "358.9 x 151.9 x 37.1 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/mchose-mc-mix87-9-mix-87-80-tkl-rgb-mount-tai-magnetic-switch-gt-black-wired-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-ace-75-moon-rock-grey-200007",
+   "kind": "keyboard",
+   "brand": "MCHOSE",
+   "name": "Ace 75, moon rock grey",
+   "code": "HW-ACE75-1",
+   "tag": "75%, wired, magnetic",
+   "model": "assets/kb_ace-75-moon-rock-grey-200007.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "322 x 138 x 41 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/mchose-hw-ace75-1-ace-75-75-8k-rgb-berserker-magnetic-switch-moon-rock-gray-wired-hall-effect-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-ace-75-navy-blue-200008",
+   "kind": "keyboard",
+   "brand": "MCHOSE",
+   "name": "Ace 75, navy blue",
+   "code": "HW-ACE75-3",
+   "tag": "75%, wired, magnetic",
+   "model": "assets/kb_ace-75-navy-blue-200008.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "322 x 138 x 41 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/mchose-hw-ace75-3-ace-75-75-8k-rgb-royal-steed-magnetic-switch-navy-blue-wired-hall-effect-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k99-v3-sky-blue-200009",
+   "kind": "keyboard",
+   "brand": "MCHOSE",
+   "name": "K99 V3, sky blue",
+   "code": "HW-K99V3-2",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_k99-v3-sky-blue-200009.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "399 x 150 x 47 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/mchose-hw-k99v3-2-k99-v3-98-rgb-icy-creamsicle-switch-sky-blue-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k99-v3-black-and-gold-200011",
+   "kind": "keyboard",
+   "brand": "MCHOSE",
+   "name": "K99 V3, black and gold",
+   "code": "MC-K99V3-7",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_k99-v3-black-and-gold-200011.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "399 x 150 x 47 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/mchose-mc-k99v3-7-k99-v3-98-rgb-icy-creamsicle-switch-black-gold-wireless-mechanical-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-g75-pro-arctic-snow-200010",
+   "kind": "keyboard",
+   "brand": "MCHOSE",
+   "name": "G75 Pro, arctic snow",
+   "code": "G75-12A",
+   "tag": "75%, wireless, linear mechanical",
+   "model": "assets/kb_g75-pro-arctic-snow-200010.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/mchose-g75-12a-g75-pro-75-compact-rgb-matcha-latte-switch-arctic-snow-wireless-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-f99-black-white-and-green-200019",
+   "kind": "keyboard",
+   "brand": "AULA",
+   "name": "F99, black, white and green",
+   "code": "AU-F99-BKWT",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_f99-black-white-and-green-200019.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "390.63 x 146.78 x 42.57 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1472,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/aula-f99-96-99-key-tri-mode-rgb-black-white-green-wireless-mechanical-keyboard-au-f99-bkwt.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-eisa-k768-pro-black-and-green-200015",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Eisa K768 Pro, black and green",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_eisa-k768-pro-black-and-green-200015.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1147,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-eisa-k768-pro-rgb-custom-linear-dragon-chant-switch-black-green-wireless-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-horus-mini-k632-white-200025",
+   "kind": "keyboard",
+   "brand": "Redragon",
+   "name": "Horus Mini K632, white",
+   "tag": "60%, wired, low profile linear",
+   "model": "assets/kb_horus-mini-k632-white-200025.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Low profile linear"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 722,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-k632-horus-mini-61-key-low-profile-rgb-white-wired-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-rog-strix-scope-ii-96-wireless-200006",
+   "kind": "keyboard",
+   "brand": "ASUS",
+   "name": "ROG Strix Scope II 96 Wireless",
+   "code": "90MP037A-BKUA01",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_rog-strix-scope-ii-96-wireless-200006.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "377 x 131 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 3199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/asus-90mp037a-bkua01-x901-strix-scope-ii-96-96-rog-snow-linear-aura-argb-wireless-black-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-marshmallow-kw100-green-tea-latte-200014",
+   "kind": "keyboard",
+   "brand": "ASUS",
+   "name": "Marshmallow KW100, green tea latte",
+   "code": "90XB0430-BKM3A0",
+   "tag": "75%, wireless, scissor",
+   "model": "assets/kb_marshmallow-kw100-green-tea-latte-200014.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Scissor"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "282 x 130 x 18.4 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 672,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/asus-90xb0430-bkm3a0-marshmallow-kw100-ultracompact-low-profile-green-tea-latte-bluetooth-wireless-ergonomic-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-k70-core-200012",
+   "kind": "keyboard",
+   "brand": "Corsair",
+   "name": "K70 CORE",
+   "code": "CH-910971E-NA",
+   "tag": "Full size, wired, linear mechanical",
+   "model": "assets/kb_k70-core-200012.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1841,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-910971e-na-k70-core-rgb-red-linear-mechanical-black-usb-wired-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-vanguard-96-200016",
+   "kind": "keyboard",
+   "brand": "Corsair",
+   "name": "VANGUARD 96",
+   "code": "CH-91E901F-NA",
+   "tag": "98%, wired, linear mechanical",
+   "model": "assets/kb_vanguard-96-200016.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 3199,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-91e901f-na-vanguard-96-argb-96-mlx-fusion-switches-black-usb-wired-mechanical-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-skiff-100-200017",
+   "kind": "keyboard",
+   "brand": "Corsair",
+   "name": "SKIFF 100",
+   "code": "CH-9226H65-NA",
+   "tag": "Full size, wired, membrane",
+   "model": "assets/kb_skiff-100-200017.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Membrane"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1065,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-9226h65-na-skiff-100-full-size-10-zone-rgb-rubber-dome-usb-black-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-aw510k-200013",
+   "kind": "keyboard",
+   "brand": "Alienware",
+   "name": "AW510K",
+   "code": "545-BBCL",
+   "tag": "Full size, wired, low profile linear",
+   "model": "assets/kb_aw510k-200013.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Low profile linear"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "467 x 156.2 x 29.4 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 2299,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/alienware-545-bbcl-aw510k-full-size-cherry-mx-low-profile-red-per-key-alienfx-rgb-wired-usb-gaming-keyboard-545-bbcl.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-eve-1800-200024",
+   "kind": "keyboard",
+   "brand": "HyperX",
+   "name": "Eve 1800",
+   "code": "B7JE0AA",
+   "tag": "98%, wired, membrane",
+   "model": "assets/kb_eve-1800-200024.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Membrane"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 957,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/hyperx-eve-1800-full-size-rgb-black-wired-membrane-keyboard-b7je0aa.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-forge-gk600-tkl-wireless-violet-200026",
+   "kind": "keyboard",
+   "brand": "MSI",
+   "name": "Forge GK600 TKL Wireless, Violet",
+   "code": "GK600-TKL-W-VIOLET-US",
+   "tag": "TKL (80%), wireless, linear mechanical",
+   "model": "assets/kb_forge-gk600-tkl-wireless-violet-200026.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1296,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/msi-forge-gk600-tkl-wireless-violet-rgb-1-06-inch-display-hot-swap-linear-tri-mode-mechanical-gaming-keyboard-gk600-tkl-w-violet-us.html"
+    }
+   ]
+  },
+  {
+   "id": "kb-mk721-30th-anniversary-200028",
+   "kind": "keyboard",
+   "brand": "Cooler Master",
+   "name": "MK721 30th Anniversary",
+   "code": "MK-721-CKTM1-US",
+   "tag": "65%, wireless, tactile mechanical",
+   "model": "assets/kb_mk721-30th-anniversary-200028.glb.gz",
+   "fits": {
+    "size": "65%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "65%"
+    ],
+    [
+     "Switches",
+     "Tactile mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "334 x 118 x 37 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 2296,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/cooler-master-mk-721-cktm1-us-mk721-30th-anniversary-edition-chameleon-colorway-accents-65-kailh-box-v2-brown-wireless-gaming-keyboard.html"
+    }
+   ]
+  },
+  {
    "id": "lenovo-l24-4e",
    "kind": "monitor",
    "brand": "Lenovo",
@@ -80972,6 +87763,2953 @@
      "stock": "In stock",
      "ok": true,
      "url": "https://www.evetech.co.za/promate-samotri-tri-connect-wireless-mouse/best-deal/24840"
+    }
+   ]
+  },
+  {
+   "id": "ms-mirage-pro-m690-130083",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Mirage Pro M690",
+   "code": "RD-M690-PRO",
+   "tag": "Wireless, 8 000 DPI",
+   "model": "assets/ms_mirage-pro-m690-130083.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Buttons",
+     "8"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 482,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-m690-pro/"
+    },
+    {
+     "store": "Wootware",
+     "price": 440,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-m690-pro-mirage-pro-8k-dpi-rgb-wireless-black-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-predator-m612-130087",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Predator M612",
+   "code": "RD-M612-RGB",
+   "tag": "Wired, 8 000 DPI",
+   "model": "assets/ms_predator-m612-130087.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Buttons",
+     "11"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 367,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-m612-rgb/"
+    },
+    {
+     "store": "Wootware",
+     "price": 331,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-m612-predator-4k-dpi-optical-black-wired-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-trident-pro-m693-130093",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Trident Pro M693",
+   "code": "RD-M693-RGB",
+   "tag": "Wireless, 8 000 DPI",
+   "model": "assets/ms_trident-pro-m693-130093.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Buttons",
+     "7"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 425,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-m693-rgb/"
+    },
+    {
+     "store": "Wootware",
+     "price": 354,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-m693-rgb-m693-trident-pro-8000-dpi-wireless-optical-rgb-black-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-trident-m616-98193",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Trident M616",
+   "code": "RD-M616-RGB",
+   "tag": "Wired, 10 000 DPI",
+   "model": "assets/ms_trident-m616-98193.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "10 000 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 298,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m616-trident-rd-m616-rgb/"
+    },
+    {
+     "store": "Wootware",
+     "price": 247,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-m616-rgb-trident-rgb-10-000-dpi-black-wired-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m916-pro-1k-white-93389",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "M916 Pro 1K, white",
+   "code": "RD-M916W-PRO-1K",
+   "tag": "Wireless, 26 000 DPI",
+   "model": "assets/ms_m916-pro-1k-white-93389.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Buttons",
+     "5"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 850,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m916-pro-1k-white-3-mode-wireless-gaming-mouse/"
+    },
+    {
+     "store": "Wootware",
+     "price": 844,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-m916w-pro-1k-m916-pro-1k-26000-dpi-white-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m916-pro-1k-black-93416",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "M916 Pro 1K, black",
+   "code": "RD-M916-PRO-1K",
+   "tag": "Wireless, 26 000 DPI",
+   "model": "assets/ms_m916-pro-1k-black-93416.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Buttons",
+     "5"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 690,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m916-pro-1k-black-3-mode-wireless-gaming-mouse/"
+    },
+    {
+     "store": "Wootware",
+     "price": 716,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-m916-pro-1k-m916-pro-1k-26000-dpi-black-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m916-pro-1k-pink-133229",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "M916 Pro 1K, pink",
+   "code": "RD-M916P-PRO-1K",
+   "tag": "Wireless, 26 000 DPI, 49 g",
+   "model": "assets/ms_m916-pro-1k-pink-133229.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 49
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "49 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 679,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m916-pro-1k-3-mode-wireless-gaming-mouse-pink/"
+    },
+    {
+     "store": "Wootware",
+     "price": 716,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-rd-m916p-pro-1k-m916-pro-1k-26000-dpi-pink-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m916-king-ultra-135959",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "M916 King Ultra",
+   "code": "RD-M916-ULT",
+   "tag": "Wireless, 30 000 DPI, 49 g",
+   "model": "assets/ms_m916-king-ultra-135959.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 49
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "30 000 DPI"
+    ],
+    [
+     "Weight",
+     "49 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 976,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m916-king-ultra-30000-dpi-8k-wireless-gaming-mouse-black/"
+    },
+    {
+     "store": "Wootware",
+     "price": 976,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-k1ng-m916-ult-30000-dpi-wireless-gaming-mouse-black.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-invader-m719-115370",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Invader M719",
+   "code": "RD-M719-RGB",
+   "tag": "Wired, 10 000 DPI",
+   "model": "assets/ms_invader-m719-115370.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "10 000 DPI"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 309,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m719-rgb-invader-10000dpi-wired-optical-gaming-mouse/"
+    }
+   ]
+  },
+  {
+   "id": "ms-invader-pro-m719-121991",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Invader Pro M719",
+   "code": "RD-M719RGB-PRO",
+   "tag": "Wireless, 10 000 DPI, 90.5 g",
+   "model": "assets/ms_invader-pro-m719-121991.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 90.5
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "10 000 DPI"
+    ],
+    [
+     "Weight",
+     "90.5 g"
+    ],
+    [
+     "Buttons",
+     "8"
+    ],
+    [
+     "Size",
+     "117 x 63 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 425,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m719-pro-invader-10000dpi-2-4ghz-wireless-gaming-mouse-black/"
+    }
+   ]
+  },
+  {
+   "id": "ms-fyzu-pro-m995-118567",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Fyzu Pro M995",
+   "code": "RD-M995-PRO",
+   "tag": "Wireless, 26 000 DPI",
+   "model": "assets/ms_fyzu-pro-m995-118567.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 597,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-fyzu-m995-pro-wireless-gaming-mouse-black/"
+    }
+   ]
+  },
+  {
+   "id": "ms-aatrox-m811-130075",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Aatrox M811",
+   "code": "RD-M811-RGB",
+   "tag": "Wired",
+   "model": "assets/ms_aatrox-m811-130075.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Buttons",
+     "15"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 539,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-m811-rgb/"
+    }
+   ]
+  },
+  {
+   "id": "ms-centrophorus-m601-130079",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Centrophorus M601",
+   "code": "RD-M601-RGB",
+   "tag": "Wired, 7 200 DPI",
+   "model": "assets/ms_centrophorus-m601-130079.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "7 200 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 286,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-m601-rgb/"
+    }
+   ]
+  },
+  {
+   "id": "ms-perdition-4-m901-130085",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Perdition 4 M901",
+   "code": "RD-M901-K-2",
+   "tag": "Wired, 12 400 DPI",
+   "model": "assets/ms_perdition-4-m901-130085.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "12 400 DPI"
+    ],
+    [
+     "Buttons",
+     "12"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 575,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/rd-m901-k-2/"
+    }
+   ]
+  },
+  {
+   "id": "ms-nemeanlion-2-m602-133225",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Nemeanlion 2 M602",
+   "code": "RD-M602-1",
+   "tag": "Wired, 7 200 DPI",
+   "model": "assets/ms_nemeanlion-2-m602-133225.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "7 200 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 322,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-nemeanlion-2-m602-1-wired-rgb-gaming-mouse/"
+    }
+   ]
+  },
+  {
+   "id": "ms-naga-m730-wired-133227",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Naga M730, wired",
+   "code": "RD-M730-RGB",
+   "tag": "Wired, 10 000 DPI, 82 g",
+   "model": "assets/ms_naga-m730-wired-133227.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 82
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "10 000 DPI"
+    ],
+    [
+     "Weight",
+     "82 g"
+    ],
+    [
+     "Buttons",
+     "7"
+    ],
+    [
+     "Size",
+     "126 x 67 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 229,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-naga-m730-wired-rgb-gaming-mouse/"
+    }
+   ]
+  },
+  {
+   "id": "ms-naga-m730-wireless-135957",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Naga M730, wireless",
+   "code": "RD-M730-WL",
+   "tag": "Wireless, 10 000 DPI, 62 g",
+   "model": "assets/ms_naga-m730-wireless-135957.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 62
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "10 000 DPI"
+    ],
+    [
+     "Weight",
+     "62 g"
+    ],
+    [
+     "Buttons",
+     "7"
+    ],
+    [
+     "Size",
+     "126 x 67 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 344,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m730-naga-rgb-wireless-gaming-mouse-black/"
+    }
+   ]
+  },
+  {
+   "id": "ms-taipan-max-m810-133228",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Taipan Max M810",
+   "code": "RD-M810RGB-MAX",
+   "tag": "Wireless, 12 000 DPI, 115 g",
+   "model": "assets/ms_taipan-max-m810-133228.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 115
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "115 g"
+    ],
+    [
+     "Buttons",
+     "10"
+    ],
+    [
+     "Size",
+     "127 x 75 x 41 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 402,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-taipan-max-m810-wireless-rgb-gaming-mouse/"
+    },
+    {
+     "store": "Wootware",
+     "price": 483,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-m810rgb-max-taipan-max-12000-dpi-tri-mode-rgb-black-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-stealth-m923-135961",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Stealth M923",
+   "code": "RD-M923-WL",
+   "tag": "Wireless, 24 000 DPI",
+   "model": "assets/ms_stealth-m923-135961.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "24 000 DPI"
+    ],
+    [
+     "Buttons",
+     "8"
+    ],
+    [
+     "Size",
+     "122 x 82 x 42 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 425,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m923-stealth-24000-dpi-wireless-rgb-gaming-mouse-black/"
+    },
+    {
+     "store": "Wootware",
+     "price": 353,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-m923-wl-stealth-24000dpi-tri-mode-wireless-rgb-black-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-axion-m933-turquoise-135963",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "Axion M933, turquoise",
+   "code": "RD-M933TF-ULT",
+   "tag": "Wireless, 45 000 DPI, 60 g",
+   "model": "assets/ms_axion-m933-turquoise-135963.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 60
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "45 000 DPI"
+    ],
+    [
+     "Weight",
+     "60 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "121 x 65 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 723,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/redragon-m933-axion-45000-dpi-8k-wireless-gaming-mouse-turquoise/"
+    },
+    {
+     "store": "Wootware",
+     "price": 725,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-axion-45000-dpi-wireless-gaming-mouse-turquoise-m933tf-ult.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-mm712-black-76889",
+   "kind": "mouse",
+   "brand": "Cooler Master",
+   "name": "MM712, black",
+   "code": "MM-712-KKOH1 PR1",
+   "tag": "Wireless, 19 000 DPI, 59 g",
+   "model": "assets/ms_mm712-black-76889.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 59
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "19 000 DPI"
+    ],
+    [
+     "Weight",
+     "59 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 792,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/coolermaster-mm712-wireless-lightweight-gaming-mouse-mm-712-kkoh1-pr1/"
+    },
+    {
+     "store": "Wootware",
+     "price": 776,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/cooler-master-mm-712-kkoh1-mm712-19-000-dpi-pixart-optical-black-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-mm310-76891",
+   "kind": "mouse",
+   "brand": "Cooler Master",
+   "name": "MM310",
+   "code": "MM-310-KKOL1",
+   "tag": "Wired",
+   "model": "assets/ms_mm310-76891.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "125.5 x 71 x 40.5 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 413,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/coolermaster-mm310-lightweight-gaming-mouse-mm-310-kkol1/"
+    }
+   ]
+  },
+  {
+   "id": "ms-g3-ultra-light-133189",
+   "kind": "mouse",
+   "brand": "Keychron",
+   "name": "G3 Ultra-Light",
+   "code": "KC-G3-Z1",
+   "tag": "Wireless, 30 000 DPI, 44 g",
+   "model": "assets/ms_g3-ultra-light-133189.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 44
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "30 000 DPI"
+    ],
+    [
+     "Weight",
+     "44 g"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1517,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/keychron-g3-ultra-light-wireless-gaming-mouse/"
+    },
+    {
+     "store": "Wootware",
+     "price": 1726,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-g3-z1-g3-ultra-light-30-000-dpi-pixart-3950-black-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-v6s-white-200101",
+   "kind": "mouse",
+   "brand": "Scyrox",
+   "name": "V6S, white",
+   "code": "SCY-V6S-WH",
+   "tag": "Wireless, 50 000 DPI, 42 g",
+   "model": "assets/ms_v6s-white-200101.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 42
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "50 000 DPI"
+    ],
+    [
+     "Weight",
+     "42 g"
+    ],
+    [
+     "Size",
+     "119 x 61 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/scyrox-scy-v6s-wh-v6s-ultra-light-50k-paw-next-i-kailh-optical-white-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-v6s-blue-200102",
+   "kind": "mouse",
+   "brand": "Scyrox",
+   "name": "V6S, blue",
+   "code": "SCY-V6S-BL",
+   "tag": "Wireless, 50 000 DPI, 42 g",
+   "model": "assets/ms_v6s-blue-200102.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 42
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "50 000 DPI"
+    ],
+    [
+     "Weight",
+     "42 g"
+    ],
+    [
+     "Size",
+     "119 x 61 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/scyrox-scy-v6s-bl-v6s-ultra-light-50k-paw-next-i-kailh-optical-blue-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-v6s-black-200103",
+   "kind": "mouse",
+   "brand": "Scyrox",
+   "name": "V6S, black",
+   "code": "SCY-V6S-BK",
+   "tag": "Wireless, 50 000 DPI, 42 g",
+   "model": "assets/ms_v6s-black-200103.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 42
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "50 000 DPI"
+    ],
+    [
+     "Weight",
+     "42 g"
+    ],
+    [
+     "Size",
+     "119 x 61 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/scyrox-scy-v6s-bk-v6s-ultra-light-50k-paw-next-i-kailh-optical-black-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-v8s-white-200104",
+   "kind": "mouse",
+   "brand": "Scyrox",
+   "name": "V8S, white",
+   "code": "SCY-V8S-WH",
+   "tag": "Wireless, 50 000 DPI, 40 g",
+   "model": "assets/ms_v8s-white-200104.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 40
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "50 000 DPI"
+    ],
+    [
+     "Weight",
+     "40 g"
+    ],
+    [
+     "Size",
+     "118 x 63 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/scyrox-scy-v8s-wh-v8s-50k-paw-next-i-kailh-optical-white-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-maya-x-v2-charcoal-black-200105",
+   "kind": "mouse",
+   "brand": "LAMZU",
+   "name": "Maya X V2, charcoal black",
+   "tag": "Wireless, 50 000 DPI, 47 g",
+   "model": "assets/ms_maya-x-v2-charcoal-black-200105.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 47
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "50 000 DPI"
+    ],
+    [
+     "Weight",
+     "47 g"
+    ],
+    [
+     "Size",
+     "124 x 64 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/lamzu-maya-x-v2-50k-dpi-8k-wireless-optical-charcoal-black-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-maya-x-v2-purple-shadow-200106",
+   "kind": "mouse",
+   "brand": "LAMZU",
+   "name": "Maya X V2, purple shadow",
+   "tag": "Wireless, 50 000 DPI, 47 g",
+   "model": "assets/ms_maya-x-v2-purple-shadow-200106.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 47
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "50 000 DPI"
+    ],
+    [
+     "Weight",
+     "47 g"
+    ],
+    [
+     "Size",
+     "124 x 64 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/lamzu-maya-x-v2-50k-dpi-8k-wireless-optical-purple-shadow-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-maya-x-white-200107",
+   "kind": "mouse",
+   "brand": "LAMZU",
+   "name": "Maya X, white",
+   "tag": "Wireless, 30 000 DPI, 47 g",
+   "model": "assets/ms_maya-x-white-200107.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 47
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "30 000 DPI"
+    ],
+    [
+     "Weight",
+     "47 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "124 x 64 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/lamzu-maya-x-white-ultra-light-30k-paw3950-omron-optical-8k-white-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-thorn-v2-black-200108",
+   "kind": "mouse",
+   "brand": "LAMZU",
+   "name": "Thorn V2, black",
+   "tag": "Wireless, 50 000 DPI, 55 g",
+   "model": "assets/ms_thorn-v2-black-200108.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 55
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "50 000 DPI"
+    ],
+    [
+     "Weight",
+     "55 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "124 x 66 x 42 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/lamzu-thorn-v2-lightweight-50k-paw-next-i-optical-encoder-switch-8k-black-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-thorn-v2-white-200109",
+   "kind": "mouse",
+   "brand": "LAMZU",
+   "name": "Thorn V2, white",
+   "tag": "Wireless, 50 000 DPI, 55 g",
+   "model": "assets/ms_thorn-v2-white-200109.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 55
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "50 000 DPI"
+    ],
+    [
+     "Weight",
+     "55 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "124 x 66 x 42 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.wootware.co.za/lamzu-thorn-v2-lightweight-50k-paw-next-i-optical-encoder-switch-8k-white-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-scimitar-rgb-elite-200110",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "SCIMITAR RGB ELITE",
+   "code": "CH-9304211",
+   "tag": "Wired, 18 000 DPI",
+   "model": "assets/ms_scimitar-rgb-elite-200110.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Buttons",
+     "17"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1478,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-9304211-scimitar-rgb-elite-18-000-dpi-optical-moba-mmo-wired-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-katar-pro-200122",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "KATAR PRO",
+   "code": "CH-930C011",
+   "tag": "Wired, 12 400 DPI, 69 g",
+   "model": "assets/ms_katar-pro-200122.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 69
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "12 400 DPI"
+    ],
+    [
+     "Weight",
+     "69 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 565,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-930c011-katar-pro-12-400-dpi-wired-optical-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-katar-elite-wireless-200123",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "KATAR ELITE Wireless",
+   "code": "CH-931C111-AP",
+   "tag": "Wireless, 26 000 DPI, 69 g",
+   "model": "assets/ms_katar-elite-wireless-200123.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 69
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "69 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1552,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-931c111-ap-katar-elite-26-000-dpi-black-wireless-optical-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-ironclaw-rgb-200124",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "IRONCLAW RGB",
+   "code": "CH-9307011",
+   "tag": "Wired, 18 000 DPI, 105 g",
+   "model": "assets/ms_ironclaw-rgb-200124.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 105
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Weight",
+     "105 g"
+    ],
+    [
+     "Buttons",
+     "7"
+    ],
+    [
+     "Size",
+     "130 x 80 x 45 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1188,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-9307011-ironclaw-rgb-18-000-dpi-black-wired-optical-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m75-200125",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "M75",
+   "code": "CH-930D010-AP",
+   "tag": "Wired, 26 000 DPI, 74 g",
+   "model": "assets/ms_m75-200125.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 74
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "74 g"
+    ],
+    [
+     "Buttons",
+     "7"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1427,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-930d010-ap-m75-rgb-26-000-dpi-marksman-optical-ambidextrous-black-usb-wired-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m75-wireless-black-200126",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "M75 WIRELESS, black",
+   "code": "CH-931D010-AP",
+   "tag": "Wireless, 26 000 DPI, 89 g",
+   "model": "assets/ms_m75-wireless-black-200126.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 89
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "89 g"
+    ],
+    [
+     "Buttons",
+     "7"
+    ],
+    [
+     "Size",
+     "128 x 64.6 x 42 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 2299,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-931d010-ap-m75-wireless-rgb-26-000-dpi-marksman-optical-ambidextrous-black-slipstream-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m75-wireless-white-200127",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "M75 WIRELESS, white",
+   "code": "CH-931D011-AP",
+   "tag": "Wireless, 26 000 DPI, 89 g",
+   "model": "assets/ms_m75-wireless-white-200127.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 89
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "89 g"
+    ],
+    [
+     "Buttons",
+     "7"
+    ],
+    [
+     "Size",
+     "128 x 64.6 x 42 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 2299,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-931d011-ap-m75-wireless-rgb-26-000-dpi-marksman-optical-white-slipstream-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m75-air-200128",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "M75 AIR",
+   "code": "CH-931D100",
+   "tag": "Wireless, 26 000 DPI, 60 g",
+   "model": "assets/ms_m75-air-200128.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 60
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "60 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "128 x 65 x 41.6 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1499,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-931d100-m75-air-slipstream-26-000-dpi-marksman-optical-black-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m55-lightweight-200129",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "M55 Lightweight",
+   "code": "CH-930F000-AP",
+   "tag": "Wired, 16 000 DPI, 55 g",
+   "model": "assets/ms_m55-lightweight-200129.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 55
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "16 000 DPI"
+    ],
+    [
+     "Weight",
+     "55 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 646,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-930f000-ap-m55-lightweight-16k-dpi-wired-optical-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-harpoon-rgb-pro-200130",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "HARPOON RGB PRO",
+   "code": "CH-9301111",
+   "tag": "Wired, 12 000 DPI, 85 g",
+   "model": "assets/ms_harpoon-rgb-pro-200130.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 85
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "85 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "115.5 x 68.33 x 40.4 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 660,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/corsair-ch-9301111-harpoon-rgb-pro-12-000-dpi-black-wired-optical-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m6-black-200111",
+   "kind": "mouse",
+   "brand": "Keychron",
+   "name": "M6, black",
+   "code": "M6S-A72",
+   "tag": "Wireless, 12 000 DPI, 86 g",
+   "model": "assets/ms_m6-black-200111.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 86
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "86 g"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 995,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-m6-1k-pixart-3311-ultra-silent-black-wireless-mouse-m6s-a72.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m6-white-200112",
+   "kind": "mouse",
+   "brand": "Keychron",
+   "name": "M6, white",
+   "code": "M6S-B72",
+   "tag": "Wireless, 12 000 DPI, 86 g",
+   "model": "assets/ms_m6-white-200112.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 86
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "86 g"
+    ],
+    [
+     "Buttons",
+     "10"
+    ],
+    [
+     "Size",
+     "122.5 x 75.4 x 50 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 995,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-m6-12000dpi-pixart-3311-huano-silent-premium-wheel-white-wireless-mouse-m6s-b72.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m3-200113",
+   "kind": "mouse",
+   "brand": "Keychron",
+   "name": "M3",
+   "tag": "Wireless, 26 000 DPI, 79 g",
+   "model": "assets/ms_m3-200113.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 79
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "79 g"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1177,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/keychron-m3-26000dpi-rgb-wireless-optical-mouse-black.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-rog-harpe-ii-extreme-edition-20-200114",
+   "kind": "mouse",
+   "brand": "ASUS",
+   "name": "ROG Harpe II Extreme Edition 20",
+   "code": "90MP04Q0-BMUA00",
+   "tag": "Wireless, 65 000 DPI",
+   "model": "assets/ms_rog-harpe-ii-extreme-edition-20-200114.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "65 000 DPI"
+    ],
+    [
+     "Buttons",
+     "5"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 7141,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/asus-rog-harpe-ii-extreme-edition-20-65000-dpi-wireless-gaming-mouse-black-90mp04q0-bmua00.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-tuf-gaming-m4-wireless-200136",
+   "kind": "mouse",
+   "brand": "ASUS",
+   "name": "TUF Gaming M4 Wireless",
+   "tag": "Wireless, 12 000 DPI, 62 g",
+   "model": "assets/ms_tuf-gaming-m4-wireless-200136.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 62
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "62 g"
+    ],
+    [
+     "Size",
+     "126 x 63.5 x 39.6 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1195,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/asus-tuf-gaming-m4-wireless-12000dpi-optical-wireless-gaming-mouse-asus-p306-tuf-gaming-m4-wl.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-marshmallow-m100-oat-milk-200133",
+   "kind": "mouse",
+   "brand": "ASUS",
+   "name": "Marshmallow M100, oat milk",
+   "code": "90XB07A0-BMU0A0",
+   "tag": "Wireless, 1 600 DPI, 56 g",
+   "model": "assets/ms_marshmallow-m100-oat-milk-200133.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 56
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 600 DPI"
+    ],
+    [
+     "Weight",
+     "56 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "107 x 60 x 27.8 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 328,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/asus-90xb07a0-bmu0a0-marshmallow-m100-1600dpi-optical-oat-milk-bluetooth-wireless-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-marshmallow-m100-lilac-mist-200134",
+   "kind": "mouse",
+   "brand": "ASUS",
+   "name": "Marshmallow M100, lilac mist",
+   "code": "90XB07A0-BMU010",
+   "tag": "Wireless, 1 600 DPI, 56 g",
+   "model": "assets/ms_marshmallow-m100-lilac-mist-200134.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 56
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 600 DPI"
+    ],
+    [
+     "Weight",
+     "56 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "107 x 60 x 27.8 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 328,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/asus-90xb07a0-bmu010-marshmallow-m100-1600dpi-optical-lilac-mist-bluetooth-wireless-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-marshmallow-m100-quiet-blue-200135",
+   "kind": "mouse",
+   "brand": "ASUS",
+   "name": "Marshmallow M100, quiet blue",
+   "code": "90XB07A0-BMU000",
+   "tag": "Wireless, 1 600 DPI, 56 g",
+   "model": "assets/ms_marshmallow-m100-quiet-blue-200135.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 56
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 600 DPI"
+    ],
+    [
+     "Weight",
+     "56 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "107 x 60 x 27.8 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 328,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/asus-90xb07a0-bmu000-marshmallow-m100-1600dpi-optical-quiet-blue-bluetooth-wireless-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-clutch-gm51-lightweight-wireless-200115",
+   "kind": "mouse",
+   "brand": "MSI",
+   "name": "Clutch GM51 Lightweight Wireless",
+   "tag": "Wireless, 26 000 DPI, 85 g",
+   "model": "assets/ms_clutch-gm51-lightweight-wireless-200115.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 85
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "85 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "122 x 65 x 45 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 985,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/msi-clutch-gm51-lightweight-wireless-rgb-pixart-paw-3395-optical-black-wireless-black-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-clutch-gm51-lightweight-200116",
+   "kind": "mouse",
+   "brand": "MSI",
+   "name": "Clutch GM51 Lightweight",
+   "tag": "Wired, 26 000 DPI, 75 g",
+   "model": "assets/ms_clutch-gm51-lightweight-200116.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 75
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "75 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "122 x 65 x 45 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 909,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/msi-clutch-gm51-lightweight-rgb-pixart-paw-3395-26k-optical-black-usb-wired-black-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-clutch-gm41-lightweight-v2-200117",
+   "kind": "mouse",
+   "brand": "MSI",
+   "name": "Clutch GM41 Lightweight V2",
+   "tag": "Wired, 16 000 DPI, 65 g",
+   "model": "assets/ms_clutch-gm41-lightweight-v2-200117.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 65
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "16 000 DPI"
+    ],
+    [
+     "Weight",
+     "65 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 404,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/msi-clutch-gm41-lw-v2-lightweight-pixart-optical-sensor-black-rgb-wired-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-clutch-gm31-lightweight-200118",
+   "kind": "mouse",
+   "brand": "MSI",
+   "name": "Clutch GM31 Lightweight",
+   "tag": "Wired, 12 000 DPI, 58 g",
+   "model": "assets/ms_clutch-gm31-lightweight-200118.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 58
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "58 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "120 x 64 x 37 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 482,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/msi-clutch-gm31-lightweight-12k-dpi-pixart-optical-sensor-black-rgb-wired-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-versa-300-wireless-200119",
+   "kind": "mouse",
+   "brand": "MSI",
+   "name": "Versa 300 Wireless",
+   "tag": "Wireless, 8 000 DPI",
+   "model": "assets/ms_versa-300-wireless-200119.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 455,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/msi-versa-300-lightweight-8000-dpi-paw3104db-optical-black-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-aorus-m4-200120",
+   "kind": "mouse",
+   "brand": "Gigabyte",
+   "name": "AORUS M4",
+   "tag": "Wired, 6 400 DPI, 98 g",
+   "model": "assets/ms_aorus-m4-200120.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 98
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "6 400 DPI"
+    ],
+    [
+     "Weight",
+     "98 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "122.4 x 66.26 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 711,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/gigabyte-aorus-m4-rgb-6400-dpi-optical-wired-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-aorus-m2-200121",
+   "kind": "mouse",
+   "brand": "Gigabyte",
+   "name": "AORUS M2",
+   "tag": "Wired, 6 200 DPI, 76 g",
+   "model": "assets/ms_aorus-m2-200121.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 76
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "6 200 DPI"
+    ],
+    [
+     "Weight",
+     "76 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "117 x 63 x 36 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 477,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/gigabyte-aorus-m2-6-200-dpi-black-wired-optical-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-pulsefire-haste-2-pro-slate-grey-200131",
+   "kind": "mouse",
+   "brand": "HyperX",
+   "name": "Pulsefire Haste 2 Pro, slate grey",
+   "code": "A1KY5AA",
+   "tag": "Wireless, 26 000 DPI, 61 g",
+   "model": "assets/ms_pulsefire-haste-2-pro-slate-grey-200131.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 61
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "61 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "124.3 x 66.8 x 38.2 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1545,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/hyperx-a1ky5aa-pulsefire-haste-2-pro-26k-dpi-wireless-slate-grey-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-pulsefire-saga-200132",
+   "kind": "mouse",
+   "brand": "HyperX",
+   "name": "Pulsefire Saga",
+   "code": "A2PB3AA",
+   "tag": "Wired, 26 000 DPI",
+   "model": "assets/ms_pulsefire-saga-200132.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1321,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/hyperx-pulsefire-saga-26k-8000hz-rgb-black-wired-gaming-mouse-a2pb3aa.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-m160-silent-black-200137",
+   "kind": "mouse",
+   "brand": "Rapoo",
+   "name": "M160 Silent, black",
+   "code": "M160",
+   "tag": "Wireless, 1 300 DPI, 55 g",
+   "model": "assets/ms_m160-silent-black-200137.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 55
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 300 DPI"
+    ],
+    [
+     "Weight",
+     "55 g"
+    ],
+    [
+     "Buttons",
+     "4"
+    ],
+    [
+     "Size",
+     "100.92 x 58.88 x 37.57 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 237,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/rapoo-1-300-dpi-silent-multi-mode-black-wireless-optical-mouse-m160.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-bm-4049-wired-200138",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "BM-4049, wired",
+   "code": "BM-4049",
+   "tag": "Wired, 1 200 DPI, 73 g",
+   "model": "assets/ms_bm-4049-wired-200138.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": true,
+    "grams": 73
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "1 200 DPI"
+    ],
+    [
+     "Weight",
+     "73 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "107 x 64 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 70,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-1200-dpi-3-button-usb-black-wired-optical-mouse-bm-4049.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-bm-2944-wireless-200139",
+   "kind": "mouse",
+   "brand": "Redragon",
+   "name": "BM-2944, wireless",
+   "code": "RD-BM-2944",
+   "tag": "Wireless, 4 000 DPI, 54 g",
+   "model": "assets/ms_bm-2944-wireless-200139.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 54
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "54 g"
+    ],
+    [
+     "Buttons",
+     "4"
+    ],
+    [
+     "Size",
+     "106 x 62 x 31 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 137,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/redragon-4000-dpi-2-4ghz-ambidextrous-black-wireless-optical-mouse-rd-bm-2944.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-300-wireless-compact-cloud-grey-200140",
+   "kind": "mouse",
+   "brand": "Lenovo",
+   "name": "300 Wireless Compact, cloud grey",
+   "code": "GY51L15677",
+   "tag": "Wireless, 1 000 DPI, 52 g",
+   "model": "assets/ms_300-wireless-compact-cloud-grey-200140.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 52
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 000 DPI"
+    ],
+    [
+     "Weight",
+     "52 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 285,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/lenovo-300-wireless-compact-mouse-cloud-grey-gy51l15677.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-wireless-mouse-3-dark-grey-200141",
+   "kind": "mouse",
+   "brand": "Xiaomi",
+   "name": "Wireless Mouse 3, dark grey",
+   "code": "BHR8913GL",
+   "tag": "Wireless, 57 g",
+   "model": "assets/ms_wireless-mouse-3-dark-grey-200141.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 57
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Weight",
+     "57 g"
+    ],
+    [
+     "Size",
+     "119 x 64 x 41 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 499,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/xiaomi-wireless-mouse-3-dark-grey-bhr8913gl.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-wireless-mouse-3-pink-200142",
+   "kind": "mouse",
+   "brand": "Xiaomi",
+   "name": "Wireless Mouse 3, pink",
+   "code": "BHR8911GL",
+   "tag": "Wireless, 57 g",
+   "model": "assets/ms_wireless-mouse-3-pink-200142.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 57
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Weight",
+     "57 g"
+    ],
+    [
+     "Size",
+     "119 x 64 x 41 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 499,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/xiaomi-wireless-mouse-3-pink-bhr8911gl.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-gaming-mouse-lite-200143",
+   "kind": "mouse",
+   "brand": "Xiaomi",
+   "name": "Gaming Mouse Lite",
+   "code": "BHR8869GL",
+   "tag": "Wired, 6 200 DPI",
+   "model": "assets/ms_gaming-mouse-lite-200143.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "6 200 DPI"
+    ],
+    [
+     "Size",
+     "125 x 63 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 674,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/xiaomi-gaming-mouse-lite-wired-6200-dpi-pixart-rgb-gaming-mouse-bhr8869gl.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-mm730-white-200144",
+   "kind": "mouse",
+   "brand": "Cooler Master",
+   "name": "MM730, white",
+   "code": "MM-730-WWOL1",
+   "tag": "Wired, 16 000 DPI",
+   "model": "assets/ms_mm730-white-200144.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "16 000 DPI"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 672,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/cooler-master-mm730-16k-dpi-optical-white-wired-rgb-gaming-mouse-mm-730-wwol1.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-mm311-white-200145",
+   "kind": "mouse",
+   "brand": "Cooler Master",
+   "name": "MM311, white",
+   "code": "MM-311-WWOW1",
+   "tag": "Wireless, 10 000 DPI, 77 g",
+   "model": "assets/ms_mm311-white-200145.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 77
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "10 000 DPI"
+    ],
+    [
+     "Weight",
+     "77 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "125.5 x 71 x 40.5 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 672,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/cooler-master-mm-311-wwow1-mm311-10-000-dpi-pixart-3325-optical-white-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-mm712-white-200146",
+   "kind": "mouse",
+   "brand": "Cooler Master",
+   "name": "MM712, white",
+   "code": "MM-712-WWOH1",
+   "tag": "Wireless, 19 000 DPI, 58 g",
+   "model": "assets/ms_mm712-white-200146.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 58
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "19 000 DPI"
+    ],
+    [
+     "Weight",
+     "58 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "116.5 x 62.4 x 38.3 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 1129,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/cooler-master-mm-712-wwoh1-mm712-19-000-dpi-pixart-optical-argb-white-wireless-gaming-mouse.html"
+    }
+   ]
+  },
+  {
+   "id": "ms-mg510-200147",
+   "kind": "mouse",
+   "brand": "DeepCool",
+   "name": "MG510",
+   "code": "R-MG510-BKCCNN-G",
+   "tag": "Wireless, 19 000 DPI, 83 g",
+   "model": "assets/ms_mg510-200147.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 83
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "19 000 DPI"
+    ],
+    [
+     "Weight",
+     "83 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "124 x 65 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Wootware",
+     "price": 778,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://www.wootware.co.za/deepcool-r-mg510-bkccnn-g-mg510-19-000-dpi-pixart-optical-argb-black-wireless-gaming-mouse.html"
     }
    ]
   },

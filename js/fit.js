@@ -66,8 +66,8 @@ export const AISLES = {
   psu: [['Up to 650 W', ''], ['700 to 850 W', ''], ['1000 to 1200 W', ''], ['1250 W and up', '']],
   fan: [['Coloured light, black', 'The colours move and change'], ['Coloured light, white', 'The colours move and change'], ['One colour or no light', 'Calm and simple']],
   monitor: ['Lenovo', 'ASUS', 'Dell', 'ViewSonic', 'MSI', 'Samsung', 'LG', 'AOC', 'HP', 'Dahua'].map(b => [b, '']),
-  keyboard: ['Logitech', 'Razer', 'SteelSeries', 'Marvo', 'Lorgar', 'Glorious', 'Apple', 'ASUS', 'Corsair', 'HP', 'AULA', 'Pulsar', 'Turtle Beach', 'Promate'].map(b => [b, '']),
-  mouse: ['Logitech', 'Razer', 'SteelSeries', 'Pulsar', 'HP', 'Marvo', 'Corsair', 'ASUS', 'Turtle Beach', 'Dell', 'AULA', 'Gamdias', 'Lorgar', 'Promate', 'HyperX', 'Mad Catz', 'Roccat'].map(b => [b, ''])
+  keyboard: ['Redragon', 'Keychron', 'Logitech', 'Razer', 'SteelSeries', 'Corsair', 'ASUS', 'MSI', 'MCHOSE', 'Marvo', 'Thermaltake', 'Lorgar', 'Alienware', 'Ducky', 'Glorious', 'HyperX', 'Cooler Master', 'AULA', 'Apple', 'HP', 'Pulsar', 'Turtle Beach', 'Promate'].map(b => [b, '']),
+  mouse: ['Logitech', 'Redragon', 'Razer', 'SteelSeries', 'Corsair', 'Pulsar', 'ASUS', 'MSI', 'LAMZU', 'Scyrox', 'Keychron', 'Cooler Master', 'HyperX', 'HP', 'Marvo', 'Xiaomi', 'Turtle Beach', 'Gigabyte', 'Dell', 'AULA', 'Gamdias', 'Lorgar', 'Promate', 'DeepCool', 'Lenovo', 'Rapoo', 'Mad Catz', 'Roccat'].map(b => [b, ''])
 };
 // keyboards by size, from the smallest to the full one, and mice by length
 export const KEYS = [['60%', 'Letters and numbers only'], ['65%', 'Adds arrow keys'], ['75%', 'Adds the F keys'], ['TKL (80%)', 'No number pad'], ['98%', 'Number pad, tightly packed'], ['Full size', 'Every key, with space around']];

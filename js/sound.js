@@ -3,6 +3,7 @@
 export const KINDS = {
   linear: { down: { tones: [[172, .042, .9], [318, .030, .75], [655, .016, .5], [1480, .008, .34], [2950, .004, .2]], noise: [.42, .0045, .55] }, up: { tones: [[420, .014, .3], [1180, .008, .3], [2600, .004, .22]], noise: [.22, .003, .7] }, gain: .8 },
   tactile: { down: { tones: [[208, .036, .8], [392, .026, .7], [910, .015, .55], [2150, .008, .42], [3900, .004, .26]], noise: [.5, .004, .7], bump: [.013, .62, 2850] }, up: { tones: [[560, .012, .32], [1650, .007, .4], [3400, .004, .3]], noise: [.26, .003, .8] }, gain: .8 },
+  clicky: { down: { tones: [[196, .034, .6], [410, .022, .5], [1250, .010, .5], [3100, .007, .8], [5200, .004, .5]], noise: [.5, .003, .9], bump: [.016, .95, 4100] }, up: { tones: [[700, .009, .3], [2900, .006, .55], [5000, .003, .4]], noise: [.28, .0022, .9] }, gain: .8 },
   low: { down: { tones: [[285, .022, .6], [720, .014, .6], [1850, .008, .5], [3600, .004, .3]], noise: [.42, .003, .75] }, up: { tones: [[900, .008, .3], [2500, .005, .32]], noise: [.2, .0025, .8] }, gain: .62 },
   mushy: { down: { tones: [[96, .050, 1], [168, .040, .8], [250, .022, .28]], noise: [.7, .020, .02], soft: .008 }, up: { tones: [[142, .028, .4], [330, .014, .22]], noise: [.34, .012, .16], soft: .004 }, gain: .95 },
   scissor: { down: { tones: [[240, .018, .5], [540, .012, .45], [1350, .006, .3]], noise: [.5, .007, .34], soft: .0015 }, up: { tones: [[620, .008, .22], [1500, .005, .2]], noise: [.24, .005, .4] }, gain: .55 },
@@ -13,9 +14,9 @@ export const KINDS = {
 // which sound a keyboard makes, from what the shop says about its switches. When the shop says nothing, the shape of the keys decides
 export function voice(p, flat) {
   const s = p.specs.find(x => x[0] === 'Switches')?.[1] || '';
-  if (/dome|membrane|plunger/i.test(s)) return 'mushy'; if (/scissor/i.test(s)) return 'scissor'; if (/low profile/i.test(s)) return 'low'; if (/tactile/i.test(s)) return 'tactile'; if (s) return 'linear'; return flat ? 'scissor' : 'mushy';
+  if (/dome|membrane|plunger/i.test(s)) return 'mushy'; if (/scissor/i.test(s)) return 'scissor'; if (/low profile/i.test(s)) return 'low'; if (/clicky/i.test(s)) return 'clicky'; if (/tactile/i.test(s)) return 'tactile'; if (s) return 'linear'; return flat ? 'scissor' : 'mushy';
 }
-export const WORD = { linear: 'smooth mechanical', tactile: 'tactile mechanical', low: 'low, crisp mechanical', mushy: 'soft and mushy', scissor: 'soft laptop style' };
+export const WORD = { linear: 'smooth mechanical', tactile: 'tactile mechanical', clicky: 'loud and clicky', low: 'low, crisp mechanical', mushy: 'soft and mushy', scissor: 'soft laptop style' };
 export function wave(kind, up, seed = 1, rate = 44100) {
   const K = KINDS[kind], s = up ? K.up : K.down, late = s.bump ? s.bump[0] : 0, n = Math.ceil((late + .24) * rate), o = new Float32Array(n); let r = seed * 7919 % 2147483647 || 1; const rnd = () => (r = r * 16807 % 2147483647) / 2147483647, at = Math.round(late * rate), soft = s.soft || .0004;
   for (const [f, d, a] of s.tones) { const w = 2 * Math.PI * f * (.97 + rnd() * .06) / rate, k = 1 / (d * (.9 + rnd() * .2) * rate), g = a * (.85 + rnd() * .3); for (let i = at; i < n; i++) { const t = i - at; o[i] += Math.sin(w * t) * Math.exp(-t * k) * Math.min(1, t / (soft * rate)) * g; } }

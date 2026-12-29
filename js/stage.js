@@ -63,6 +63,11 @@ export class Stage {
   light(on) { LITE.value = +on; this.R.setClearColor(on ? 0xf0eef9 : 0, this.R.getClearAlpha()); this.table.dim.opacity = on ? .26 : .5; this.S.environmentIntensity = on ? 1.2 : .95; this.step(0); }
   far() { return this.cam.aspect < .8 ? 1.5 : 1; }
   room() { return this.parts.case?.p.room || {}; }
+  // how far the leads may go behind the board, mm: just inside the back panel of this case
+  behind() {
+    const g = this.parts.case?.g; if (!g) return 90; if (g.userData.behind) return g.userData.behind; g.updateMatrixWorld(true); const m = this.frame('case', g), b = new T.Box3(); g.traverse(o => { if (!o.isMesh) return; if (!o.geometry.boundingBox) o.geometry.computeBoundingBox(); b.union(o.geometry.boundingBox.clone().applyMatrix4(m.clone().multiply(o.matrixWorld))); });
+    return g.userData.behind = Math.min(90, -b.min.z * 1000 - 3.5);
+  }
   // roof radiators hang under this case's own roof and clear its front glass: mm to the front, to the back, up
   roof() {
     const c = this.parts.cooler?.p.fits || {}, q = this.room(); if (!(c.rad >= 240) || !q.top) return [0, 0, 0]; const end = c.rad === 240 ? 316 : c.end || 436, up = Math.max(0, q.top - 485.5);
@@ -123,16 +128,21 @@ export class Stage {
       if (n === 'Screen') this.picture(o); if (/^Argb/.test(n)) this.glow(o, n.slice(4)); });
     if (kind === 'case') { this.caseBits = { covers, side }; if (named.PsuCover) { g.updateMatrixWorld(true); g.userData.hi = new T.Box3().setFromObject(named.PsuCover).max.x * 1000; } } return fans;
   }
-  // a switched-on screen: a slow liquid wallpaper with the monitor's own size and speed in the corner
+  // a switched-on screen: glass waves that drift through the colours of the site, with the monitor's own speed, response time and size floating in them
   picture(o) {
     const g = o.geometry; g.computeBoundingBox(); const b = g.boundingBox, s = b.getSize(new T.Vector3()), up = s.y > s.z ? 'y' : 'z', at = g.attributes.position, uv = new Float32Array(at.count * 2); for (let i = 0; i < at.count; i++) { uv[i * 2] = (at.getX(i) - b.min.x) / s.x; uv[i * 2 + 1] = (at[up === 'y' ? 'getY' : 'getZ'](i) - b.min[up]) / s[up]; } g.setAttribute('uv', new T.BufferAttribute(uv, 2));
-    const c = document.createElement('canvas'); c.width = 1024; c.height = 256; const note = new T.CanvasTexture(c); note.anisotropy = 8; o.userData.note = c; o.userData.tex = note; o.castShadow = o.receiveShadow = false;
-    o.material = new T.ShaderMaterial({ name: 'Screen', toneMapped: false, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -6, uniforms: { time: this.table.time, wide: { value: s.x / s[up] }, note: { value: note }, cur: { value: new T.Vector2(.5, .5) }, arrow: { value: 0 }, ping: { value: 9 }, sheet: { value: 0 }, typed: { value: null }, talk: { value: 0 } }, vertexShader: 'varying vec2 u; varying vec3 n,e; void main(){ u=uv; vec4 p=modelViewMatrix*vec4(position,1.); n=normalMatrix*normal; e=-p.xyz; gl_Position=projectionMatrix*p; }',
-      fragmentShader: `varying vec2 u; varying vec3 n,e; uniform float time,wide,arrow,ping,sheet,talk; uniform vec2 cur; uniform sampler2D note,typed;
+    const c = document.createElement('canvas'); c.width = 2048; c.height = 384; const note = new T.CanvasTexture(c); note.anisotropy = 8; o.userData.note = c; o.userData.tex = note; o.castShadow = o.receiveShadow = false;
+    o.material = new T.ShaderMaterial({ name: 'Screen', toneMapped: false, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -6, uniforms: { time: this.table.time, wide: { value: s.x / s[up] }, note: { value: note }, born: { value: -99 }, cur: { value: new T.Vector2(.5, .5) }, arrow: { value: 0 }, ping: { value: 9 }, sheet: { value: 0 }, typed: { value: null }, talk: { value: 0 } }, vertexShader: 'varying vec2 u; varying vec3 n,e; void main(){ u=uv; vec4 p=modelViewMatrix*vec4(position,1.); n=normalMatrix*normal; e=-p.xyz; gl_Position=projectionMatrix*p; }',
+      fragmentShader: `varying vec2 u; varying vec3 n,e; uniform float time,wide,arrow,ping,sheet,talk,born; uniform vec2 cur; uniform sampler2D note,typed;
 float h(vec2 p){ return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5); }
-void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=(p-vec2(0.,sheet))*1.5; for(int i=1;i<5;i++){ float k=float(i); q+=vec2(sin(q.y*1.7*k*.6+t+k*1.7),cos(q.x*1.5*k*.6-t*.8+k*2.3))*.42/k; }
-  float a=.5+.5*sin(q.x*1.6+q.y*1.1), b=.5+.5*cos(q.y*2.1-q.x*.7+t); vec3 c=mix(vec3(.012,.010,.045),vec3(.10,.035,.42),smoothstep(.1,.9,a)); c=mix(c,vec3(0.,.42,.62),smoothstep(.45,1.,b)*.75); c=mix(c,vec3(.62,.04,.42),smoothstep(.62,1.,a*(1.1-b*.5))*.8); c+=vec3(.45,.75,1.)*pow(smoothstep(.72,1.,.5+.5*sin(q.x*3.2-q.y*2.4)),6.)*.28;
-  c*=.62+.5*smoothstep(1.3,.1,length(p*vec2(.62,1.1))); vec2 m=vec2(u.x*wide,u.y)/vec2(.86,.215)-vec2(.07,.3); if(m.x>0.&&m.x<1.&&m.y>0.&&m.y<1.) c=mix(c,vec3(.93,.95,1.),texture2D(note,m).a*.92);
+// the four colours of the site, blended into a loop without a seam: cyan, violet, pink, blue
+vec3 tint(float x){ vec4 w=max(vec4(0.),cos(6.28318*(x-vec4(0.,.25,.5,.75)))); w*=w; w/=w.x+w.y+w.z+w.w; return w.x*vec3(0.,.74,1.)+w.y*vec3(.26,.095,1.)+w.z*vec3(.92,.07,.56)+w.w*vec3(.02,.20,.95); }
+void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.32, roll=time*.028, up=born<-50.?1.:1.-pow(1.-clamp((time-born)/2.4,0.,1.),3.);
+  vec3 c=vec3(.006,.005,.020)+tint(roll+.55+p.x*.10)*.075*smoothstep(-.7,.6,p.y+.25*sin(p.x*1.3+t*.4));
+  for(int i=0;i<6;i++){ float k=float(i), x=p.x+k*.37; float y=.33-k*.135+sheet*(.25+k*.13)-(1.-up)*(1.15-k*.08); y+=sin(x*1.55+t*(.55+k*.06)+k*1.9)*.105+sin(x*2.9-t*(.42+k*.05)+k*2.7)*.042+sin(x*.7+t*.23+k)*.05;
+    float slope=cos(x*1.55+t*(.55+k*.06)+k*1.9)*.163+cos(x*2.9-t*(.42+k*.05)+k*2.7)*.122, d=(y-p.y)/sqrt(1.+slope*slope), w=fwidth(d)*.9+.0012; vec3 g=tint(roll+k*.105+p.x*.13+.05*sin(t*.5+k)); float in_=smoothstep(-w,w,d), deep=exp(-max(d,0.)*5.2);
+    c=mix(c,c*.36+g*(.018+.20*deep)+vec3(.6,.8,1.)*.05*deep*smoothstep(-.12,.22,slope),in_*.86); c+=mix(g,vec3(.85,.95,1.),.42)*exp(-abs(d)*(d>0.?78.:210.))*(.50+.55*smoothstep(-.2,.2,slope)); c+=g*exp(-abs(d)*15.)*.045; }
+  c*=.66+.34*smoothstep(1.25,.15,length(p*vec2(.6,1.))); vec2 m=vec2(u.x*wide,u.y)/vec2(1.52,.285)-vec2(.045,.20); if(m.x>0.&&m.x<1.&&m.y>0.&&m.y<1.){ vec2 q=m; q.y+=sin(p.x*5.+t*2.)*.012; float a=texture2D(note,q).a, s=texture2D(note,q,4.).a; float in2=smoothstep(.35,1.,up); c*=1.-min(1.,s*1.5)*.55*in2; vec3 ink=mix(vec3(.90,.94,1.),tint(roll+.2+p.x*.22)*1.1+vec3(.42),.30+.30*sin(p.x*2.6-t*1.6)); c=mix(c,ink,a*in2); }
   if(talk>.001){ vec2 k=(p+vec2(0.,.02))/vec2(1.2,.15)+.5; if(k.x>0.&&k.x<1.&&k.y>0.&&k.y<1.){ vec4 w=texture2D(typed,k); c=mix(c,pow(w.rgb,vec3(2.2)),w.a*talk); } }
   if(arrow>.5){ vec2 a=(p-(cur-.5)*vec2(wide,1.))*vec2(1.,-1.)/.062; float d=length(a), r=ping*2.6; c=mix(c,vec3(.55,.95,1.),smoothstep(.14,0.,abs(d-r))*smoothstep(1.6,.2,r)*.8); float b=max(max(-a.x,(a.x-a.y)*.707),(a.y-1.+.43*a.x)*.919); vec2 g=a-vec2(.24,.72); float s=dot(g,vec2(.42,.907)), e=dot(g,vec2(.907,-.42)); b=min(b,max(abs(e)-.085,abs(s-.2)-.3)); float w=fwidth(d)+.012; c=mix(c,vec3(.01),smoothstep(w,0.,b-.085)); c=mix(c,vec3(.97),smoothstep(w,0.,b)); }
   c*=mix(.72,1.,smoothstep(.05,.7,abs(dot(normalize(n),normalize(e))))); c+=(h(gl_FragCoord.xy)-.5)/400.; gl_FragColor=vec4(max(c,0.)*1.25,1.);
@@ -140,7 +150,12 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=(p-vec2(0.,sh
 }` });
   }
   // writes the caption once the site's own typeface has loaded
-  async caption(g, p) { let o = null; g.traverse(q => { if (q.userData.note) o = q; }); if (!o) return; await document.fonts?.load('600 100px Unbounded').catch(() => {}); const c = o.userData.note, x = c.getContext('2d'); x.clearRect(0, 0, c.width, c.height); x.fillStyle = '#fff'; x.font = '600 112px Unbounded, sans-serif'; x.fillText(`${p.fits.hz} Hz`, 4, 118); x.font = '600 50px Manrope, sans-serif'; x.fillText(p.tag.split(', ').slice(0, 2).join(', '), 8, 208); o.userData.tex.needsUpdate = true; }
+  async caption(g, p) {
+    let o = null; g.traverse(q => { if (q.userData.note) o = q; }); if (!o) return; await document.fonts?.load('600 100px Unbounded').catch(() => {}); const c = o.userData.note, x = c.getContext('2d'); x.clearRect(0, 0, c.width, c.height); x.fillStyle = '#fff';
+    const quick = p.specs.find(s => s[0] === 'Response time')?.[1].match(/^([\d.]+) ms ?(GtG|MPRT)?/), size = p.specs.find(s => s[0] === 'Screen size')?.[1].match(/[\d.]+/)?.[0] || p.fits.inch;
+    const L = [[p.fits.hz, 'Hz', 'Refresh rate'], quick && [quick[1], 'ms', 'Response' + (quick[2] ? ', ' + quick[2] : '')], [size, 'inch', p.tag.split(', ')[1]]].filter(Boolean); let at = 12;
+    for (const [n, unit, word] of L) { x.font = '600 150px Unbounded, sans-serif'; x.fillText(n, at, 178); const w = x.measureText(n).width; x.font = '600 70px Unbounded, sans-serif'; x.fillText(unit, at + w + 18, 178); const all = w + 18 + x.measureText(unit).width; x.font = '700 70px Manrope, sans-serif'; x.fillText(word, at + 6, 296); at += Math.max(all, x.measureText(word).width) + 110; }
+    o.userData.tex.needsUpdate = true; }
   // the light in ARGB parts stays still while the blades turn through it, like the real lamps in the hub
   under(o) {      // light from below catches the sides of the keycaps
     const m = o.material; o.geometry.computeBoundingSphere(); const unit = o.geometry.boundingSphere.radius > 2 ? .001 : 1; m.customProgramCacheKey = () => 'keycap'; m.onBeforeCompile = s => { s.uniforms.unit = { value: unit }; s.uniforms.hue = this.hue; s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vL,vU;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvL=position; vU=normal;');
@@ -164,7 +179,7 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=(p-vec2(0.,sh
   // the PC steps aside and the monitor, keyboard or mouse glides into its place on the desk
   async screen(p, quiet) {
     const k = p.kind; this.want[k] = p; const g = await this.load(p); if (this.want[k] !== p) return; const old = this.out[k], still = quiet || calm; if (old && old.g !== g) { if (still) this.S.remove(old.g); else this.gone.push(old); this.unplug(old); } this.gone = this.gone.filter(m => m.g !== g);
-    g.position.set(0, 0, 0); g.quaternion.identity(); g.updateMatrixWorld(true); const b = new T.Box3().setFromObject(g), s = b.getSize(new T.Vector3()); const foot = this.foot(g), port = g.getObjectByName('Port')?.getWorldPosition(new T.Vector3()); this.out[k] = { k, g, p, w: s.x, h: s.y, d: Math.max(b.max.z, -b.min.z), lo: -b.min.z, hi: b.max.z, back: Math.max(foot.back, Math.min(.12, -b.min.z)), front: foot.front, foot: foot.wide, port, lead: null, at: new T.Vector3(), t: still ? 1 : old ? -.12 : -.3 }; g.visible = still; this.S.add(g); if (old) this.hands.bye(old); if (k === 'monitor') this.caption(g, p); this.hands.meet(this.out[k]); this.plan(); if (still) { g.position.copy(this.out[k].at); this.place(1); } else this.see('setup'); this.rest = 0; this.trim();
+    g.position.set(0, 0, 0); g.quaternion.identity(); g.updateMatrixWorld(true); const b = new T.Box3().setFromObject(g), s = b.getSize(new T.Vector3()); const foot = this.foot(g), port = g.getObjectByName('Port')?.getWorldPosition(new T.Vector3()); this.out[k] = { k, g, p, w: s.x, h: s.y, d: Math.max(b.max.z, -b.min.z), lo: -b.min.z, hi: b.max.z, back: Math.max(foot.back, Math.min(.12, -b.min.z)), front: foot.front, foot: foot.wide, port, lead: null, at: new T.Vector3(), t: still ? 1 : old ? -.12 : -.3 }; g.visible = still; this.S.add(g); if (old) this.hands.bye(old); if (k === 'monitor') { this.caption(g, p); const time = this.table.time.value; g.traverse(o => { if (o.userData.note) o.material.uniforms.born.value = still ? -99 : time; }); } this.hands.meet(this.out[k]); this.plan(); if (still) { g.position.copy(this.out[k].at); this.place(1); } else this.see('setup'); this.rest = 0; this.trim();
   }
   // where the stand touches the desk: how far it reaches to the front, the back and the sides
   foot(g) { const r = { front: 0, back: 0, wide: 0 }, v = new T.Vector3(); g.traverse(o => { if (!o.isMesh) return; const a = o.geometry.attributes.position; for (let i = 0; i < a.count; i++) { v.fromBufferAttribute(a, i).applyMatrix4(o.matrixWorld); if (v.y < .03) { r.front = Math.max(r.front, v.z); r.back = Math.max(r.back, -v.z); r.wide = Math.max(r.wide, Math.abs(v.x)); } } }); return r; }
@@ -251,16 +266,18 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=(p-vec2(0.,sh
     this.seats(); const s = this.spots(), [cx, cz] = this.off('cooler'), [ax, az] = [s.atx[0] - HOME.atx[0], HOME.atx[1] - s.atx[1]], up = this.off('gpu')[1], gap = s.ram[1] - s.ram[0] - (HOME.ram[1] - HOME.ram[0]);
     for (const [k, x] of Object.entries(this.parts)) { const bay = this.nest[k]?.bay; if (bay) { const [far, up] = FACE[bay[0]]; x.at = mm(...bay.slice(1)); x.q = this.turned(cross(far, up), far); if (k === fresh || now) x.g.quaternion.copy(x.q); continue; } const P = PLACE[kindOf(k)], [dx, dz] = k === 'cooler' && !this.tower() ? [0, 0] : this.off(k); x.at = P.at.clone().add(mm(dx, 0, dz)); if (!P.turn) { const w = this.twist(k); x.q = w ? w.q : new T.Quaternion(); if (w) x.at.add(w.c).sub(w.c.clone().applyQuaternion(w.q)); if (k === fresh || now) x.g.quaternion.copy(x.q); } }
     const plug = up => (x, y, z) => { const w = 1 - soft(-40, 62, y); return [0, 0, up * w]; };
+    const low = Math.min(14, Math.max(0, 464.5 - ((this.room().top || 485) - 5.5)));      // a low roof: the leads cross over the board lower, so they stay inside the case
+    const back = this.behind(), tuck = f => (x, y, z, own) => { const d = f(x, y, z, own); if (!own.startsWith('Cable') || y < 62 || back >= 90) return d; return [d?.[0] || 0, (d?.[1] || 0) - (y - 62) * (1 - Math.max(.1, (back - 62) / 28)), d?.[2] || 0]; };
     const twin = (x, y, z) => {      // two processor leads: each goes to its own socket, and spare ones are folded away
       const n = x < 73.4 + Math.max(0, z - 441) * .22 ? 0 : 1, e = s.eps[n], w = 1 - soft(443.5, 458, z), c = [63.8, 82.9][n]; if (!e) return [63.8 - x, 50 - y, 437 - z];
-      const half = s.eps4 ? Math.min(0, c + 3 * soft(441, 455, z) - x) : 0, mid = s.eps4 ? 4.3 : 0; return [half + (e[0] - HOME.eps[n][0] + mid) * w, 0, (HOME.eps[n][1] - e[1]) * w]; };
+      const half = s.eps4 ? Math.min(0, c + 3 * soft(441, 455, z) - x) : 0, mid = s.eps4 ? 4.3 : 0; return [half + (e[0] - HOME.eps[n][0] + mid) * w, 0, (HOME.eps[n][1] - e[1]) * w - low * Math.min(1, Math.max(0, (z - 441) / 15))]; };
     this.bend('ram', (x, y, z) => { const n = Math.max(-1, Math.min(2, Math.round((x - 213.2) / 10.2))); return n ? [n * gap / 2, 0, 0] : null; }, now || fresh === 'ram');
     if (this.parts.psu) this.stand(this.parts.psu.g);
     const rad = this.parts.cooler?.p.fits.rad, [rx, ry, rz] = this.roof();      // the pump follows the processor, the radiator stays with the case, the hoses stretch between them
     if (rad === 120) this.bend('cooler', (x, y, z, own) => { if (own.startsWith('Fan') || own.startsWith('Mount')) return null; const w = soft(92, 112, x); return w ? [cx * w, 0, cz * w] : null; }, now || fresh === 'cooler');
     else if (rad) this.bend('cooler', (x, y, z, own) => { if (own.startsWith('Fan') || own.startsWith('Mount') || z > 395) return [rx, ry, rz]; const w = 1 - soft(192, rad === 240 ? 290 : 400, x), v = 1 - w; return [cx * w + rx * v, ry * v, cz * w + rz * v]; }, now || fresh === 'cooler');
-    this.bend('psu', (x, y, z, own) => own === 'Cable_board' ? [ax * (1 - soft(261, 276, x)), 0, az * (1 - soft(261, 276, x))] : own === 'Cable_cpu' ? twin(x, y, z) : own === 'Cable_gpu' ? plug(up)(x, y, z) : null, true);
-    this.bend('gpu', (x, y, z, own) => own === 'Cable_own' ? [0, 0, plug(up)(x, y, z)[2] - up] : null, true);     // the card itself has moved already, so only the far end is held back
+    this.bend('psu', tuck((x, y, z, own) => own === 'Cable_board' ? [ax * (1 - soft(261, 276, x)), 0, az * (1 - soft(261, 276, x))] : own === 'Cable_cpu' ? twin(x, y, z) : own === 'Cable_gpu' ? plug(up)(x, y, z) : null), true);
+    this.bend('gpu', tuck((x, y, z, own) => own === 'Cable_own' ? [0, 0, plug(up)(x, y, z)[2] - up] : null), true);     // the card itself has moved already, so only the far end is held back
     this.wire(null, true);
   }
   // colours the cables of the power supply and the graphics card
