@@ -2,7 +2,7 @@
 
 See your PC in 3D before you buy it.
 
-**Open it: https://bobby001za.github.io/dreamPC/**
+**Open it: https://bobby001za.github.io/Feverfall/**
 
 - 815 real PC parts from 45 brands, 791 of them with a 3D model
 - Only shows parts that fit together, and says why when one does not

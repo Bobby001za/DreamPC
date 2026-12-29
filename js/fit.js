@@ -23,14 +23,27 @@ export function total(build, mode) {
 }
 // a graphics card can wait when the processor has its own graphics
 export const nextStep = build => STEPS.map(s => s[0]).find(k => !build[k] && !(k === 'gpu' && build.cpu?.fits.gfx)) || null;
-// the one word that splits a long list into short ones: size of a case, socket of a processor, chip of a card and so on
-export function type(p) {
-  const f = p.fits, t = p.tag || '';
-  if (p.kind === 'board') return `${f.socket}, ${f.mem}`; if (p.kind === 'cpu') return f.socket; if (p.kind === 'psu') return `${f.watts} W`;
-  if (p.kind === 'cooler') return f.rad ? `${f.rad} mm liquid` : 'Air cooler';
-  if (p.kind === 'ram') { const m = t.match(/(\d) x (\d+) GB/), g = m ? m[1] * m[2] : +(t.match(/(\d+) GB/) || [])[1] || 0; return `${f.mem}, ${g} GB`; }
-  if (p.kind === 'ssd') return (p.name.match(/(\d+(?:\.\d+)?) ?([TG]B)/) || []).slice(1).join(' ') || 'Other';
-  return t.split(',')[0].replace('Micro tower', 'Micro-ATX tower');
+// The aisles of the shop. Every kind has a few big categories, and group(p) says which one a part is in, then its smaller group inside it.
+export const AISLES = {
+  case: [['Mid tower', 'The usual size'], ['Large mid tower', 'More room inside'], ['Full tower', 'The biggest'], ['Small tower', 'Takes less space']],
+  board: [['For AMD Ryzen', 'AM5 and AM4'], ['For Intel Core', 'LGA1851 and LGA1700']],
+  cpu: [['AMD Ryzen', 'Ryzen 3 to Ryzen 9'], ['Intel Core', 'Core i3 to Core Ultra 9']],
+  cooler: [['Liquid coolers', 'Radiator and pump'], ['Air coolers', 'Heatsink and fan']],
+  ram: [['DDR5', 'For newer motherboards'], ['DDR4', 'For older motherboards']],
+  gpu: [['NVIDIA GeForce', 'RTX cards'], ['AMD Radeon', 'RX cards'], ['Intel Arc', 'Arc cards']],
+  ssd: [['500 GB or less', 'Windows and a few games'], ['1 TB', 'A small game library'], ['2 TB', 'A big game library'], ['4 TB and up', 'Games, videos and work']],
+  psu: [['Up to 650 W', ''], ['700 to 850 W', ''], ['1000 to 1200 W', ''], ['1250 W and up', '']]
+};
+export function group(p) {
+  const f = p.fits, t = p.tag || '', n = p.name;
+  if (p.kind === 'board') return [/^AM/.test(f.socket) ? 'For AMD Ryzen' : 'For Intel Core', `${f.socket}, ${f.mem}`];
+  if (p.kind === 'cpu') return p.brand === 'AMD' ? ['AMD Ryzen', /Ryzen [579]/.exec(n)?.[0] || 'Ryzen 3 and Athlon'] : ['Intel Core', /Core Ultra \d/.exec(n)?.[0] || /Core i[579]/.exec(n)?.[0] || 'Core i3 and basic'];
+  if (p.kind === 'gpu') { const m = /\b(RTX|RX) (\d{4})(?: (Ti|XT|GRE)\b)?/.exec(n); return m?.[1] === 'RTX' ? ['NVIDIA GeForce', m[0]] : m ? ['AMD Radeon', m[2] < 9000 ? `RX ${m[2][0]}000 series` : m[0]] : ['Intel Arc', /Arc [AB]/.exec(n)?.[0] + ' series']; }
+  if (p.kind === 'cooler') return f.rad ? ['Liquid coolers', `${f.rad} mm`] : ['Air coolers', f.height < 140 ? 'Small' : 'Tall'];
+  if (p.kind === 'ram') { const m = t.match(/(\d) x (\d+) GB/), g = m ? m[1] * m[2] : +(t.match(/(\d+) GB/) || [])[1] || 0; return [f.mem, `${g} GB`]; }
+  if (p.kind === 'ssd') { const [, a, u] = n.match(/(\d+(?:\.\d+)?) ?([TG]B)/) || [], g = a * (u === 'TB' ? 1000 : 1); return [g < 900 ? '500 GB or less' : g < 1900 ? '1 TB' : g < 3000 ? '2 TB' : '4 TB and up', /PCIe \d/.exec(t + ' ' + p.specs.flat().join(' '))?.[0].replace(/$/, '.0') || 'Other']; }
+  if (p.kind === 'psu') { const w = f.watts; return [w <= 650 ? 'Up to 650 W' : w <= 850 ? '700 to 850 W' : w <= 1200 ? '1000 to 1200 W' : '1250 W and up', /80 Plus (Bronze|Silver|Gold|Platinum|Titanium)/i.exec(t)?.[1] || 'Other ratings']; }
+  const size = t.split(',')[0]; return [/^(Micro|Mini|Small)/.test(size) ? 'Small tower' : size, /pink|green|silver/i.test(n) ? 'Other colours' : /white|snow|stealth ice/i.test(n) && !/black/i.test(n) || p.id === 'evetech-nova-tempered-glass' ? 'White' : 'Black'];     // names that give no colour were checked against their pictures
 }
 const watts = p => +((p?.specs || []).find(s => s[0] === 'Power')?.[1].match(/\d+/) || [])[0] || 0;
 // plain advice about a build that fits but may surprise its owner
