@@ -1,4 +1,4 @@
-import { rand, pick, away } from './offers.js';
+import { rand, pick, away, checked } from './offers.js';
 import { STEPS, READY, clash, total, nextStep, AISLES, group, advice } from './fit.js';
 import { Stage } from './stage.js';
 import { fps, held, SIZES } from './fps.js';
@@ -49,11 +49,11 @@ function tiles(aisles, top, shelf) {
 }
 function detail() {
   const p = open; $('#detail').hidden = !p; $('#list').hidden = !!p || kind === 'cables' || kind === 'mine'; if (!p) return;
-  const { list, best, saving } = pick(p.offers, mode), day = new Date(data.checked + 'T12:00').toLocaleDateString('en-ZA', { day: 'numeric', month: 'long', year: 'numeric' });
+  const { list, best, saving } = pick(p.offers, mode);
   $('#brand').textContent = p.brand; $('#name').textContent = p.name; $('#code').textContent = p.code || '';
   $('#price').textContent = best ? rand(best.price) : 'Not available'; $('#from').textContent = best ? (mode === 'all' && list.length > 1 ? `Best price, at ${best.store}` : `At ${best.store}`) + (saving ? `. ${rand(saving)} less than the next store` : '') : '';
   $('#offers').innerHTML = list.map(o => `<li class="${o === best ? 'best' : ''} ${o.ok ? '' : 'gone'}"><a href="${o.url}" target="_blank" rel="noopener"><b>${esc(o.store)}</b><span>${esc(away(o.store) || o.stock)}</span><strong>${o.price ? rand(o.price) : 'No price'}</strong></a></li>`).join('');
-  $('#checked').textContent = (p.note ? p.note + ' ' : '') + `Prices checked ${day}. They can change, so check the store page before you buy.`;
+  $('#checked').textContent = (p.note ? p.note + ' ' : '') + `${checked(data, list.map(o => o.store))} They can change, so check the store page before you buy.`;
   $('#specs').innerHTML = p.specs.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('');
   for (const b of all('[data-mode]')) b.setAttribute('aria-pressed', b.dataset.mode === mode);
 }
