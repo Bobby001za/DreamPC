@@ -6,7 +6,7 @@ See your PC in 3D before you buy it.
 
 - 1,051 real PC parts, every one with a 3D model, including 225 motherboards sorted by chipset or size
 - As many drives as your motherboard and case can hold: M.2 2280 and 2230, 2.5" and 3.5", shown in their slots and bays with their SATA and power cables
-- A Performance page for the finished PC: estimated FPS and 1% lows in ten games, which part sets the limit, and smoke that follows the real fans of the build
+- A Performance page for the finished PC: estimated FPS and 1% lows in ten games at high, medium and low settings, which part sets the limit, and smoke that follows the real fans of the build
 - An optional helper behind a small "Need help?" button: suggests a PC for a budget, the best upgrade, cheaper parts that do the same job, and whether a game will run. It uses the shop's own numbers, not AI
 - Keyboards you can really press, by touch, click or your own keyboard, with a sound that matches the switches: smooth, tactile, low, soft or laptop style. Knobs and rollers turn
 - Mice with buttons that click, a wheel that rolls and room to slide on the desk. The pointer and your typing show on the 3D monitor

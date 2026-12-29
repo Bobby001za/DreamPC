@@ -2,7 +2,7 @@
 import { STEPS, chipset, clash, sticks, advice, nextStep } from './fit.js';
 import { pick } from './offers.js';
 import { drives, sata } from './bays.js';
-import { fps, bottleneck, chip, pace, SIZES } from './fps.js';
+import { fps, bottleneck, chip, pace, SIZES, LEVELS } from './fps.js';
 export const price = (p, mode) => pick(p.offers, mode).best?.price ?? Infinity;
 const gb = p => { const [n, g] = sticks(p); return n * g; }, tb = p => { const m = p.name.match(/(\d+(?:\.\d+)?) ?(TB|GB)/); return m ? m[1] * (m[2] === 'TB' ? 1 : .001) : 0; }, mhz = p => +(/\b(\d{4,5})\b/.exec(p.name + ' ' + p.tag.replace(/DDR\d,?/, ''))?.[1] || 0), RATE = ['Bronze', 'Silver', 'Gold', 'Platinum', 'Titanium'], rate = p => RATE.findIndex(r => p.tag.includes(r)), fansIn = p => +(/(\d+) fans?/.exec(p.tag)?.[1] || 0), watts = p => +(p.specs.find(s => s[0] === 'Power')?.[1].match(/\d+/)?.[0] || 0);
 const sum = (b, mode) => Object.values(b).reduce((a, p) => a + price(p, mode), 0);
@@ -42,10 +42,10 @@ export function savings(build, parts, mode) {
   for (const [k, ok] of Object.entries(same)) { const now = build[k]; if (!now) continue; const have = price(now, mode); if (have === Infinity) continue; const p = parts.filter(p => p.kind === k && p.model && p.id !== now.id && ok(p, now) && price(p, mode) <= have - 100 && !clash({ ...p }, build)).sort((a, b) => price(a, mode) - price(b, mode))[0]; if (p) out.push({ k, p, save: have - price(p, mode) }); }
   return out.sort((a, b) => b.save - a.save);
 }
-// where a game reaches the FPS someone wants: the biggest screen size first, high settings before low
+// where a game reaches the FPS someone wants: the biggest screen size first, high settings before medium and low
 export function reach(build, game, want) {
-  const all = [2, 1, 0].flatMap(size => [false, true].map(low => { const g = fps(build, size, low)?.find(g => g.name === game); return g && { size, low, fps: g.fps, low1: g.low1, set: g.set, note: g.note }; })).filter(Boolean); if (!all.length) return null;
-  const high = all.find(x => !x.low && x.fps >= want), lows = all.find(x => x.low && x.fps >= want); return { high, low: lows && (!high || lows.size > high.size) ? lows : null, most: [...all].sort((a, b) => b.fps - a.fps)[0] };
+  const all = [2, 1, 0].flatMap(size => LEVELS.map(low => { const g = fps(build, size, low)?.find(g => g.name === game); return g && { size, low, fps: g.fps, low1: g.low1, set: g.set, note: g.note }; })).filter(Boolean); if (!all.length) return null;
+  const high = all.find(x => !x.low && x.fps >= want), lows = all.filter(x => x.low && x.fps >= want)[0]; return { high, low: lows && (!high || lows.size > high.size) ? lows : null, most: [...all].sort((a, b) => b.fps - a.fps)[0] };
 }
 // a screen this PC can keep up with
 export function screens(build, parts, mode) {
