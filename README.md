@@ -7,6 +7,7 @@ See your PC in 3D before you buy it.
 - 976 real PC parts, every one with a 3D model, including 225 motherboards sorted by chipset or size
 - As many drives as your motherboard and case can hold: M.2 2280 and 2230, 2.5" and 3.5", shown in their slots and bays with their SATA and power cables
 - A Performance page for the finished PC: estimated FPS and 1% lows in ten games, which part sets the limit, and smoke that follows the real fans of the build
+- An optional helper behind a small "Need help?" button: suggests a PC for a budget, the best upgrade, cheaper parts that do the same job, and whether a game will run. It uses the shop's own numbers, not AI
 - Close-up views of the chosen keyboard and mouse, with zoom toward the pointer
 - Pick how many memory sticks you want, then how much memory, up to what your board takes
 - 88 monitors, 58 keyboards and 109 mice that stand on the desk beside your PC, sorted by brand, or by Hz or size
