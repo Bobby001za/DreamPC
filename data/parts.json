@@ -43141,6 +43141,59 @@
    ]
   },
   {
+   "id": "geil-orion-16gb-ddr5-6000",
+   "kind": "ram",
+   "brand": "GeIL",
+   "name": "Orion V RGB 16GB DDR5-6000 CL38 Grey",
+   "code": "GAVSG516GB6000C38BSC",
+   "tag": "DDR5, 1 x 16 GB, CL38",
+   "fits": {
+    "mem": "DDR5"
+   },
+   "specs": [
+    [
+     "Size",
+     "16 GB, 1 stick"
+    ],
+    [
+     "Type",
+     "DDR5"
+    ],
+    [
+     "Speed",
+     "6000 MHz"
+    ],
+    [
+     "Timing",
+     "CL38"
+    ],
+    [
+     "Lighting",
+     "RGB light bar"
+    ]
+   ],
+   "model": "assets/ram_geil_orion_v.glb.gz",
+   "alias": [
+    "GeIL Orion 16GB DDR5-6000"
+   ],
+   "offers": [
+    {
+     "store": "Matrix Warehouse",
+     "price": 6300,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://matrixwarehouse.co.za/products/geil-orion-16gb-6000mhz-rgb-ddr5-ram-grey"
+    },
+    {
+     "store": "FirstShop",
+     "price": 7199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.firstshop.co.za/products/geil-orion-gavsg516gb6000c38bsc-memory-module-16gb-rgb-ddr5-6000mhz-326484"
+    }
+   ]
+  },
+  {
    "id": "crucial-e100-480gb",
    "kind": "ssd",
    "brand": "Crucial",
@@ -44324,24 +44377,6 @@
      "url": "https://pcinternational.co.za/product/snv3sm3-2t0/"
     }
    ]
-  },
-  {
-   "id": "geil-orion-16gb-ddr5-6000",
-   "kind": "ram",
-   "brand": "GeIL",
-   "name": "Orion 16GB DDR5-6000",
-   "offers": [
-    {
-     "store": "Matrix Warehouse",
-     "price": 6300,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "DDR5, 16 GB",
-   "fits": {
-    "mem": "DDR5"
-   }
   }
  ]
 }

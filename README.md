@@ -4,7 +4,7 @@ See your PC in 3D before you buy it.
 
 **Open it: https://bobby001za.github.io/DreamPC/**
 
-- 815 real PC parts from 45 brands, 814 of them with a 3D model
+- 815 real PC parts from 45 brands, every one with a 3D model
 - Only shows parts that fit together, and says why when one does not
 - Dated South African prices, from all stores or from Evetech only
 - Custom cable colours and styles, and a link to share your PC
