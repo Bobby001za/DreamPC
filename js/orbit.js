@@ -5,7 +5,7 @@ export class Orbit {
     el.addEventListener('pointermove', e => { const a = this.p.get(e.pointerId); if (!a) return; const two = this.p.size === 2, gap = () => { const [m, n] = [...this.p.values()]; return Math.hypot(m[0] - n[0], m[1] - n[1]); }, g0 = two && gap();
       if (!two) { this.to.yaw -= (e.clientX - a[0]) * .006; this.to.pitch += (e.clientY - a[1]) * .005; } this.p.set(e.pointerId, [e.clientX, e.clientY]); if (two) this.to.dist *= g0 / Math.max(gap(), 1); this.clamp(); });
     for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, e => this.p.delete(e.pointerId));
-    el.addEventListener('wheel', e => { e.preventDefault(); this.touched = true; this.to.dist *= Math.exp(e.deltaY * .001); this.clamp(); }, { passive: false });
+    el.addEventListener('wheel', e => { e.preventDefault(); this.touched = true; const was = this.to.dist; this.to.dist *= Math.exp(e.deltaY * .001); this.clamp(); const p = this.aim && this.to.dist < was && this.aim(e.clientX, e.clientY); if (p) { const k = 1 - this.to.dist / was; this.to.x += (p.x - this.to.x) * k; this.to.z += (p.z - this.to.z) * k; } }, { passive: false });
     el.addEventListener('keydown', e => { const k = { ArrowLeft: ['yaw', -.15], ArrowRight: ['yaw', .15], ArrowUp: ['pitch', .1], ArrowDown: ['pitch', -.1], '+': ['dist', -.06], '=': ['dist', -.06], '-': ['dist', .06] }[e.key]; if (!k) return; e.preventDefault(); this.touched = true; this.to[k[0]] += k[1]; this.clamp(); });
   }
   clamp() { const t = this.to; t.pitch = Math.min(this.pmax, Math.max(this.pmin, t.pitch)); t.dist = Math.min(this.max, Math.max(this.min, t.dist)); }

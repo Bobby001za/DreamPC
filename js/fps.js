@@ -38,6 +38,11 @@ export const GAMES = [
   { name: 'Cyberpunk 2077', set: 'Ultra', cpu: 150, at: { 'RTX 5090': [157, 135, 61.5], 'RTX 5080': [143, 93.5, 42.6], 'RTX 5070 Ti': [126, 80.9, 35], 'RTX 5070': [119, 69.3, 31], 'RTX 5060 Ti 16': [86.5, 51.1, 22.5], 'RTX 5060 Ti 8': [86.7, 50.1, 20.8], 'RTX 5060': [70.7, 42.1, 17.2], 'RTX 5050': [59.2, 32.1, 12.6], 'RX 9070 XT': [128, 81.8, 37.2], 'RX 9070': [116, 73.5, 32], 'RX 9070 GRE': [100, 62.6, 26.8], 'RX 9060 XT': [79.2, 47.2, 20], 'Arc B580': [84.1, 56.5, 27.3] },
     low: { set: 'Low', cpu: 220, at: { 'RTX 3050 8': [76], 'RTX 3050': [58], 'RX 7600': [117], 'RX 6500 XT': [43] } } }
 ];
+// 1% low as a share of the average FPS, [high settings, low settings]. Averages of the RTX 5070 Ti and RX 9070 XT in TechSpot's test of the two (review 3130), read 29 December 2026.
+// Warzone uses Black Ops 7. Cyberpunk at low settings uses the high settings share. No trustworthy test was found for Minecraft.
+const DIP = { 'Fortnite': [.86, .565], 'Call of Duty: Warzone': [.76, .775], 'Apex Legends': [.86, .88], 'Marvel Rivals': [.83, .83], 'Overwatch': [.855, .81], 'Counter-Strike 2': [.45, .51], 'GTA V Enhanced': [.88, .88], 'Forza Horizon 6': [.85, .855], 'Cyberpunk 2077': [.8, .8] };
+// when the processor is the limit the dips are deeper: 7% in Marvel Rivals and 8% in Cyberpunk over nine processors (TechSpot review 3109). Counter-Strike 2 showed no such drop.
+const DEEP = .925;
 export const SIZES = ['1080p', '1440p', '4K'];
 export function chip(p) {
   const n = /\b(?:RTX|RX) \d{4}(?: (?:Ti|XT|GRE)\b)?|Arc [AB]\d+/.exec(p.name)?.[0]; if (n !== 'RTX 5060 Ti') return SPEED[n] ? n : null;
@@ -61,21 +66,32 @@ const near = (own, r) => [0, 1, 2].filter(i => own[i]).sort((a, b) => Math.abs(a
 function like(at, c) { const L = Object.keys(at), same = L.filter(k => k.split(' ')[0] === c.split(' ')[0]), gap = k => Math.abs(Math.log(SPEED[k][0] / SPEED[c][0])); return (same.length ? same : L).sort((a, b) => gap(a) - gap(b))[0]; }
 // two limits at once: close to the lower one, and a little under it when they are near each other
 const both = (a, b) => (a ** -8 + b ** -8) ** (-1 / 8);
-function run(g, c, speed, r, low) {
-  const m = low && g.low || g; let best = 0;
+function run(g, c, speed, r, low) { return limits(g, c, speed, r, low).fps; }
+// the FPS, and what the card and the processor could each reach on their own
+function limits(g, c, speed, r, low) {
+  const m = low && g.low || g, cpu = m.cpu * speed / 97; let best = 0, gpu = 0;
   for (let i = 2; i >= r; i--) {
-    const raw = m === g ? card(g, c, i) : cardLow(g, c, i), feed = both(raw, m.cpu * speed / 97);
+    const raw = m === g ? card(g, c, i) : cardLow(g, c, i), feed = both(raw, cpu); gpu = Math.max(gpu, raw);
     // a tested number already holds what the test's own processor could do, a worked out one does not
     best = Math.max(best, m.at[c]?.[i] ? raw * Math.min(1, feed / both(raw, m.cpu)) : feed);
   }
-  return Math.min(best, g.top || Infinity);
+  const by = g.top && Math.min(gpu, cpu) >= g.top ? 'game' : cpu < gpu * .9 ? 'cpu' : gpu < cpu * .9 ? 'gpu' : 'both';
+  return { fps: Math.min(best, g.top || Infinity), gpu, cpu, by };
 }
 export const neat = n => n < 60 ? Math.round(n) : Math.round(n / 5) * 5;
 const why = (g, low) => low && !g.low ? 'No test found at low settings' : (low ? g.low : g).rough ? `${(low ? g.low : g).rough}, so a rough guess` : '';
 // every game at one screen size (0, 1 or 2), at high or low settings, or null when a part is missing
 export function fps(build, r, low = false) {
   const c = build.gpu && chip(build.gpu), s = build.cpu && pace(build.cpu); if (!c || !s) return null;
-  return GAMES.map(g => ({ name: g.name, set: (low && g.low || g).set, note: why(g, low), fps: neat(run(g, c, s, r, low)) }));
+  return GAMES.map(g => ({ name: g.name, set: (low && g.low || g).set, note: why(g, low), ...round(g, limits(g, c, s, r, low), low) }));
+}
+function round(g, l, low) { const d = DIP[g.name]?.[+low], tight = g.name === 'Counter-Strike 2' ? 0 : Math.min(1, Math.max(0, (l.gpu / l.cpu - .8) / .4)), f = neat(l.fps); return { fps: f, low1: d ? Math.min(f, neat(l.fps * d * (1 - (1 - DEEP) * tight))) : null, by: l.by }; }
+// which part sets the limit at one screen size: how many games each part limits, and how much of the card or the processor is left over
+export function bottleneck(build, r, low = false) {
+  const c = build.gpu && chip(build.gpu), s = build.cpu && pace(build.cpu); if (!c || !s) return null;
+  const L = GAMES.map(g => limits(g, c, s, r, low)), n = { gpu: 0, cpu: 0, both: 0, game: 0 }; for (const l of L) n[l.by]++;
+  const mean = f => L.reduce((a, l) => a + f(l), 0) / L.length, idle = mean(l => Math.max(0, 1 - l.cpu / l.gpu)), spare = mean(l => Math.max(0, 1 - l.gpu / l.cpu));
+  return { ...n, idle, spare, part: n.cpu > n.gpu && n.cpu >= n.both ? 'cpu' : n.gpu > n.cpu && n.gpu >= n.both ? 'gpu' : 'both' };
 }
 // how much of the card's speed the processor leaves unused at 1080p, 0 to 1
 export function held(build, low = false) {
