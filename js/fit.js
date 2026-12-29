@@ -1,0 +1,49 @@
+// Build rules: what is picked, what fits, what it costs. No graphics in here, so it can be tested on its own.
+import { pick } from './offers.js';
+export const STEPS = [['case', 'Case'], ['board', 'Motherboard'], ['cpu', 'Processor'], ['cooler', 'Cooler'], ['ram', 'Memory'], ['gpu', 'Graphics card'], ['ssd', 'Storage'], ['psu', 'Power supply']];
+// why a part cannot go into this build, or '' when it fits
+export function clash(p, build) {
+  const { case: c, board: b, cpu, gpu, ram, cooler, psu } = { ...build, [p.kind]: p };
+  if (c && b && !c.fits.boards.includes(b.fits.form)) return `${b.fits.form} board, too big for this case`;
+  if (c && gpu?.fits.length && gpu.fits.length > c.fits.gpu) return `${gpu.fits.length} mm long, this case takes ${c.fits.gpu} mm`;
+  if (b && cpu && cpu.fits.socket !== b.fits.socket) return p.kind === 'cpu' ? `Needs an ${cpu.fits.socket} board` : `Your processor needs ${cpu.fits.socket}`;
+  const sock = b?.fits.socket || cpu?.fits.socket; if (cooler?.fits.sockets && sock && !cooler.fits.sockets.includes(sock)) return p.kind === 'cooler' ? `Its bracket does not fit ${sock}` : `Your cooler does not fit ${sock}`;
+  if (b && ram && b.fits.mem && ram.fits.mem !== b.fits.mem) return p.kind === 'ram' ? `${ram.fits.mem}, this board takes ${b.fits.mem}` : `Your memory is ${ram.fits.mem}`;
+  if (b?.fits.sticks && ram?.fits.sticks > b.fits.sticks) return p.kind === 'ram' ? `${ram.fits.sticks} sticks, this board has ${b.fits.sticks} slots` : `Only ${b.fits.sticks} memory slots, your kit has ${ram.fits.sticks} sticks`;
+  if (c && cooler?.fits.rad > 120 && c.fits.rad !== undefined && cooler.fits.rad > c.fits.rad) return c.fits.rad ? `${cooler.fits.rad} mm radiator, this roof takes ${c.fits.rad} mm` : `No room for a ${cooler.fits.rad} mm radiator in the roof`;
+  if (c?.fits.cooler && cooler?.fits.height > c.fits.cooler) return `${cooler.fits.height} mm tall, this case takes ${c.fits.cooler} mm`;
+  if (c && psu?.fits.length && c.fits.psu && psu.fits.length > c.fits.psu) return `${psu.fits.length} mm long, this case takes ${c.fits.psu} mm`;
+  if (psu && gpu?.fits.watts && psu.fits.watts < gpu.fits.watts) return p.kind === 'psu' ? `${psu.fits.watts} W, your card needs ${gpu.fits.watts} W` : `Needs a ${gpu.fits.watts} W power supply`;
+  return '';
+}
+export function total(build, mode) {
+  let sum = 0, missing = 0; const stores = new Set();
+  for (const p of Object.values(build)) { const { best } = pick(p.offers, mode); if (best) { sum += best.price; stores.add(best.store); } else missing++; }
+  return { sum, missing, stores: [...stores] };
+}
+// a graphics card can wait when the processor has its own graphics
+export const nextStep = build => STEPS.map(s => s[0]).find(k => !build[k] && !(k === 'gpu' && build.cpu?.fits.gfx)) || null;
+// the one word that splits a long list into short ones: size of a case, socket of a processor, chip of a card and so on
+export function type(p) {
+  const f = p.fits, t = p.tag || '';
+  if (p.kind === 'board') return `${f.socket}, ${f.mem}`; if (p.kind === 'cpu') return f.socket; if (p.kind === 'psu') return `${f.watts} W`;
+  if (p.kind === 'cooler') return f.rad ? `${f.rad} mm liquid` : 'Air cooler';
+  if (p.kind === 'ram') { const m = t.match(/(\d) x (\d+) GB/), g = m ? m[1] * m[2] : +(t.match(/(\d+) GB/) || [])[1] || 0; return `${f.mem}, ${g} GB`; }
+  if (p.kind === 'ssd') return (p.name.match(/(\d+(?:\.\d+)?) ?([TG]B)/) || []).slice(1).join(' ') || 'Other';
+  return t.split(',')[0].replace('Micro tower', 'Micro-ATX tower');
+}
+const watts = p => +((p?.specs || []).find(s => s[0] === 'Power')?.[1].match(/\d+/) || [])[0] || 0;
+// plain advice about a build that fits but may surprise its owner
+export function advice(build) {
+  const { cpu, gpu, cooler, board } = build, out = [];
+  if (cpu && !gpu) out.push(cpu.fits.gfx ? 'Your processor has its own graphics, so a graphics card is optional. You need one to play big games.' : 'Your processor has no graphics of its own. Without a graphics card your screen stays black.');
+  if (cpu && cooler && watts(cpu) >= 120 && (cooler.fits.rad ? cooler.fits.rad < 240 : cooler.fits.height < 150)) out.push(`Your processor can use ${watts(cpu)} W. A bigger cooler would keep it cooler and quieter.`);
+  if (gpu && cpu && /RTX 50[89]0/.test(gpu.tag) && +((cpu.specs || []).find(s => s[0] === 'Cores')?.[1].match(/\d+/) || [9])[0] < 6) out.push('This graphics card is much faster than your processor, so some of its speed goes unused.');
+  return out;
+}
+// whole PCs to start from
+export const READY = [
+  ['First PC', 'gamdias-aura-gc2-elite-white msi-a520m-a-pro amd-ryzen-5-5500f gamdias-boreas-e1-410-mono-air-cooler klevv-bolt-x-16gb-3600mhz-ddr4 palit-geforce-rtx-3050-stormx-6gb kingspec-xg7000-1tb gamdias-helios-e1-750-750w'],
+  ['Gaming PC', 'antec-c3-argb-black msi-mag-b850-tomahawk-max-wifi-ii amd-ryzen-7-7800x3d antec-omni-matrix-360-argb-black teamgroup-t-force-delta-rgb-32gb-6000 asus-prime-5070ti-oc wd-blue-sn5100-2tb cooler-master-elite-gold-1000'],
+  ['Dream PC', 'asus-rog-hyperion-gr701-white asus-rog-crosshair-x870e-dark-hero amd-ryzen-9-9950x3d2-dual-edition antec-skeleton-matrix-360-argb-liquid-cooler-white klevv-cras-v-rgb-32gb-ddr5-7200-white asus-rog-astral-rtx-5090-oc-32gb western-digital-wd-blue-sn5100-4tb asus-rog-thor-1600w-titanium']
+].map(([n, s]) => [n, s.split(' ')]);

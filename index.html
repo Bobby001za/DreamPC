@@ -1,11 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Feverfall</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>dreamPC: see your PC before you buy it</title>
+<meta property="og:title" content="dreamPC">
+<meta property="og:description" content="Pick real PC parts and watch your PC come together in 3D.">
+<meta property="og:image" content="https://bobby001za.github.io/Feverfall/preview.jpg">
+<meta name="description" content="Pick real PC parts, watch them go together in 3D and find the best price. An unofficial concept by Bobby Yang.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<p>A new game is being built here.</p>
+<canvas id="view" tabindex="0" role="img" aria-label="3D view of your PC on a table. Drag to turn it, scroll or pinch to zoom, or use the arrow keys."></canvas>
+<aside id="panel" aria-label="Parts shop">
+  <div id="steps" role="tablist" aria-label="Part types"></div>
+  <div id="scroll">
+    <section id="list" role="tabpanel">
+      <h1 id="kind"></h1>
+      <div id="ready"></div>
+      <div id="tools"><input id="find" type="search" placeholder="Search" aria-label="Search this list"><select id="maker" aria-label="Brand"></select><select id="type" aria-label="Type"></select><select id="sort" aria-label="Sort"><option value="up">Cheapest</option><option value="down">Priciest</option></select></div>
+      <p id="found" role="status"></p>
+      <ul id="items"></ul>
+    </section>
+    <section id="cables" role="tabpanel" hidden></section>
+    <section id="mine" hidden></section>
+    <section id="detail" hidden>
+      <button id="back">Back to the list</button>
+      <p id="brand"></p><h1 id="name"></h1><p id="code"></p>
+      <div class="cost"><strong id="price"></strong><span id="from"></span></div>
+      <div id="switch" role="group" aria-label="Which stores to show"><button data-mode="all">All stores</button><button data-mode="home">Evetech only</button></div>
+      <ul id="offers"></ul>
+      <p id="checked"></p>
+      <dl id="specs"></dl>
+      <button id="remove">Remove from my PC</button>
+      <p class="note">Unofficial concept by Bobby Yang. Not made or approved by the brands and stores shown.</p>
+    </section>
+  </div>
+  <footer><button id="sum" aria-label="See my PC, all parts and prices"><span id="count"></span><strong id="total"></strong></button><button id="next"></button></footer>
+</aside>
+<nav id="views" aria-label="Camera"><button data-view="side">Side</button><button data-view="front">Front</button><button data-view="rear">Back</button><button id="glass">Glass</button><button id="fans">Fans</button></nav>
+<p id="tell" role="status"></p>
+<div id="load"><b id="logo">dreamPC</b><p>Setting up the table</p><div id="bar"><i></i></div></div>
+<noscript>This page needs JavaScript to show the 3D view.</noscript>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+<script>(function(){function f(e){if(document.body.classList.contains('ready'))return;document.querySelector('#load p').textContent='The 3D view could not start in this browser.';document.querySelector('#bar').hidden=true;console.error(e.reason||e.message)}addEventListener('unhandledrejection',f);addEventListener('error',f)})()</script>
+<script type="module" src="js/main.js"></script>
 </body>
 </html>

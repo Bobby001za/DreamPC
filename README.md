@@ -1,3 +1,14 @@
-# Feverfall
+# dreamPC
 
-Starting over. A new game will be built here.
+See your PC in 3D before you buy it.
+
+**Open it: https://bobby001za.github.io/Feverfall/**
+
+- 815 real PC parts from 45 brands, 791 of them with a 3D model
+- Only shows parts that fit together, and says why when one does not
+- Dated South African prices, from all stores or from Evetech only
+- Custom cable colours and styles, and a link to share your PC
+
+It is a static site: plain JavaScript and [three.js](https://threejs.org) (MIT licence, in `vendor/three`), with no build step. The 3D models were made in Blender.
+
+Unofficial concept by Bobby Yang. Not made or approved by the brands and stores shown. Brand names and logos belong to their owners. Prices are from the date shown on each part and may have changed.
