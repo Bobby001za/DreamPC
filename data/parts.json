@@ -40690,6 +40690,5446 @@
    ]
   },
   {
+   "id": "lenovo-l24-4e",
+   "kind": "monitor",
+   "brand": "Lenovo",
+   "name": "L24-4e",
+   "code": "68C2KAC1SA",
+   "tag": "24 inch, Full HD, 100 Hz",
+   "model": "assets/mon_l24_4e.glb.gz",
+   "fits": {
+    "hz": 100,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1300:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 1.4, 1x VGA"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "539.8 wide x 402.9 tall x 180 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lenovo-l24-4e-23-8-fhd-100hz-ips-monitor/best-deal/26455"
+    }
+   ]
+  },
+  {
+   "id": "lenovo-l24-4c",
+   "kind": "monitor",
+   "brand": "Lenovo",
+   "name": "L24-4C",
+   "code": "67DDKAC6SA",
+   "tag": "24 inch, Full HD, 144 Hz",
+   "model": "assets/mon_l24_4c.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 1.4, 1x VGA, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "539.4 wide x 433.8 tall x 182.9 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lenovo-l24-4c-23-8-fhd-144hz-gaming-monitor/best-deal/26460"
+    }
+   ]
+  },
+  {
+   "id": "lenovo-loq-24-10",
+   "kind": "monitor",
+   "brand": "Lenovo",
+   "name": "LOQ 24-10",
+   "code": "68F1GACBSA",
+   "tag": "24 inch, Full HD, 200 Hz",
+   "model": "assets/mon_loq24.glb.gz",
+   "fits": {
+    "hz": 200,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "200 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.5 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.1, 1x DisplayPort 1.4"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "538.4 wide x 411.5 tall x 189.4 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lenovo-loq-24-10-23-8-fhd-200hz-gaming-monitor/best-deal/26457"
+    }
+   ]
+  },
+  {
+   "id": "lenovo-l27-4e",
+   "kind": "monitor",
+   "brand": "Lenovo",
+   "name": "L27-4e",
+   "code": "68CDKAC1SA",
+   "tag": "27 inch, Full HD, 100 Hz",
+   "model": "assets/mon_l27_4e.glb.gz",
+   "fits": {
+    "hz": 100,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 1.4, 1x VGA"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "611.9 wide x 443.5 tall x 210 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lenovo-l27-4e-27-fhd-100hz-ips-monitor/best-deal/26456"
+    }
+   ]
+  },
+  {
+   "id": "lenovo-l27-4c",
+   "kind": "monitor",
+   "brand": "Lenovo",
+   "name": "L27-4C",
+   "code": "67DEKAC1SA",
+   "tag": "27 inch, Full HD, 144 Hz",
+   "model": "assets/mon_l27_4c.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 1.4, 1x VGA, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "611.5 wide x 474.6 tall x 181.5 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lenovo-l27-4c-27-fhd-144hz-gaming-monitor/best-deal/26458"
+    }
+   ]
+  },
+  {
+   "id": "asus-tuf-gaming-vg32vqm5b",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "TUF Gaming VG32VQM5B",
+   "code": "90LM0BI1-B01171",
+   "tag": "32 inch, Full HD, 250 Hz, curved",
+   "model": "assets/mon_vg32vqm5b.glb.gz",
+   "fits": {
+    "hz": 250,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "250 Hz"
+    ],
+    [
+     "Panel",
+     "Fast VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "0.5 ms"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "3500:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 7199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-tuf-vg32vqm5b-31-5-250hz-curved-monitor/best-deal/25484"
+    }
+   ]
+  },
+  {
+   "id": "asus-tuf-gaming-vg27aqm5a",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "TUF Gaming VG27AQM5A",
+   "code": "90LM0BG0-B01971",
+   "tag": "27 inch, QHD, 300 Hz",
+   "model": "assets/mon_vg27aqm5a.glb.gz",
+   "fits": {
+    "hz": 300,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "300 Hz"
+    ],
+    [
+     "Panel",
+     "Fast IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.3 ms min"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1300:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 7999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/tuf-gaming-series-5-vg27aqm5a-27-qhd-ips-300hz-gaming-monitor/best-deal/25517"
+    }
+   ]
+  },
+  {
+   "id": "asus-rog-strix-oled-xg27aqwmg",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "ROG Strix OLED XG27AQWMG",
+   "code": "XG27AQWMG",
+   "tag": "27 inch, QHD, 280 Hz, OLED",
+   "model": "assets/mon_xg27aqwmg.glb.gz",
+   "fits": {
+    "hz": 280,
+    "inch": 26.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "26.5 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "280 Hz"
+    ],
+    [
+     "Panel",
+     "WOLED"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.03 ms GtG"
+    ],
+    [
+     "Brightness",
+     "1500 nits peak in HDR"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ],
+    [
+     "Ports",
+     "HDMI 2.1, DisplayPort 1.4"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 15299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-strix-xg27aqwmg-27-inch-qhd-280hz-woled-gaming-monitor/best-deal/26441"
+    }
+   ]
+  },
+  {
+   "id": "asus-rog-strix-5k-xg27jcg",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "ROG Strix 5K XG27JCG",
+   "code": "90LM0CE0-B01371",
+   "tag": "27 inch, 5K, 180 Hz",
+   "model": "assets/mon_xg27jcg.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "5120 x 2880 (5K)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "Fast IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.3 ms"
+    ],
+    [
+     "Brightness",
+     "600 nits peak in HDR"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "HDMI 2.1, DisplayPort 1.4, USB-C"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 18299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-strix-xg27jcg-27-5k-180hz-gaming-monitor/best-deal/25515"
+    }
+   ]
+  },
+  {
+   "id": "asus-rog-strix-oled-xg27aqdpg",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "ROG Strix OLED XG27AQDPG",
+   "code": "XG27AQDPG",
+   "tag": "27 inch, QHD, 500 Hz, OLED",
+   "model": "assets/mon_xg27aqdpg.glb.gz",
+   "fits": {
+    "hz": 500,
+    "inch": 26.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "26.5 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "500 Hz"
+    ],
+    [
+     "Panel",
+     "QD-OLED"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.03 ms GtG"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ],
+    [
+     "Ports",
+     "HDMI 2.1, DisplayPort 1.4"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 19999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-strix-xg27aqdpg-27-inch-qhd-500hz-qd-oled-monitor/best-deal/26440"
+    }
+   ]
+  },
+  {
+   "id": "asus-rog-strix-oled-xg27ucdmg",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "ROG Strix OLED XG27UCDMG",
+   "code": "XG27UCDMG",
+   "tag": "27 inch, 4K, 240 Hz, OLED",
+   "model": "assets/mon_xg27ucdmg.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 26.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "26.5 inch"
+    ],
+    [
+     "Resolution",
+     "3840 x 2160 (4K)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "QD-OLED"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.03 ms GtG"
+    ],
+    [
+     "Brightness",
+     "1000 nits peak in HDR"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 20999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-strix-xg27ucdmg-27-inch-4k-240hz-qd-oled-gaming-monitor/best-deal/26166"
+    }
+   ]
+  },
+  {
+   "id": "asus-rog-strix-oled-xg34wcdg",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "ROG Strix OLED XG34WCDG",
+   "code": "XG34WCDG",
+   "tag": "34 inch, Ultrawide QHD, 175 Hz, OLED, curved",
+   "model": "assets/mon_xg34wcdg.glb.gz",
+   "fits": {
+    "hz": 175,
+    "inch": 34
+   },
+   "specs": [
+    [
+     "Screen size",
+     "34 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "175 Hz"
+    ],
+    [
+     "Panel",
+     "QD-OLED"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1800R"
+    ],
+    [
+     "Response time",
+     "0.03 ms GtG"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ],
+    [
+     "Ports",
+     "HDMI 2.1, DisplayPort 1.4, USB-C"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 21499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-strix-oled-xg34wcdg-34-inch-uwqhd-gaming-monitor/best-deal/26442"
+    }
+   ]
+  },
+  {
+   "id": "asus-rog-strix-oled-xg32ucwmg",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "ROG Strix OLED XG32UCWMG",
+   "code": "90LM0BW0-B01371",
+   "tag": "32 inch, 4K, 240 Hz, OLED",
+   "model": "assets/mon_xg32ucwmg.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "3840 x 2160 (4K)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "WOLED"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.03 ms"
+    ],
+    [
+     "Brightness",
+     "1300 nits peak"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 22499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-strix-xg32ucwmg-32-4k-woled-gaming-monitor/best-deal/25480"
+    }
+   ]
+  },
+  {
+   "id": "asus-rog-strix-xg49vq",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "ROG Strix XG49VQ",
+   "code": "90LM04H0-B01170",
+   "tag": "49 inch, Super ultrawide, 144 Hz, curved",
+   "model": "assets/mon_xg49vq.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 49
+   },
+   "specs": [
+    [
+     "Screen size",
+     "49 inch"
+    ],
+    [
+     "Resolution",
+     "3840 x 1080 (Super ultrawide)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1800R"
+    ],
+    [
+     "Response time",
+     "4 ms"
+    ],
+    [
+     "Brightness",
+     "450 nits"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ],
+    [
+     "Ports",
+     "DisplayPort, HDMI, USB 3.0"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 24999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-strix-xg49v-49-curved-gaming-monitor/best-deal/25471"
+    }
+   ]
+  },
+  {
+   "id": "asus-rog-swift-oled-pg27ucdm",
+   "kind": "monitor",
+   "brand": "ASUS",
+   "name": "ROG Swift OLED PG27UCDM",
+   "code": "90LM0B30-B01971",
+   "tag": "27 inch, 4K, 240 Hz, OLED",
+   "model": "assets/mon_pg27ucdm.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 26.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "26.5 inch"
+    ],
+    [
+     "Resolution",
+     "3840 x 2160 (4K)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "QD-OLED"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.03 ms"
+    ],
+    [
+     "Brightness",
+     "1000 nits peak"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ],
+    [
+     "Ports",
+     "DisplayPort 2.1a"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 29699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-swift-pg27ucdm-27-4k-qd-oled-240hz-gaming-monitor/best-deal/25485"
+    }
+   ]
+  },
+  {
+   "id": "dell-se2225hm",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "SE2225HM",
+   "code": "SE2225HM",
+   "tag": "22 inch, Full HD, 100 Hz",
+   "model": "assets/mon_se2225hm.glb.gz",
+   "fits": {
+    "hz": 100,
+    "inch": 21.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "21.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "5 ms"
+    ],
+    [
+     "Ports",
+     "HDMI, VGA"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-se2225hm-22-fhd-100hz-monitor/best-deal/23191"
+    }
+   ]
+  },
+  {
+   "id": "dell-se2426h",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "SE2426H",
+   "code": "SE2426H",
+   "tag": "24 inch, Full HD, 144 Hz",
+   "model": "assets/mon_se2426h.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "538.7 wide x 412.2 tall x 178.8 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-se2426h-24-fhd-144hz-ips-gaming-monitor/best-deal/25749"
+    }
+   ]
+  },
+  {
+   "id": "dell-se2726h",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "SE2726H",
+   "code": "SE2726H",
+   "tag": "27 inch, Full HD, 144 Hz",
+   "model": "assets/mon_se2726h.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "611.1 wide x 453.6 tall x 199.9 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-se2726h-27-fhd-144hz-ips-monitor/best-deal/25584"
+    }
+   ]
+  },
+  {
+   "id": "dell-24-plus-s2425hsm",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "24 Plus S2425HSM",
+   "code": "S2425HSM",
+   "tag": "24 inch, Full HD, 144 Hz",
+   "model": "assets/mon_s2425hsm.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "537.6 wide x 347 to 457 tall x 191.8 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-24-plus-s2425hsm-23-8-fhd-144hz-ips-monitor/best-deal/27575"
+    }
+   ]
+  },
+  {
+   "id": "dell-se2726hg",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "SE2726HG",
+   "code": "SE2726HG",
+   "tag": "27 inch, Full HD, 240 Hz",
+   "model": "assets/mon_se2726hg.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.5 ms min"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "610.9 wide x 452.9 tall x 188 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-se2726hg-27-fhd-ips-240hz-gaming-monitor/best-deal/25593"
+    }
+   ]
+  },
+  {
+   "id": "dell-27-plus-s2725hsm",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "27 Plus S2725HSM",
+   "code": "S2725HSM",
+   "tag": "27 inch, Full HD, 144 Hz",
+   "model": "assets/mon_s2725hsm.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "609.7 wide x 389 to 499 tall x 201.8 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-27-plus-s2725hsm-27-fhd-144hz-ips-monitor/best-deal/27576"
+    }
+   ]
+  },
+  {
+   "id": "dell-24-s2426hs",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "24 S2426HS",
+   "code": "S2426HS",
+   "tag": "24 inch, Full HD, 165 Hz",
+   "model": "assets/mon_s2426hs.glb.gz",
+   "fits": {
+    "hz": 165,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "165 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "537.6 wide x 347 to 457 tall x 191.8 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3349,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-s-24-s2426hs-23-8-fhd-165hz-ips-monitor/best-deal/27573"
+    }
+   ]
+  },
+  {
+   "id": "dell-27-s2726hs",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "27 S2726HS",
+   "code": "S2726HS",
+   "tag": "27 inch, Full HD, 165 Hz",
+   "model": "assets/mon_s2726hs.glb.gz",
+   "fits": {
+    "hz": 165,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "165 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "609.7 wide x 389 to 499 tall x 201.8 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-s-27-s2726hs-27-fhd-165hz-ips-monitor/best-deal/27574"
+    }
+   ]
+  },
+  {
+   "id": "dell-alienware-32-aw3226dm",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "Alienware 32 AW3226DM",
+   "code": "AW3226DM",
+   "tag": "32 inch, QHD, 240 Hz, curved",
+   "model": "assets/mon_aw3226dm.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "1 ms GtG"
+    ],
+    [
+     "Brightness",
+     "400 nits"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.1, 1x DisplayPort 1.4, USB"
+    ],
+    [
+     "Size with stand",
+     "707.4 wide x 583 tall x 232 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 6199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/alienware-aw3226dm-32-qhd-240hz-curved-gaming-monitor/best-deal/26449"
+    }
+   ]
+  },
+  {
+   "id": "dell-alienware-34-aw3426dwm",
+   "kind": "monitor",
+   "brand": "Dell",
+   "name": "Alienware 34 AW3426DWM",
+   "code": "AW3426DWM",
+   "tag": "34 inch, Ultrawide QHD, 240 Hz, curved",
+   "model": "assets/mon_aw3426dwm.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 34
+   },
+   "specs": [
+    [
+     "Screen size",
+     "34 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "1 ms GtG"
+    ],
+    [
+     "Brightness",
+     "400 nits"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.1, 1x DisplayPort 1.4, USB"
+    ],
+    [
+     "Size with stand",
+     "805.4 wide x 555 tall x 232 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 7499,
+     "stock": "Out of stock",
+     "ok": false,
+     "url": "https://www.evetech.co.za/alienware-aw3426dwm-34-uwqhd-240hz-curved-gaming-monitor/best-deal/26448"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-va220a-h",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VA220A-H",
+   "code": "VA220A-H",
+   "tag": "22 inch, Full HD, 120 Hz",
+   "model": "assets/mon_va220ah.glb.gz",
+   "fits": {
+    "hz": 120,
+    "inch": 21.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "21.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "4000:1"
+    ],
+    [
+     "Ports",
+     "HDMI, VGA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-va220a-h-22-120hz-monitor/best-deal/25034"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-va240a-h",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VA240A-H",
+   "code": "VA240A-H",
+   "tag": "24 inch, Full HD, 120 Hz",
+   "model": "assets/mon_va240ah.glb.gz",
+   "fits": {
+    "hz": 120,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "HDMI, VGA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1849,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-va240a-h-24-inch-monitor/best-deal/23095"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-vx24g30",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VX24G30",
+   "code": "VX24G30",
+   "tag": "24 inch, Full HD, 240 Hz",
+   "model": "assets/mon_vx24g30.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.8 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI, 1x DisplayPort"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-vx24g30-24-fhd-240hz-ips-gaming-monitor/best-deal/25887"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-vx2479a-hd-pro",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VX2479A-HD-PRO",
+   "code": "VX2479A-HD-PRO",
+   "tag": "24 inch, Full HD, 240 Hz",
+   "model": "assets/mon_vx2479a.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "HDMI, DisplayPort"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-vx2479a-hd-pro-24inch-gaming-monitor/best-deal/23557"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-xg2409a",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "XG2409A",
+   "code": "XG2409A",
+   "tag": "24 inch, Full HD, 240 Hz",
+   "model": "assets/mon_xg2409a.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-24-fhd-240hz-ips-level-gaming-monitor/best-deal/25689"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-xg2709a",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "XG2709A",
+   "code": "XG2709A",
+   "tag": "27 inch, Full HD, 240 Hz",
+   "model": "assets/mon_xg2709a.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 1.4, 1x DisplayPort, audio out"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "615 wide x 398 to 528 tall x 228.3 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-xg2709a-27-240hz-gaming-monitor/best-deal/24501"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-va3209-mh",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VA3209-MH",
+   "code": "VA3209-MH",
+   "tag": "32 inch, Full HD, 75 Hz",
+   "model": "assets/mon_va3209mh.glb.gz",
+   "fits": {
+    "hz": 75,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "75 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1200:1"
+    ],
+    [
+     "Ports",
+     "HDMI, VGA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-va3209-mh-32-ips-fhd-75hz-monitor/best-deal/25888"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-vg2441v",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VG2441V",
+   "code": "VG2441V",
+   "tag": "24 inch, Full HD, 120 Hz",
+   "model": "assets/mon_vg2441v.glb.gz",
+   "fits": {
+    "hz": 120,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "HDMI 1.4, DisplayPort 1.2, USB"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "539.8 wide x 386 to 529 tall x 206.1 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-vg2441v-24-fhd-usb-c-video-monitor/best-deal/24502"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-va2708-2k-mhd",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VA2708-2K-MHD",
+   "code": "VA2708-2K-MHD",
+   "tag": "27 inch, QHD, 100 Hz",
+   "model": "assets/mon_va2708_2k.glb.gz",
+   "fits": {
+    "hz": 100,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.1, 1x DisplayPort 1.4, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "613.2 wide x 449.9 tall x 190 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-va2708-2k-mhd-27-qhd-100hz-ips-monitor/best-deal/27055"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-vx3219-pc-mhd",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VX3219-PC-MHD",
+   "code": "VX3219-PC-MHD-SN",
+   "tag": "32 inch, Full HD, 240 Hz, curved",
+   "model": "assets/mon_vx3219.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-vx3219-32-curved-240hz/best-deal/12522"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-va2708-4k-mhd",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VA2708-4K-MHD",
+   "code": "VA2708-4K-MHD",
+   "tag": "27 inch, 4K, 60 Hz",
+   "model": "assets/mon_va2708_4k.glb.gz",
+   "fits": {
+    "hz": 60,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "3840 x 2160 (4K)"
+    ],
+    [
+     "Refresh rate",
+     "60 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1200:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI, 1x DisplayPort"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-va2708-4k-mhd-27-4k-monitor/best-deal/24503"
+    }
+   ]
+  },
+  {
+   "id": "viewsonic-vx3218c-2k",
+   "kind": "monitor",
+   "brand": "ViewSonic",
+   "name": "VX3218C-2K",
+   "code": "VX3218C-2K",
+   "tag": "32 inch, QHD, 180 Hz, curved",
+   "model": "assets/mon_vx3218c.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "3500:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0, 1x DisplayPort, audio out"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/viewsonic-vx3218c-2k-curved-qhd-monitor-32-180hz/best-deal/24497"
+    }
+   ]
+  },
+  {
+   "id": "msi-mag-276cxf",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "MAG 276CXF",
+   "code": "9S6-3CE01M-037",
+   "tag": "27 inch, Full HD, 280 Hz, curved",
+   "model": "assets/mon_mag276cxf.glb.gz",
+   "fits": {
+    "hz": 280,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "280 Hz"
+    ],
+    [
+     "Panel",
+     "Rapid VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "0.5 ms GtG"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "4000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0b, 1x DisplayPort 1.4a, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/msi-mag-276cxf-280hz-curved-gaming-monitor/best-deal/22384"
+    }
+   ]
+  },
+  {
+   "id": "msi-mag-255f-x24",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "MAG 255F X24",
+   "code": "MAG 255F X24",
+   "tag": "25 inch, Full HD, 240 Hz",
+   "model": "assets/mon_mag255f.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 24.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "24.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "Rapid IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.5 ms GtG"
+    ],
+    [
+     "Ports",
+     "2x HDMI, 1x DisplayPort"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2621,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/24-5-msi-mag-255f-x24-gaming-monitor-ips-1920-x-1080-fhd-240hz-0-5ms/"
+    }
+   ]
+  },
+  {
+   "id": "msi-mag-325qf-e18v",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "MAG 325QF E18V",
+   "code": "MAG 325QF E18V",
+   "tag": "32 inch, QHD, 180 Hz",
+   "model": "assets/mon_mag325qf.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "Rapid VA"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.5 ms GtG"
+    ],
+    [
+     "Ports",
+     "2x HDMI, 1x DisplayPort"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 6887,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/32-msi-mag-325qf-e18v-gaming-monitor-va-2560-x-1440-qhd-180hz-0-5ms/"
+    }
+   ]
+  },
+  {
+   "id": "msi-mag-401qr",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "MAG 401QR",
+   "code": "MAG401QR",
+   "tag": "40 inch, Ultrawide QHD, 155 Hz",
+   "model": "assets/mon_mag401qr.glb.gz",
+   "fits": {
+    "hz": 155,
+    "inch": 40
+   },
+   "specs": [
+    [
+     "Screen size",
+     "40 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "155 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 12143,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/40-msi-mag401qr-ultrawide-monitor-ips-3440-x-1440-uw-qhd-155hz-1ms/"
+    }
+   ]
+  },
+  {
+   "id": "msi-pro-mp241w-e14v",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "PRO MP241W E14V",
+   "code": "PRO MP241W E14V",
+   "tag": "24 inch, Full HD, 144 Hz",
+   "model": "assets/mon_mp241w.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "3500:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 2.0, 1x DisplayPort 1.2a"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "541.9 wide x 397.5 tall x 181.2 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1988,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/23-8-msi-pro-mp241w-e14v-monitor-va-1920-x-1080-fhd-144hz-1ms/"
+    }
+   ]
+  },
+  {
+   "id": "msi-pro-mp251-e2",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "PRO MP251 E2",
+   "code": "PRO MP251 E2",
+   "tag": "25 inch, Full HD, 120 Hz",
+   "model": "assets/mon_mp251.glb.gz",
+   "fits": {
+    "hz": 120,
+    "inch": 24.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "24.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Ports",
+     "HDMI, DisplayPort"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1988,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/24-5-msi-pro-mp251-e2-monitor-ips-1920-x-1080-fhd-120hz-1ms-hdmi-displayport-tilt-vesa/"
+    }
+   ]
+  },
+  {
+   "id": "msi-pro-mp273-e14a",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "PRO MP273 E14A",
+   "code": "PRO MP273 E14A",
+   "tag": "27 inch, Full HD, 144 Hz",
+   "model": "assets/mon_mp273.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 2.0, 1x DisplayPort 1.2a, 1x VGA, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2473,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/27-msi-pro-mp273-e14a-monitor-1920-x-1080-fhd-144hz-4ms/"
+    }
+   ]
+  },
+  {
+   "id": "msi-pro-mp341cq",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "PRO MP341CQ",
+   "code": "PRO MP341CQ",
+   "tag": "34 inch, Ultrawide QHD, 100 Hz, curved",
+   "model": "assets/mon_mp341cq.glb.gz",
+   "fits": {
+    "hz": 100,
+    "inch": 34
+   },
+   "specs": [
+    [
+     "Screen size",
+     "34 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0b, 1x DisplayPort 1.2a, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "809 wide x 469.5 tall x 237 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 6933,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/34-msi-pro-mp341cq/"
+    }
+   ]
+  },
+  {
+   "id": "msi-pro-mp341cqw",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "PRO MP341CQW",
+   "code": "PRO MP341CQW",
+   "tag": "34 inch, Ultrawide QHD, 100 Hz, curved",
+   "model": "assets/mon_mp341cqw.glb.gz",
+   "fits": {
+    "hz": 100,
+    "inch": 34
+   },
+   "specs": [
+    [
+     "Screen size",
+     "34 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0b, 1x DisplayPort 1.2a, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "809 wide x 469.5 tall x 237 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 6933,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/34-msi-pro-mp341cqw/"
+    }
+   ]
+  },
+  {
+   "id": "msi-g255f",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "G255F",
+   "code": "G255F",
+   "tag": "25 inch, Full HD, 180 Hz",
+   "model": "assets/mon_g255f.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 24.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "24.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "Rapid IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0b, 1x DisplayPort 1.2a, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "557.1 wide x 418.5 tall x 220.1 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 3818,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/25-msi-g255f-ips-1920-x-1080-fhd-180hz-1ms-gaming-monitors/"
+    }
+   ]
+  },
+  {
+   "id": "msi-pro-mp2412",
+   "kind": "monitor",
+   "brand": "MSI",
+   "name": "PRO MP2412",
+   "code": "PRO MP2412",
+   "tag": "24 inch, Full HD, 100 Hz",
+   "model": "assets/mon_mp2412.glb.gz",
+   "fits": {
+    "hz": 100,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Ports",
+     "1x DisplayPort 1.2a, 1x HDMI 1.4b"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2023,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/24-msi-pro-mp2412/"
+    }
+   ]
+  },
+  {
+   "id": "samsung-essential-g3-s24hg314",
+   "kind": "monitor",
+   "brand": "Samsung",
+   "name": "Essential G3 S24HG314",
+   "code": "LS24HG314EAXXA",
+   "tag": "24 inch, Full HD, 144 Hz",
+   "model": "assets/mon_s24hg314.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "24 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "1x DisplayPort 1.4"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1908,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/24-samsung-essential-g3-s24hg314-ips-1920-x-1080-fhd-144hz-1ms-displayport-freesync-gaming-monitor/"
+    }
+   ]
+  },
+  {
+   "id": "samsung-essential-g3-s27hg314",
+   "kind": "monitor",
+   "brand": "Samsung",
+   "name": "Essential G3 S27HG314",
+   "code": "LS27HG314EAXXA",
+   "tag": "27 inch, Full HD, 144 Hz",
+   "model": "assets/mon_s27hg314.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "1x DisplayPort 1.4"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2184,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/27-samsung-essential-g3-s27hg314-ips-1920-x-1080-fhd-144hz-1ms-displayport-freesync-gaming-monitor/"
+    }
+   ]
+  },
+  {
+   "id": "samsung-odyssey-g5-g53f-27",
+   "kind": "monitor",
+   "brand": "Samsung",
+   "name": "Odyssey G5 G53F 27",
+   "code": "LS27FG530",
+   "tag": "27 inch, QHD, 200 Hz",
+   "model": "assets/mon_g53f27.glb.gz",
+   "fits": {
+    "hz": 200,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "200 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "1x DisplayPort 1.4, 2x HDMI 2.0, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 4451,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/27-samsung-ls27fg530/"
+    }
+   ]
+  },
+  {
+   "id": "samsung-odyssey-g5-lc34g55tw",
+   "kind": "monitor",
+   "brand": "Samsung",
+   "name": "Odyssey G5 LC34G55TW",
+   "code": "LC34G55TW",
+   "tag": "34 inch, Ultrawide QHD, 165 Hz, curved",
+   "model": "assets/mon_g5_34.glb.gz",
+   "fits": {
+    "hz": 165,
+    "inch": 34
+   },
+   "specs": [
+    [
+     "Screen size",
+     "34 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "165 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1000R"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "2500:1"
+    ],
+    [
+     "Ports",
+     "1x DisplayPort 1.4, 1x HDMI 2.0, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 8165,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/34-samsung-odyssey-lc34g55tw/"
+    }
+   ]
+  },
+  {
+   "id": "samsung-essential-s3-ls27d300ga",
+   "kind": "monitor",
+   "brand": "Samsung",
+   "name": "Essential S3 LS27D300GA",
+   "code": "LS27D300GA",
+   "tag": "27 inch, Full HD, 100 Hz",
+   "model": "assets/mon_s27d300.glb.gz",
+   "fits": {
+    "hz": 100,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "5 ms GtG"
+    ],
+    [
+     "Ports",
+     "1x HDMI 1.4, 1x VGA"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2231,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/27-samsung-ls27d300ga-monitor-ips-fhd-5ms-100hz-hdmi-dp-vesa-mount/"
+    }
+   ]
+  },
+  {
+   "id": "samsung-odyssey-g5-g55c-32",
+   "kind": "monitor",
+   "brand": "Samsung",
+   "name": "Odyssey G5 G55C 32",
+   "code": "LS32CG552",
+   "tag": "32 inch, QHD, 165 Hz, curved",
+   "model": "assets/mon_g55c32.glb.gz",
+   "fits": {
+    "hz": 165,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "32 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "165 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1000R"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "2500:1"
+    ],
+    [
+     "Ports",
+     "1x DisplayPort 1.2, 1x HDMI 2.0, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 5105,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/32-samsung-ls32cg552-va-2560-x-1440-qhd-165hz-1ms-gaming-monitors/"
+    }
+   ]
+  },
+  {
+   "id": "lg-ultragear-24gs60f",
+   "kind": "monitor",
+   "brand": "LG",
+   "name": "UltraGear 24GS60F",
+   "code": "24GS60F",
+   "tag": "24 inch, Full HD, 180 Hz",
+   "model": "assets/mon_24gs60f.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI, 1x DisplayPort 1.4"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "540.8 wide x 408.9 tall x 180.5 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lg-ultragear-24gs60f-24-180hz-fhd-ips/best-deal/24519"
+    }
+   ]
+  },
+  {
+   "id": "lg-ultrafine-27u710b",
+   "kind": "monitor",
+   "brand": "LG",
+   "name": "UltraFine 27U710B",
+   "code": "27U710B-B.AFB",
+   "tag": "27 inch, 4K, 60 Hz",
+   "model": "assets/mon_27u710b.glb.gz",
+   "fits": {
+    "hz": 60,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "3840 x 2160 (4K)"
+    ],
+    [
+     "Refresh rate",
+     "60 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "5 ms GtG"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 2.0, 1x DisplayPort 1.4"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt"
+    ],
+    [
+     "Size with stand",
+     "613.5 wide x 476.9 tall x 220 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lg-ultrafine-u7-27-4k-uhd-ips-monitor/best-deal/27529"
+    }
+   ]
+  },
+  {
+   "id": "lg-ultragear-oled-27gx790a",
+   "kind": "monitor",
+   "brand": "LG",
+   "name": "UltraGear OLED 27GX790A",
+   "code": "27GX790A",
+   "tag": "27 inch, QHD, 480 Hz, OLED",
+   "model": "assets/mon_27gx790a.glb.gz",
+   "fits": {
+    "hz": 480,
+    "inch": 26.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "26.5 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "480 Hz"
+    ],
+    [
+     "Panel",
+     "OLED"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.03 ms GtG"
+    ],
+    [
+     "Brightness",
+     "275 nits"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.1, 1x DisplayPort 2.1"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "604.5 wide x 470 to 579 tall x 248.9 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 17499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lg-ultragear-27gx790a-27-oled-480hz/best-deal/23741"
+    }
+   ]
+  },
+  {
+   "id": "lg-ultrafine-6k-32u990a",
+   "kind": "monitor",
+   "brand": "LG",
+   "name": "UltraFine 6K 32U990A",
+   "code": "32U990A-S.AFB",
+   "tag": "32 inch, 6K, 60 Hz",
+   "model": "assets/mon_32u990a.glb.gz",
+   "fits": {
+    "hz": 60,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "6144 x 3456 (6K)"
+    ],
+    [
+     "Refresh rate",
+     "60 Hz"
+    ],
+    [
+     "Panel",
+     "Nano IPS Black"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "5 ms GtG"
+    ],
+    [
+     "Brightness",
+     "450 nits"
+    ],
+    [
+     "Contrast",
+     "2000:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 33899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lg-32u990a-s-32-6k-nano-ips-thunderbolt-5-hdr600-monitor/best-deal/25898"
+    }
+   ]
+  },
+  {
+   "id": "aoc-24g50f",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "24G50F",
+   "code": "24G50F",
+   "tag": "24 inch, Full HD, 180 Hz",
+   "model": "assets/mon_24g50f.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 0.5 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "HDMI, DisplayPort"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-24g50f-23-8-fhd-gaming-monitor-180hz/best-deal/25199"
+    }
+   ]
+  },
+  {
+   "id": "aoc-27g42e",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "27G42E",
+   "code": "27G42E",
+   "tag": "27 inch, Full HD, 180 Hz",
+   "model": "assets/mon_27g42e.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.5 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 2.0, 1x DisplayPort 1.4"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "613.9 wide x 449.7 tall x 197.6 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2399,
+     "stock": "Out of stock",
+     "ok": false,
+     "url": "https://www.evetech.co.za/aoc-27g42e-fhd-180hz-gaming-monitor/best-deal/22098"
+    }
+   ]
+  },
+  {
+   "id": "aoc-q27g50f",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "Q27G50F",
+   "code": "Q27G50F",
+   "tag": "27 inch, QHD, 180 Hz",
+   "model": "assets/mon_q27g50f.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 0.5 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1500:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 2.0, 1x DisplayPort 1.4, audio out"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "616 wide x 458.7 tall x 190 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-q27g50f-27-qhd-180hz-ips-gaming-monitor/best-deal/27588"
+    }
+   ]
+  },
+  {
+   "id": "aoc-u27b35",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "U27B35",
+   "code": "U27B35",
+   "tag": "27 inch, 4K, 60 Hz",
+   "model": "assets/mon_u27b35.glb.gz",
+   "fits": {
+    "hz": 60,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "3840 x 2160 (4K)"
+    ],
+    [
+     "Refresh rate",
+     "60 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "4 ms GtG"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0, 1x DisplayPort 1.4"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "614.5 wide x 451.8 tall x 191.9 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-u27b35-27-4k-uhd-ips-monitor/best-deal/27040"
+    }
+   ]
+  },
+  {
+   "id": "aoc-q27g4-ws-white",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "Q27G4/WS White",
+   "code": "Q27G4/WS",
+   "tag": "27 inch, QHD, 200 Hz",
+   "model": "assets/mon_q27g4ws.glb.gz",
+   "fits": {
+    "hz": 200,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "200 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.3 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "350 nits"
+    ],
+    [
+     "Contrast",
+     "1200:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 2.0, 1x DisplayPort 1.4"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "613.9 wide x 386 to 516 tall x 239.7 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-q27g4-ws-27-qhd-gaming-monitor-white/best-deal/24390"
+    }
+   ]
+  },
+  {
+   "id": "aoc-cs25g",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "CS25G",
+   "code": "CS25G",
+   "tag": "25 inch, Full HD, 310 Hz",
+   "model": "assets/mon_cs25g.glb.gz",
+   "fits": {
+    "hz": 310,
+    "inch": 24.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "24.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "310 Hz"
+    ],
+    [
+     "Panel",
+     "Fast IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.3 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "350 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0, 1x DisplayPort 1.4"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "560.1 wide x 381 to 499 tall x 207.6 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-cs25g-245-gaming-monitor/best-deal/24102"
+    }
+   ]
+  },
+  {
+   "id": "aoc-q27g40he",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "Q27G40HE",
+   "code": "Q27G40HE",
+   "tag": "27 inch, QHD, 210 Hz",
+   "model": "assets/mon_q27g40he.glb.gz",
+   "fits": {
+    "hz": 210,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "210 Hz"
+    ],
+    [
+     "Panel",
+     "Fast IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.3 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Ports",
+     "HDMI 2.1, DisplayPort 1.4"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-q27g40he-27-qhd-210hz-fast-ips-gaming-monitor/best-deal/27589"
+    }
+   ]
+  },
+  {
+   "id": "aoc-cu34b3e",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "CU34B3E",
+   "code": "CU34B3E",
+   "tag": "34 inch, Ultrawide QHD, 120 Hz, curved",
+   "model": "assets/mon_cu34b3e.glb.gz",
+   "fits": {
+    "hz": 120,
+    "inch": 34
+   },
+   "specs": [
+    [
+     "Screen size",
+     "34 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "3500:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 2.0, 1x DisplayPort 1.4"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "808.1 wide x 476.7 tall x 265.3 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-cu34b3e-34-wqhd-120hz-curved-monitor/best-deal/26659"
+    }
+   ]
+  },
+  {
+   "id": "aoc-cq32g4e",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "CQ32G4E",
+   "code": "CQ32G4E",
+   "tag": "32 inch, QHD, 180 Hz",
+   "model": "assets/mon_cq32g4e.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.5 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "3500:1"
+    ],
+    [
+     "Ports",
+     "1x HDMI 2.0, 1x DisplayPort 1.2"
+    ],
+    [
+     "Stand moves",
+     "Tilt"
+    ],
+    [
+     "Size with stand",
+     "709.4 wide x 523.8 tall x 265.3 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 6199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-cq32g4e-32inch-curved-gaming-monitor/best-deal/21762"
+    }
+   ]
+  },
+  {
+   "id": "aoc-cu34g4h",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "CU34G4H",
+   "code": "CU34G4H",
+   "tag": "34 inch, Ultrawide QHD, 200 Hz, curved",
+   "model": "assets/mon_cu34g4h.glb.gz",
+   "fits": {
+    "hz": 200,
+    "inch": 34
+   },
+   "specs": [
+    [
+     "Screen size",
+     "34 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "200 Hz"
+    ],
+    [
+     "Panel",
+     "Fast VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.3 ms MPRT"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0, 1x DisplayPort 1.4"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel"
+    ],
+    [
+     "Size with stand",
+     "808.1 wide x 436 to 535 tall x 269.4 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 6899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-cu34g4h-34-wqhd-200hz-curved-gaming-monitor/best-deal/25203"
+    }
+   ]
+  },
+  {
+   "id": "aoc-q27g4k",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "Q27G4K",
+   "code": "Q27G4K",
+   "tag": "27 inch, QHD, 400 Hz",
+   "model": "assets/mon_q27g4k.glb.gz",
+   "fits": {
+    "hz": 400,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "400 Hz"
+    ],
+    [
+     "Panel",
+     "Fast IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG, 0.3 ms MPRT"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 7999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-q27g4k-27-qhd-400hz-monitor/best-deal/25200"
+    }
+   ]
+  },
+  {
+   "id": "aoc-cu34e4cw-webcam",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "CU34E4CW Webcam",
+   "code": "CU34E4CW",
+   "tag": "34 inch, Ultrawide QHD, 120 Hz, curved",
+   "model": "assets/mon_cu34e4cw.glb.gz",
+   "fits": {
+    "hz": 120,
+    "inch": 34
+   },
+   "specs": [
+    [
+     "Screen size",
+     "34 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "4 ms GtG"
+    ],
+    [
+     "Brightness",
+     "350 nits"
+    ],
+    [
+     "Contrast",
+     "3500:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI, 1x DisplayPort 1.4, 2x USB-C"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel"
+    ],
+    [
+     "Size with stand",
+     "808.8 wide x 402 to 582 tall x 252.2 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 7999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-cu34e4cw-34-wqhd-curved-usb-c-webcam-monitor/best-deal/26660"
+    }
+   ]
+  },
+  {
+   "id": "aoc-q27g41zdp",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "Q27G41ZDP",
+   "code": "Q27G41ZDP",
+   "tag": "27 inch, QHD, 240 Hz, OLED",
+   "model": "assets/mon_q27g41zdp.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 26.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "26.5 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "WOLED"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.03 ms GtG"
+    ],
+    [
+     "Brightness",
+     "275 nits"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ],
+    [
+     "Ports",
+     "HDMI, DisplayPort"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 9999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-q27g41zdp-27-qhd-oled-240hz-monitor/best-deal/25202"
+    }
+   ]
+  },
+  {
+   "id": "aoc-agon-pro-ag276qsg2",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "AGON PRO AG276QSG2",
+   "code": "AG276QSG2",
+   "tag": "27 inch, QHD, 360 Hz",
+   "model": "assets/mon_ag276qsg2.glb.gz",
+   "fits": {
+    "hz": 360,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "360 Hz"
+    ],
+    [
+     "Panel",
+     "Fast IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.1, 1x DisplayPort 1.4, USB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 14299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-ag276qsg2-27-qhd-360hz-gaming-monitor/best-deal/25198"
+    }
+   ]
+  },
+  {
+   "id": "aoc-agon-pro-ag326uzd",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "AGON PRO AG326UZD",
+   "code": "AG326UZD",
+   "tag": "32 inch, 4K, 240 Hz, OLED",
+   "model": "assets/mon_ag326uzd.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "3840 x 2160 (4K)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "QD-OLED"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.03 ms GtG"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.1, 1x DisplayPort 2.1, 1x USB-C"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel, pivot"
+    ],
+    [
+     "Size with stand",
+     "717.3 wide x 486 to 636 tall x 316.8 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 19499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-agon-ag326uzd-31-5-4k-oled-gaming-monitor/best-deal/24529"
+    }
+   ]
+  },
+  {
+   "id": "aoc-agon-pro-ag276uzd",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "AGON PRO AG276UZD",
+   "code": "AG276UZD",
+   "tag": "27 inch, 4K, 240 Hz, OLED",
+   "model": "assets/mon_ag276uzd.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 26.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "26.5 inch"
+    ],
+    [
+     "Resolution",
+     "3840 x 2160 (4K)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "QD-OLED"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.03 ms GtG"
+    ],
+    [
+     "Brightness",
+     "1000 nits peak in HDR"
+    ],
+    [
+     "Contrast",
+     "1,500,000:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 19999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-agon-pro-ag276uzd-26-5-inch-oled-gaming-monitor/best-deal/23918"
+    }
+   ]
+  },
+  {
+   "id": "aoc-agon-ag493ucx2",
+   "kind": "monitor",
+   "brand": "AOC",
+   "name": "AGON AG493UCX2",
+   "code": "AG493UCX2",
+   "tag": "49 inch, Super ultrawide QHD, 165 Hz, curved",
+   "model": "assets/mon_ag493ucx2.glb.gz",
+   "fits": {
+    "hz": 165,
+    "inch": 48.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "48.8 inch"
+    ],
+    [
+     "Resolution",
+     "5120 x 1440 (Super ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "165 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1800R"
+    ],
+    [
+     "Response time",
+     "4 ms GtG, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "400 nits"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ],
+    [
+     "Ports",
+     "3x HDMI, 1x DisplayPort 1.4, 1x USB-C, 3x USB 3.0"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel"
+    ],
+    [
+     "Size with stand",
+     "1194.3 wide x 468 to 568 tall x 308.1 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 21499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aoc-agon-ag493ucx2-49-ultrawide-165hz/best-deal/14022"
+    }
+   ]
+  },
+  {
+   "id": "hp-omen-24",
+   "kind": "monitor",
+   "brand": "HP",
+   "name": "OMEN 24",
+   "code": "780D9AS",
+   "tag": "24 inch, Full HD, 165 Hz",
+   "model": "assets/mon_omen24.glb.gz",
+   "fits": {
+    "hz": 165,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "165 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, pivot"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-omen-24-fhd-165hz-gaming-monitor-black/best-deal/21026"
+    }
+   ]
+  },
+  {
+   "id": "hp-omen-27qs",
+   "kind": "monitor",
+   "brand": "HP",
+   "name": "OMEN 27qs",
+   "code": "780J4AS",
+   "tag": "27 inch, QHD, 240 Hz",
+   "model": "assets/mon_omen27qs.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "1 ms GtG"
+    ],
+    [
+     "Brightness",
+     "400 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0, 1x DisplayPort 1.4, audio out"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, pivot"
+    ],
+    [
+     "Size with stand",
+     "613.6 wide x 523.7 tall x 223.3 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 13499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-omen-27qs-qhd-gaming-monitor/best-deal/22190"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm22-a211y",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM22-A211Y",
+   "code": "DHI-LM22-A211Y",
+   "tag": "21 inch, Full HD, 120 Hz",
+   "model": "assets/mon_lm22a211y.glb.gz",
+   "fits": {
+    "hz": 120,
+    "inch": 21.45
+   },
+   "specs": [
+    [
+     "Screen size",
+     "21.45 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "5 ms, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-lm22-a211y-22-fhd-120hz-1ms-monitor/best-deal/25951"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm24-a221y",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM24-A221Y",
+   "code": "DHI-LM24-A221Y",
+   "tag": "24 inch, Full HD, 144 Hz",
+   "model": "assets/mon_lm24a221y.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 23.8
+   },
+   "specs": [
+    [
+     "Screen size",
+     "23.8 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "5 ms, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1200:1"
+    ],
+    [
+     "Ports",
+     "1x VGA, 1x HDMI 1.4"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-lm24-a221y-24-inch-fhd-144hz-ips-monitor/best-deal/25744"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm27-a221y",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM27-A221Y",
+   "code": "DHI-LM27-A221Y",
+   "tag": "27 inch, Full HD, 144 Hz",
+   "model": "assets/mon_lm27a221y.glb.gz",
+   "fits": {
+    "hz": 144,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "144 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "5 ms, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1200:1"
+    ],
+    [
+     "Ports",
+     "1x VGA, 1x HDMI 1.4"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-lm27-a221y-27-inch-fhd-144hz-ips-gaming-monitor/best-deal/25745"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm25-e231bn",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM25-E231BN",
+   "code": "DHI-LM25-E231BN",
+   "tag": "25 inch, Full HD, 200 Hz",
+   "model": "assets/mon_lm25e231bn.glb.gz",
+   "fits": {
+    "hz": 200,
+    "inch": 24.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "24.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "200 Hz"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.5 ms, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "350 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "1x DisplayPort 1.4, 1x HDMI 2.0, audio out"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-lm25-e231bn-24-5-inch-fhd-gaming-monitor/best-deal/23283"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm32-a200x",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM32-A200X",
+   "code": "DHI-LM32-A200X",
+   "tag": "32 inch, Full HD, 75 Hz",
+   "model": "assets/mon_lm32a200x.glb.gz",
+   "fits": {
+    "hz": 75,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "31.5 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "75 Hz"
+    ],
+    [
+     "Panel",
+     "IPS"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "8 ms"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "1200:1"
+    ],
+    [
+     "Ports",
+     "1x VGA, 1x HDMI"
+    ],
+    [
+     "Size with stand",
+     "715 wide x 500 tall x 265 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-dhi-lm32-a200x-32-led-monitor/best-deal/23522"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm27-e241b",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM27-E241B",
+   "code": "DHI-LM27-E241B",
+   "tag": "27 inch, Full HD, 240 Hz",
+   "model": "assets/mon_lm27e241b.glb.gz",
+   "fits": {
+    "hz": 240,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Screen shape",
+     "Flat"
+    ],
+    [
+     "Response time",
+     "0.5 ms, 1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "350 nits"
+    ],
+    [
+     "Contrast",
+     "1000:1"
+    ],
+    [
+     "Ports",
+     "1x DisplayPort 1.4, 1x HDMI 2.0, audio out"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-lm27-e241b-27-inch-fhd-gaming-monitor/best-deal/24056"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm27-e230cn",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM27-E230CN",
+   "code": "DHI-LM27-E230CN",
+   "tag": "27 inch, Full HD, 180 Hz, curved",
+   "model": "assets/mon_lm27e230cn.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 27
+   },
+   "specs": [
+    [
+     "Screen size",
+     "27 inch"
+    ],
+    [
+     "Resolution",
+     "1920 x 1080 (Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ],
+    [
+     "Ports",
+     "1x DisplayPort, 1x HDMI"
+    ],
+    [
+     "Size with stand",
+     "612.4 wide x 451.7 tall x 198.1 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-lm27-e230cn-27-inch-fhd-gaming-monitor/best-deal/23418"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm32-e330ca",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM32-E330CA",
+   "code": "DHI-LM32-E330CA",
+   "tag": "32 inch, QHD, 180 Hz, curved",
+   "model": "assets/mon_lm32e330ca.glb.gz",
+   "fits": {
+    "hz": 180,
+    "inch": 31.5
+   },
+   "specs": [
+    [
+     "Screen size",
+     "32 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1440 (QHD)"
+    ],
+    [
+     "Refresh rate",
+     "180 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ],
+    [
+     "Ports",
+     "2x HDMI 2.0, 2x DisplayPort 1.4, audio out"
+    ],
+    [
+     "Stand moves",
+     "Height, tilt, swivel"
+    ],
+    [
+     "Size with stand",
+     "711.7 wide x 553 tall x 242.8 deep mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-lm32-e330ca-32-inch-180hz-led-monitor/best-deal/23535"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm30-e330ca",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM30-E330CA",
+   "code": "DHI-LM30-E330CA",
+   "tag": "30 inch, Ultrawide Full HD, 200 Hz, curved",
+   "model": "assets/mon_lm30e330ca.glb.gz",
+   "fits": {
+    "hz": 200,
+    "inch": 30
+   },
+   "specs": [
+    [
+     "Screen size",
+     "30 inch"
+    ],
+    [
+     "Resolution",
+     "2560 x 1080 (Ultrawide Full HD)"
+    ],
+    [
+     "Refresh rate",
+     "200 Hz"
+    ],
+    [
+     "Panel",
+     "VA"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "250 nits"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ],
+    [
+     "Ports",
+     "HDMI, DisplayPort"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-30-inch-ultrawide-wfhd-gaming-monitor/best-deal/22351"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm34-e330ca",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM34-E330CA",
+   "code": "DHI-LM34-E330CA",
+   "tag": "34 inch, Ultrawide QHD, 200 Hz, curved",
+   "model": "assets/mon_lm34e330ca.glb.gz",
+   "fits": {
+    "hz": 200,
+    "inch": 34
+   },
+   "specs": [
+    [
+     "Screen size",
+     "34 inch"
+    ],
+    [
+     "Resolution",
+     "3440 x 1440 (Ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "200 Hz"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1500R"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "300 nits"
+    ],
+    [
+     "Contrast",
+     "3500:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-lm34-e330ca-34-inch-200hz-wqhd-monitor/best-deal/26477"
+    }
+   ]
+  },
+  {
+   "id": "dahua-lm49-ew410ca",
+   "kind": "monitor",
+   "brand": "Dahua",
+   "name": "LM49-EW410CA",
+   "code": "DHI-LM49-EW410CA",
+   "tag": "49 inch, Super ultrawide QHD, 120 Hz, curved",
+   "model": "assets/mon_lm49ew410ca.glb.gz",
+   "fits": {
+    "hz": 120,
+    "inch": 49
+   },
+   "specs": [
+    [
+     "Screen size",
+     "49 inch"
+    ],
+    [
+     "Resolution",
+     "5120 x 1440 (Super ultrawide QHD)"
+    ],
+    [
+     "Refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Screen shape",
+     "Curved, 1800R"
+    ],
+    [
+     "Response time",
+     "1 ms MPRT"
+    ],
+    [
+     "Brightness",
+     "400 nits"
+    ],
+    [
+     "Contrast",
+     "3000:1"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 14999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dahua-lm49-49-dqhd-curved-gaming-monitor/best-deal/26378"
+    }
+   ]
+  },
+  {
    "id": "antec-atom-v550-550w",
    "kind": "psu",
    "brand": "Antec",

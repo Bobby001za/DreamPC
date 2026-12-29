@@ -1,6 +1,8 @@
 // Build rules: what is picked, what fits, what it costs. No graphics in here, so it can be tested on its own.
 import { pick } from './offers.js';
 export const STEPS = [['case', 'Case'], ['board', 'Motherboard'], ['cpu', 'Processor'], ['cooler', 'Cooler'], ['ram', 'Memory'], ['gpu', 'Graphics card'], ['ssd', 'Storage'], ['psu', 'Power supply']];
+// not part of the PC itself, so the PC is complete without it
+export const SCREEN = ['monitor', 'Monitor'];
 // why a part cannot go into this build, or '' when it fits
 export function clash(p, build) {
   const { case: c, board: b, cpu, gpu, ram, cooler, psu } = { ...build, [p.kind]: p };
@@ -33,10 +35,15 @@ export const AISLES = {
   ram: [['DDR5', 'For newer motherboards'], ['DDR4', 'For older motherboards']],
   gpu: [['NVIDIA GeForce', 'RTX cards'], ['AMD Radeon', 'RX cards'], ['Intel Arc', 'Arc cards']],
   ssd: [['500 GB or less', 'Windows and a few games'], ['1 TB', 'A small game library'], ['2 TB', 'A big game library'], ['4 TB and up', 'Games, videos and work']],
-  psu: [['Up to 650 W', ''], ['700 to 850 W', ''], ['1000 to 1200 W', ''], ['1250 W and up', '']]
+  psu: [['Up to 650 W', ''], ['700 to 850 W', ''], ['1000 to 1200 W', ''], ['1250 W and up', '']],
+  monitor: ['Lenovo', 'ASUS', 'Dell', 'ViewSonic', 'MSI', 'Samsung', 'LG', 'AOC', 'HP', 'Dahua'].map(b => [b, ''])
 };
-export function group(p) {
+// the second way to sort monitors: by how many pictures they show each second
+export const HERTZ = [['60 to 75 Hz', 'Work and films'], ['100 to 120 Hz', 'Smooth everyday use'], ['144 to 165 Hz', 'Good for gaming'], ['175 to 210 Hz', 'Fast gaming'], ['240 to 250 Hz', 'Competitive gaming'], ['280 Hz and up', 'The fastest']];
+const band = hz => HERTZ[[75, 120, 165, 210, 250, Infinity].findIndex(m => hz <= m)][0];
+export function group(p, byHz) {
   const f = p.fits, t = p.tag || '', n = p.name;
+  if (p.kind === 'monitor') return byHz ? [band(f.hz), p.brand] : [p.brand, band(f.hz)];
   if (p.kind === 'board') return [/^AM/.test(f.socket) ? 'For AMD Ryzen' : 'For Intel Core', `${f.socket}, ${f.mem}`];
   if (p.kind === 'cpu') return p.brand === 'AMD' ? ['AMD Ryzen', /Ryzen [579]/.exec(n)?.[0] || 'Ryzen 3 and Athlon'] : ['Intel Core', /Core Ultra \d/.exec(n)?.[0] || /Core i[579]/.exec(n)?.[0] || 'Core i3 and basic'];
   if (p.kind === 'gpu') { const m = /\b(RTX|RX) (\d{4})(?: (Ti|XT|GRE)\b)?/.exec(n); return m?.[1] === 'RTX' ? ['NVIDIA GeForce', m[0]] : m ? ['AMD Radeon', m[2] < 9000 ? `RX ${m[2][0]}000 series` : m[0]] : ['Intel Arc', /Arc [AB]/.exec(n)?.[0] + ' series']; }

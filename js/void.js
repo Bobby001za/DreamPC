@@ -1,4 +1,4 @@
-// The setting: a dark, quiet void with a slow liquid glow, and a round glass table that mirrors the PC. Colours come from the portfolio site.
+// The setting: a dark, quiet void with a slow liquid glow, and a glass table that mirrors the PC. The table is round, and stretches into a wide desk when a monitor joins. Colours come from the portfolio site.
 import * as T from '../vendor/three/three.module.js';
 const LIQUID = 'vec3 liquid(float t){ t=fract(t)*3.; vec3 a=vec3(0.,.94,1.),b=vec3(.545,.36,1.),c=vec3(1.,.17,.84); return t<1.?mix(a,b,smoothstep(0.,1.,t)):t<2.?mix(b,c,smoothstep(0.,1.,t-1.)):mix(c,a,smoothstep(0.,1.,t-2.)); }';
 export const LITE = { value: 0 };      // 1 = light mode, shared by the background and the table
@@ -25,9 +25,9 @@ export class Table {
   constructor(small) {
     const R = .39, g = this.g = new T.Group(); this.small = small; this.rt = new T.WebGLRenderTarget(4, 4, { type: T.HalfFloatType, samples: small ? 0 : 2 }); this.cam = new T.PerspectiveCamera(); this.time = { value: 0 };
     this.top = new T.Mesh(new T.CircleGeometry(R, 128).rotateX(-Math.PI / 2), new T.ShaderMaterial({ uniforms: { lite: LITE, map: { value: this.rt.texture }, tm: { value: new T.Matrix4() }, time: this.time, px: { value: new T.Vector2() } },
-      vertexShader: 'uniform mat4 tm; varying vec4 q; varying vec3 w; void main(){ vec4 p=modelMatrix*vec4(position,1.); w=p.xyz; q=tm*p; gl_Position=projectionMatrix*viewMatrix*p; }',
-      fragmentShader: `uniform sampler2D map; uniform vec2 px; uniform float time,lite; varying vec4 q; varying vec3 w; ${LIQUID}
-void main(){ vec2 u=q.xy/q.w; float d=length(w.xz)/${R.toFixed(3)}, f=pow(1.-clamp(normalize(cameraPosition-w).y,0.,1.),4.); vec3 r=vec3(0.); float s=0.;
+      vertexShader: 'uniform mat4 tm; attribute float rim; varying float d; varying vec4 q; varying vec3 w; void main(){ d=rim; vec4 p=modelMatrix*vec4(position,1.); w=p.xyz; q=tm*p; gl_Position=projectionMatrix*viewMatrix*p; }',
+      fragmentShader: `uniform sampler2D map; uniform vec2 px; uniform float time,lite; varying float d; varying vec4 q; varying vec3 w; ${LIQUID}
+void main(){ vec2 u=q.xy/q.w; float f=pow(1.-clamp(normalize(cameraPosition-w).y,0.,1.),4.); vec3 r=vec3(0.); float s=0.;
   for(int i=-2;i<=2;i++) for(int j=-2;j<=2;j++){ float k=exp(-float(i*i+j*j)*.35); r+=min(texture2D(map,u+vec2(i,j)*px*1.3).rgb,vec3(4.))*k; s+=k; } r/=s;
   vec3 c=vec3(.0075,.0065,.014)+vec3(.05,.035,.10)*.5*exp(-d*d*2.2)+r*(.20+.55*f); c+=liquid(atan(w.z,w.x)/6.28318+time*.02)*.05*smoothstep(.80,1.,d); gl_FragColor=vec4(c,1.);
   #include <tonemapping_fragment>
@@ -40,6 +40,15 @@ void main(){ vec2 u=q.xy/q.w; float d=length(w.xz)/${R.toFixed(3)}, f=pow(1.-cla
     const leg = new T.Mesh(new T.CylinderGeometry(.045, .07, .7, 48, 1, true), new T.ShaderMaterial({ transparent: true, toneMapped: false, uniforms: { lite: LITE }, vertexShader: 'varying vec3 o,nn; void main(){ o=position; nn=normalMatrix*normal; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
       fragmentShader: 'varying vec3 o,nn; uniform float lite; void main(){ float e=1.-abs(normalize(nn).z), t=smoothstep(-.12,.35,o.y); gl_FragColor=vec4(vec3(.05,.04,.085)+mix(vec3(0.,.3,.35),vec3(.35,.08,.32),step(0.,nn.x))*e*e*.6,t); if(lite>.5) gl_FragColor=vec4(mix(vec3(.90,.89,.96),vec3(.72,.70,.86),e*e),t); }' })); leg.position.y = -.364;
     g.add(this.top, shade, edge, leg);
+    // every rim point keeps its direction, so the shape can change smoothly
+    this.rims = [this.top, shade, edge].map(o => { o.frustumCulled = false; const p = o.geometry.attributes.position, n = p.count, dir = new Float32Array(n * 3), rim = new Float32Array(n); for (let i = 0; i < n; i++) { const x = p.getX(i), z = p.getZ(i), r = Math.hypot(x, z); rim[i] = r > 1e-6 ? 1 : 0; dir.set(r > 1e-6 ? [x / r, z / r, r - R] : [0, 0, 0], i * 3); } o.geometry.setAttribute('rim', new T.BufferAttribute(rim, 1)); return { p, dir, rim }; });
+    this.leg = leg; this.R = R; this.now = [R, R, 2];
+  }
+  // half the width, half the depth, and how square the corners are (2 is an ellipse)
+  shape(a, b, n) {
+    if (this.now[0] === a && this.now[1] === b && this.now[2] === n) return; this.now = [a, b, n];
+    for (const { p, dir, rim } of this.rims) { for (let i = 0; i < p.count; i++) { if (!rim[i]) continue; const x = dir[i * 3], z = dir[i * 3 + 1], r = (Math.abs(x / a) ** n + Math.abs(z / b) ** n) ** (-1 / n) + dir[i * 3 + 2]; p.setX(i, x * r); p.setZ(i, z * r); } p.needsUpdate = true; }
+    this.leg.scale.x = 1 + (a / this.R - 1) * 2.2;
   }
   size(w, h) { const k = this.small ? .4 : .5; this.rt.setSize(Math.max(4, w * k | 0), Math.max(4, h * k | 0)); this.top.material.uniforms.px.value.set(1 / this.rt.width, 1 / this.rt.height); }
   // draw the scene once more from below the table top, and lay that picture onto the glass

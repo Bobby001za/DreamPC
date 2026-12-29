@@ -1,4 +1,4 @@
-// The 3D side: table in a dark void, and the parts gliding into place. Assembly space is the case's own millimetre frame (x rear to front, y glass to back, z up).
+// The 3D side: table in a dark void, the parts gliding into place, and a monitor beside the finished PC. Assembly space is the case's own millimetre frame (x rear to front, y glass to back, z up).
 import * as T from '../vendor/three/three.module.js';
 import { unpack } from './pack.js';
 import { GLTFLoader } from '../vendor/three/addons/loaders/GLTFLoader.js';
@@ -27,19 +27,21 @@ const HATCH = [['ssd', 'board', 'M2Cover'], ['psu', 'case', 'PsuCover']];
 // behind the board, where two-room cases keep the power supply
 const BACKROOM = { from: mm(0, 330, 0), view: { yaw: 2.62, pitch: .12, dist: .95, x: .17, y: .2, z: -.1 } };
 const VIEWS = { cables: { yaw: .3, pitch: .1, dist: .8, x: .225, y: .33, z: 0 }, side: { yaw: .4, pitch: .02, dist: 1.24, x: .235, y: .24, z: 0 }, front: { yaw: 1.05, pitch: .14, dist: 1.42, x: .235, y: .235, z: 0 }, rear: { yaw: -2.0, pitch: .16, dist: 1.42, x: .235, y: .235, z: 0 } };
+// how the PC stands next to a monitor: its front toward you, its glass side toward the screen
+const TURN = -62 * Math.PI / 180;
 const ease = t => 1 - (1 - t) ** 3;
 const unzip = async u => { const r = await fetch(u); if (!r.ok) throw Error(`${u} ${r.status}`); const b = await r.arrayBuffer(), h = new Uint8Array(b, 0, 2); return h[0] === 31 && h[1] === 139 ? new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : b; };
 const noise = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d')); const t = new T.CanvasTexture(c); t.wrapS = t.wrapT = T.RepeatWrapping; t.anisotropy = 8; return t; };
 export class Stage {
   constructor(cv, panel) {
-    this.cv = cv; this.panel = panel; this.parts = {}; this.moves = []; this.cache = new Map(); this.want = {}; this.fanList = []; this.bends = new Set(); this.spin = !calm; this.speed = 0; this.glassOn = true; this.slide = 0; this.n = 0; this.base = 0; this.lift = 0; this.look = ''; this.open = { ssd: 0, psu: 0 };
+    this.cv = cv; this.panel = panel; this.parts = {}; this.moves = []; this.cache = new Map(); this.want = {}; this.fanList = []; this.bends = new Set(); this.spin = !calm; this.speed = 0; this.glassOn = true; this.slide = 0; this.n = 0; this.base = 0; this.lift = 0; this.look = ''; this.open = { ssd: 0, psu: 0 }; this.mon = null; this.gone = []; this.pose = { x: 0, a: 0, p: .235, w: .39, d: .39, n: 2, to: { x: 0, a: 0, p: .235, w: .39, d: .39, n: 2 } };
     const R = this.R = new T.WebGLRenderer({ canvas: cv, antialias: true, powerPreference: 'high-performance' }); R.setPixelRatio(Math.min(devicePixelRatio, small ? 2 : 1.75)); R.toneMapping = T.ACESFilmicToneMapping; R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap;
     this.S = new T.Scene(); this.cam = new T.PerspectiveCamera(34, 1, .02, 60);
   }
   async start(say) {
     const { S, R } = this; say(20); this.back = backdrop(); this.table = new Table(small); S.add(this.back, this.table.g);
     S.environment = new T.PMREMGenerator(R).fromScene(studio(), .02).texture; S.environmentIntensity = .95; say(40);
-    this.spot = new T.Group(); this.spot.position.set(-.235, 0, 0); S.add(this.spot); this.rig = new T.Group(); this.spot.add(this.rig);
+    this.spot = new T.Group(); this.spot.position.set(-.235, 0, 0); S.add(this.spot); this.seat = new T.Group(); this.spot.add(this.seat); this.rig = new T.Group(); this.seat.add(this.rig);
     const light = (c, i, x, y, z) => { const l = new T.DirectionalLight(c, i); l.position.set(x, y, z); l.target.position.set(.235, .2, 0); this.spot.add(l, l.target); return l; };
     const key = light(0xfff4ea, 3.2, -.25, 1.25, 1.35); key.castShadow = true; Object.assign(key.shadow.camera, { left: -.52, right: .52, top: .5, bottom: -.5, near: .4, far: 3 }); key.shadow.mapSize.setScalar(small ? 1024 : 2048); key.shadow.bias = -.0005; key.shadow.normalBias = .001; key.shadow.radius = 4; key.shadow.autoUpdate = false; this.key = key;
     const lamp = (x, y, z, i, d) => { const l = new T.PointLight(0xf3ecff, i, d, 1.6); l.position.copy(mm(x, y, z)); this.rig.add(l); }; lamp(150, -260, 300, .5, 1); lamp(300, -170, 200, .2, .8);     // soft fill so the inside of a black case can be read
@@ -60,12 +62,28 @@ export class Stage {
     if (!q.r) return [Math.min(0, q.deep - 9 - end), 0, up]; const R = q.r - 6, X = q.deep - q.r, Y = -105 + q.r; let best = null;      // rounded corner: slide back a little until the tank clears it
     for (let dy = 0; dy <= 14; dy += 2) { const y = -101 + dy - Y, x = y >= 0 ? R : Math.sqrt(Math.max(0, R * R - y * y)), dx = Math.min(0, X + x - end); if (!best || dx > best[0] + .5) best = [dx, dy, up]; } return best;
   }
-  world(v) { const p = this.spot.position; return { ...v, x: v.x + p.x, y: v.y + this.base, z: v.z + p.z, dist: v.dist * this.far() }; }
+  // where the PC and the monitor stand, and how big the table must be. Lengths in metres.
+  plan() {
+    const t = this.pose.to, m = this.mon; t.p = (this.room().deep || 470) / 2000; if (!m) { Object.assign(t, { x: 0, a: 0, w: .39, d: .39, n: 2 }); this.sun(.52); return; }
+    const W = m.w, pc = Object.keys(this.parts).length > 0, clear = Math.hypot(t.p, .115) + .035, side = t.p * Math.cos(TURN) + .115 * -Math.sin(TURN), all = pc ? W + clear + side : W; this.span = all; this.tall = Math.max(m.h, pc ? Math.max(.4, (this.room().top || 480) / 1000) : 0);
+    m.at.set(-all / 2 + W / 2, 0, pc ? -.05 : 0); t.x = pc ? all / 2 - side + .235 - t.p : 0; Object.assign(t, { w: Math.max(.39, all / 2 + .085), d: Math.max(.34, m.d + .1, pc ? t.p + .1 : 0), n: 4.5 }); this.sun(Math.max(.52, all / 2 + .12));
+  }
+  sun(w) { const c = this.key.shadow.camera; if (c.right === w) return; c.left = -w; c.right = w; c.updateProjectionMatrix(); this.rest = 0; }
+  // beside a monitor the PC turns on its spot, so every view of it stays clear of the screen
+  world(v) {
+    const p = this.spot.position, t = this.pose.to; if (v.setup) { t.a = Object.keys(this.parts).length ? TURN : 0; return v; }
+    const a = t.a = !this.mon ? 0 : v.yaw > -.7 && v.yaw < 1.6 ? 0 : Math.atan2(Math.sin(.4 - v.yaw), Math.cos(.4 - v.yaw)), x = v.x - t.p, c = Math.cos(a), s = Math.sin(a); return { ...v, yaw: v.yaw + a, x: p.x + t.p + t.x + x * c + v.z * s, y: v.y + this.base, z: p.z - x * s + v.z * c, dist: v.dist * this.far() };
+  }
+  // far enough back to see the whole desk beside the panel
+  desk() {
+    const w = innerWidth, h = innerHeight, wide = w > 820, tan = Math.tan(this.cam.fov * Math.PI / 360), W = wide ? w - this.panel.offsetWidth - 60 : w - 16, H = wide ? h - 110 : h * .54 - 130, dist = Math.max(this.span * .56 * h / W, this.tall * .66 * h / H) / tan + .3; this.orb.max = Math.max(1.9 * this.far(), dist * 1.35);
+    return { setup: true, yaw: -.13, pitch: .13, dist, x: 0, y: this.tall * .5, z: 0 };
+  }
   // the whole PC in view: steps back for a tall or deep case
-  whole(n) { const v = VIEWS[n], q = this.room(); if (!q.top || n === 'cables') return v; const h = q.top - q.low, k = Math.max(1, h / 500, q.deep / 520); this.orb.max = 1.9 * k * this.far(); return { ...v, dist: v.dist * k, x: v.x + Math.max(0, q.deep - 480) / 2000, y: Math.max(v.y, (q.top + q.low) / 2000) }; }
+  whole(n) { if (n === 'setup' && this.mon) return this.desk(); if (n === 'setup') n = 'side'; const v = VIEWS[n], q = this.room(); if (!q.top || n === 'cables') return v; const h = q.top - q.low, k = Math.max(1, h / 500, q.deep / 520); this.orb.max = 1.9 * k * this.far(); return { ...v, dist: v.dist * k, x: v.x + Math.max(0, q.deep - 480) / 2000, y: Math.max(v.y, (q.top + q.low) / 2000) }; }
   see(n, now) { this.look = ''; const v = this.whole(n); this.orb.go(this.world(v)); this.last = [v, n]; this.onview?.(n); if (now) Object.assign(this.orb, this.orb.to, { yaw: this.orb.to.yaw + .5, dist: this.orb.to.dist * 1.15 }); }
-  focus(k) { let v = PLACE[k]?.view; if (!v) return; if (k === 'psu' && this.room().psu) { v = BACKROOM.view; this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); return; } if (v === 'side') return this.see('side'); const s = this.spots(), [dx, dz] = k === 'board' ? [(s.W - HOME.W) / 2, (HOME.H - s.H) / 2] : k === 'cooler' && !this.tower() ? [0, 0] : this.off(k); v = { ...v, x: v.x + dx / 1000, y: v.y + dz / 1000 }; this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); }
-  size() { const w = innerWidth, h = innerHeight, c = this.cam; this.R.setSize(w, h, false); c.aspect = w / h; c.fov = w < h ? 40 : 34; if (w > 820) c.setViewOffset(w, h, this.panel.offsetWidth / 2, 0, w, h); else c.setViewOffset(w, h, 0, h * .2, w, h); this.orb.max = 1.9 * this.far(); c.updateProjectionMatrix(); const u = this.back.material.uniforms, wide = w > 820; u.aspect.value = w / h; u.mid.value.set(wide ? .5 - this.panel.offsetWidth / 2 / w : .5, wide ? .5 : .7); const r = this.R.getPixelRatio(); this.table.size(w * r, h * r); if (this.last) this.orb.go(this.world(this.last[0])); }
+  focus(k) { if (k === 'monitor') return this.see('setup'); let v = PLACE[k]?.view; if (!v) return; if (k === 'psu' && this.room().psu) { v = BACKROOM.view; this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); return; } if (v === 'side') return this.see('side'); const s = this.spots(), [dx, dz] = k === 'board' ? [(s.W - HOME.W) / 2, (HOME.H - s.H) / 2] : k === 'cooler' && !this.tower() ? [0, 0] : this.off(k); v = { ...v, x: v.x + dx / 1000, y: v.y + dz / 1000 }; this.look = k; this.orb.go(this.world(v)); this.last = [v]; this.onview?.(''); }
+  size() { const w = innerWidth, h = innerHeight, c = this.cam; this.R.setSize(w, h, false); c.aspect = w / h; c.fov = w < h ? 40 : 34; if (w > 820) c.setViewOffset(w, h, this.panel.offsetWidth / 2, 0, w, h); else c.setViewOffset(w, h, 0, h * .2, w, h); this.orb.max = 1.9 * this.far(); c.updateProjectionMatrix(); const u = this.back.material.uniforms, wide = w > 820; u.aspect.value = w / h; u.mid.value.set(wide ? .5 - this.panel.offsetWidth / 2 / w : .5, wide ? .5 : .7); const r = this.R.getPixelRatio(); this.table.size(w * r, h * r); if (this.last) this.orb.go(this.world(this.last[1] ? this.whole(this.last[1]) : this.last[0])); }
   dress(g, kind) {
     const fans = [], covers = [], named = g.userData.named = {}; let side = null;
     for (const [, , n] of HATCH) g.getObjectByName(n)?.traverse(o => { if (o.isMesh) o.material = o.material.clone(); });
@@ -76,9 +94,25 @@ export class Stage {
       if (/^Sand/.test(n)) { m.color.multiplyScalar(.5); m.metalness = .35; }     // the table lights are strong, so the sand colour starts darker
       if (n === 'Backplate') { m.roughnessMap = m.bumpMap = this.brush; m.bumpScale = .8; m.roughness = .8; m.metalness = .55; m.color.setRGB(.055, .056, .060); }
       if (n === 'Fin') { m.metalness = .55; m.color.setRGB(.55, .55, .56); } if (/^(Shroud|Frame|Heatsink|SilverPlate|CaseSteel|CasePlastic)$/.test(n)) { m.bumpMap = this.grain; m.bumpScale = .2; }
-      if (/^Argb/.test(n)) this.glow(o, n.slice(4)); });
+      if (n === 'Screen') this.picture(o); if (/^Argb/.test(n)) this.glow(o, n.slice(4)); });
     if (kind === 'case') this.caseBits = { covers, side }; return fans;
   }
+  // a switched-on screen: a slow liquid wallpaper with the monitor's own size and speed in the corner
+  picture(o) {
+    const g = o.geometry; g.computeBoundingBox(); const b = g.boundingBox, s = b.getSize(new T.Vector3()), up = s.y > s.z ? 'y' : 'z', at = g.attributes.position, uv = new Float32Array(at.count * 2); for (let i = 0; i < at.count; i++) { uv[i * 2] = (at.getX(i) - b.min.x) / s.x; uv[i * 2 + 1] = (at[up === 'y' ? 'getY' : 'getZ'](i) - b.min[up]) / s[up]; } g.setAttribute('uv', new T.BufferAttribute(uv, 2));
+    const c = document.createElement('canvas'); c.width = 1024; c.height = 256; const note = new T.CanvasTexture(c); note.anisotropy = 8; o.userData.note = c; o.userData.tex = note; o.castShadow = o.receiveShadow = false;
+    o.material = new T.ShaderMaterial({ name: 'Screen', toneMapped: false, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -6, uniforms: { time: this.table.time, wide: { value: s.x / s[up] }, note: { value: note } }, vertexShader: 'varying vec2 u; varying vec3 n,e; void main(){ u=uv; vec4 p=modelViewMatrix*vec4(position,1.); n=normalMatrix*normal; e=-p.xyz; gl_Position=projectionMatrix*p; }',
+      fragmentShader: `varying vec2 u; varying vec3 n,e; uniform float time,wide; uniform sampler2D note;
+float h(vec2 p){ return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5); }
+void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=p*1.5; for(int i=1;i<5;i++){ float k=float(i); q+=vec2(sin(q.y*1.7*k*.6+t+k*1.7),cos(q.x*1.5*k*.6-t*.8+k*2.3))*.42/k; }
+  float a=.5+.5*sin(q.x*1.6+q.y*1.1), b=.5+.5*cos(q.y*2.1-q.x*.7+t); vec3 c=mix(vec3(.012,.010,.045),vec3(.10,.035,.42),smoothstep(.1,.9,a)); c=mix(c,vec3(0.,.42,.62),smoothstep(.45,1.,b)*.75); c=mix(c,vec3(.62,.04,.42),smoothstep(.62,1.,a*(1.1-b*.5))*.8); c+=vec3(.45,.75,1.)*pow(smoothstep(.72,1.,.5+.5*sin(q.x*3.2-q.y*2.4)),6.)*.28;
+  c*=.62+.5*smoothstep(1.3,.1,length(p*vec2(.62,1.1))); vec2 m=vec2(u.x*wide,u.y)/vec2(.86,.215)-vec2(.07,.3); if(m.x>0.&&m.x<1.&&m.y>0.&&m.y<1.) c=mix(c,vec3(.93,.95,1.),texture2D(note,m).a*.92);
+  c*=mix(.72,1.,smoothstep(.05,.7,abs(dot(normalize(n),normalize(e))))); c+=(h(gl_FragCoord.xy)-.5)/400.; gl_FragColor=vec4(max(c,0.)*1.25,1.);
+  #include <colorspace_fragment>
+}` });
+  }
+  // writes the caption once the site's own typeface has loaded
+  async caption(g, p) { let o = null; g.traverse(q => { if (q.userData.note) o = q; }); if (!o) return; await document.fonts?.load('600 100px Unbounded').catch(() => {}); const c = o.userData.note, x = c.getContext('2d'); x.clearRect(0, 0, c.width, c.height); x.fillStyle = '#fff'; x.font = '600 112px Unbounded, sans-serif'; x.fillText(`${p.fits.hz} Hz`, 4, 118); x.font = '600 50px Manrope, sans-serif'; x.fillText(p.tag.split(', ').slice(0, 2).join(', '), 8, 208); o.userData.tex.needsUpdate = true; }
   // the light in ARGB parts stays still while the blades turn through it, like the real lamps in the hub
   glow(o, part) {
     let c = o.parent, fan = null; while (c && !fan) { if (/^Fan_\d$/.test(c.name)) fan = c; c = c.parent; } const turn = { value: 0 }; if (fan) (fan.userData.turns ||= []).push(turn);
@@ -93,15 +127,25 @@ export class Stage {
   load(p) { if (!this.cache.has(p.model)) { const j = unzip(p.model).then(b => new GLTFLoader().parseAsync(unpack(b), '')).then(g => { const s = g.scene; s.userData.fans = this.dress(s, p.kind); s.userData.bits = this.caseBits; s.userData.id = p.id; if (p.kind === 'cooler') s.userData.low = new T.Box3().setFromObject(s).min.y; return s; }); j.catch(() => this.cache.delete(p.model)); this.cache.set(p.model, j); } const j = this.cache.get(p.model); this.cache.delete(p.model); this.cache.set(p.model, j); return j; }     // newest last
   // forget the models tried longest ago, so browsing a big shop never fills up a phone's memory
   async trim(most = small ? 10 : 16) {
-    for (const [u, j] of [...this.cache]) { if (this.cache.size <= most) return; const g = await j.catch(() => null), used = Object.values(this.parts).some(x => x.g === g || x.p.model === u) || Object.values(this.want).some(w => w.model === u); if (!g || used || this.cache.get(u) !== j) continue; this.cache.delete(u); g.traverse(o => { if (o.isMesh) { o.geometry.dispose(); o.material.dispose(); } }); }
+    for (const [u, j] of [...this.cache]) { if (this.cache.size <= most) return; const g = await j.catch(() => null), used = [...Object.values(this.parts), this.mon, ...this.gone].some(x => x && (x.g === g || x.p.model === u)) || Object.values(this.want).some(w => w.model === u); if (!g || used || this.cache.get(u) !== j) continue; this.cache.delete(u); g.traverse(o => { if (o.isMesh) { o.geometry.dispose(); o.material.dispose(); } }); }
+  }
+  // the PC steps aside and the monitor glides in next to it
+  async screen(p, quiet) {
+    this.want.monitor = p; const g = await this.load(p); if (this.want.monitor !== p) return; const old = this.mon, still = quiet || calm; if (old && old.g !== g) { if (still) this.S.remove(old.g); else this.gone.push(old); } this.gone = this.gone.filter(m => m.g !== g);
+    g.position.set(0, 0, 0); g.quaternion.identity(); g.updateMatrixWorld(true); const b = new T.Box3().setFromObject(g), s = b.getSize(new T.Vector3()); this.mon = { g, p, w: s.x, h: s.y, d: Math.max(b.max.z, -b.min.z), at: new T.Vector3(), t: still ? 1 : old ? -.12 : -.3 }; g.visible = still; this.S.add(g); this.caption(g, p); this.plan(); if (still) { g.position.copy(this.mon.at); this.place(1); } else this.see('setup'); this.rest = 0; this.trim();
+  }
+  // moves the PC, the table and the monitor a little closer to where they belong
+  place(k) {
+    const o = this.pose, t = o.to; let far = 0; for (const n of ['x', 'a', 'p', 'w', 'd', 'n']) { const d = n === 'a' ? Math.atan2(Math.sin(t.a - o.a), Math.cos(t.a - o.a)) : t[n] - o[n]; far = Math.max(far, Math.abs(d)); o[n] = Math.abs(d) < 1e-5 || k === 1 ? t[n] : o[n] + d * k; }
+    this.seat.position.x = o.p + o.x; this.seat.rotation.y = o.a; this.rig.position.x = -o.p; this.table.shape(o.w, o.d, o.n); if (far > 1e-4) this.rest = 0;
   }
   async add(p, quiet) {
-    const k = p.kind, P = PLACE[k]; this.want[k] = p; const g = await this.load(p); if (this.want[k] !== p) return;      // the person changed their mind while it loaded
-    if (this.parts[k]) this.rig.remove(this.parts[k].g); this.moves = this.moves.filter(m => m.k !== k); this.parts[k] = { g, p }; g.quaternion.copy(P.turn || new T.Quaternion()); this.rig.add(g); this.arrange(k, quiet); this.settle(quiet); const at = this.parts[k].at;
+    if (p.kind === 'monitor') return this.screen(p, quiet); const k = p.kind, P = PLACE[k]; this.want[k] = p; const g = await this.load(p); if (this.want[k] !== p) return;      // the person changed their mind while it loaded
+    if (this.parts[k]) this.rig.remove(this.parts[k].g); this.moves = this.moves.filter(m => m.k !== k); this.parts[k] = { g, p }; g.quaternion.copy(P.turn || new T.Quaternion()); this.rig.add(g); this.arrange(k, quiet); this.settle(quiet); this.plan(); if (quiet) this.place(1); const at = this.parts[k].at;
     if (quiet || calm) { g.position.copy(at); } else { const f = k === 'psu' && this.room().psu ? BACKROOM.from : P.from; g.position.copy(at).add(f); this.moves.push({ k, g, t: 0, f, x: this.parts[k] }); this.focus(k); }
     this.fanList = Object.values(this.parts).flatMap(x => x.g.userData.fans); this.trim();
   }
-  remove(k) { delete this.want[k]; const x = this.parts[k]; if (!x) return; this.moves = this.moves.filter(m => m.k !== k); this.rig.remove(x.g); delete this.parts[k]; if (k === 'board' || k === 'case') this.arrange(); this.settle(); this.fanList = Object.values(this.parts).flatMap(y => y.g.userData.fans); this.see('side'); }
+  remove(k) { delete this.want[k]; if (k === 'monitor') { const m = this.mon; if (!m) return; this.mon = null; if (calm) this.S.remove(m.g); else this.gone.push(m); this.plan(); this.rest = 0; this.see('side'); return; } const x = this.parts[k]; if (!x) return; this.moves = this.moves.filter(m => m.k !== k); this.rig.remove(x.g); delete this.parts[k]; if (k === 'board' || k === 'case') this.arrange(); this.settle(); this.plan(); this.fanList = Object.values(this.parts).flatMap(y => y.g.userData.fans); this.see('side'); }
   spots() { return this.parts.board?.p.spots || HOME; }
   // how far a part moves to reach its place on this board: mm to the front, mm up
   off(k) { const s = this.spots(), d = (a, b) => [a[0] - b[0], b[1] - a[1]]; return k === 'board' ? [0, HOME.H - s.H] : k === 'cpu' || k === 'cooler' ? d(s.cpu, HOME.cpu) : k === 'ram' ? s.turn ? d(s.turn, [HOME.ram[0], HOME.ram[2]]) : [s.ram[0] - HOME.ram[0], HOME.ram[2] - s.ram[2]] : k === 'ssd' ? d(s.ssd, HOME.ssd) : k === 'gpu' ? [0, (HOME.slot - s.slot) * 20.32] : [0, 0]; }
@@ -149,6 +193,9 @@ export class Stage {
   glass(on) { this.glassOn = on; this.onglass?.(on); return on; }
   fans(on) { this.spin = on; return on; }
   step(dt) {
+    this.place(calm ? 1 : 1 - Math.exp(-dt * 4.2));
+    { const m = this.mon; if (m) { if (m.t < 1) { m.t = Math.min(1, m.t + dt / 1.7); this.rest = 0; } const e = 1 - ease(Math.max(0, m.t)), g = m.g; g.visible = m.t > 0; const to = m.at.x - .5 * e; if (m.t < 1) g.position.set(to, .34 * e * e, m.at.z); else if (g.position.distanceTo(m.at) > 1e-5) { g.position.lerp(m.at, 1 - Math.exp(-dt * 5)); this.rest = 0; } }
+      for (const o of this.gone) { o.out = (o.out || 0) + dt / .7; const e = Math.min(1, o.out) ** 2; o.g.position.set(o.at.x - e * 1.6, e * .5, o.at.z); this.rest = 0; if (o.out >= 1) this.S.remove(o.g); } if (this.gone.length) this.gone = this.gone.filter(o => o.out < 1); }
     for (const m of this.moves) { m.t = Math.min(1, m.t + dt / 1.5); const a = ease(Math.min(1, m.t / .62)), b = ease(Math.max(0, (m.t - .5) / .5)), f = m.f, p = m.x.at; m.g.position.set(p.x + f.x * (1 - a), p.y + f.y * (1 - a), p.z + f.z * (m.k === 'case' ? 1 - a : 1 - (a * .55 + b * .45))); }
     this.moves = this.moves.filter(m => m.t < 1 || (m.g.position.copy(m.x.at), false));
     // when the board changes, everything already in the PC slides to its new place
@@ -165,6 +212,6 @@ export class Stage {
     for (const f of this.fanList) { f.rotation.z += dt * this.speed * 7 * (f.userData.spin || 1); for (const u of f.userData.turns || []) u.value = f.rotation.z; }
     // shadows are only redrawn while something moves
     const still = !this.moves.length && Math.abs(this.lift - this.base) < 1e-4; if (still) this.rest = (this.rest || 0) + 1; else this.rest = 0; if (this.rest < 20 && (this.rest || this.n % 2)) this.key.shadow.needsUpdate = true;     // every second frame is enough while parts glide
-    this.orb.step(dt, this.cam); if (!calm) this.table.time.value = this.back.material.uniforms.time.value += dt; this.back.material.uniforms.yaw.value = this.orb.yaw; this.table.mirror(this.R, this.S, this.cam, [this.back]); this.R.render(this.S, this.cam); this.n++;
+    this.orb.step(dt, this.cam); { const near = Math.min(.3, Math.max(.02, this.orb.dist * .07)); if (Math.abs(near - this.cam.near) > .004) { this.cam.near = near; this.cam.updateProjectionMatrix(); } } /* thin layers stay sharp from far away */ if (!calm) this.table.time.value = this.back.material.uniforms.time.value += dt; this.back.material.uniforms.yaw.value = this.orb.yaw; this.table.mirror(this.R, this.S, this.cam, [this.back]); this.R.render(this.S, this.cam); this.n++;
   }
 }
