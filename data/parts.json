@@ -8211,7 +8211,22 @@
       0,
       5
      ]
-    ]
+    ],
+    "fans": {
+     "side": "side",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120,
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "alias": [
     "Gamdias NESO P1 Black/White"
@@ -8259,7 +8274,7 @@
      "url": "https://www.evetech.co.za/gamdias-neso-p1-gaming-case-black-white/best-deal/18270"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "gamdias-neso-p1-white",
@@ -8296,7 +8311,22 @@
       0,
       5
      ]
-    ]
+    ],
+    "fans": {
+     "side": "side",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120,
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "alias": [
     "Gamdias NESO P1 White"
@@ -8344,7 +8374,7 @@
      "url": "https://www.evetech.co.za/gamdias-neso-p1-gaming-case-white/best-deal/21541"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "gamdias-aura-gc8",
@@ -8646,7 +8676,12 @@
       2,
       4
      ]
-    ]
+    ],
+    "fans": {
+     "rear": [
+      1
+     ]
+    }
    },
    "alias": [
     "M-LINK ATX Standard Base Case Black"
@@ -8678,7 +8713,7 @@
      "url": "https://www.evetech.co.za/nm-link-atx-standard-base-case-black-psu/best-deal/24903"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "msi-mag-pano-130r-pz-white",
@@ -9101,7 +9136,21 @@
       0,
       9
      ]
-    ]
+    ],
+    "fans": {
+     "side": "side",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -9142,7 +9191,7 @@
      "url": "https://www.evetech.co.za/ntryx-luca-l70-e-atx-mid-tower-gaming-case-black/best-deal/24165"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "tryx-luca-l70-white",
@@ -9177,7 +9226,21 @@
       0,
       9
      ]
-    ]
+    ],
+    "fans": {
+     "side": "side",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -9218,7 +9281,7 @@
      "url": "https://www.evetech.co.za/ntryx-luca-l70-e-atx-mid-tower-white/best-deal/24158"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "xigmatek-cubi-ii-arctic",
@@ -47445,7 +47508,21 @@
       2,
       3
      ]
-    ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -47486,7 +47563,7 @@
      "url": "https://pcinternational.co.za/product/corsair-5000t-tempered-glass-black-steel-atx-mid-tower-desktop-case/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "corsair-icue-link-5000t-lx-rgb-black",
@@ -48764,7 +48841,20 @@
       0,
       4
      ]
-    ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -48801,7 +48891,7 @@
      "url": "https://pcinternational.co.za/product/inwin-127/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "inwin-n127-nebula",
@@ -48904,7 +48994,21 @@
       2,
       3
      ]
-    ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -48945,7 +49049,7 @@
      "url": "https://pcinternational.co.za/product/inwin-216/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "inwin-216-white",
@@ -48975,7 +49079,21 @@
       2,
       3
      ]
-    ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -49016,7 +49134,7 @@
      "url": "https://pcinternational.co.za/product/inwin-216w/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "inwin-515-black",
@@ -49140,7 +49258,22 @@
       0,
       13
      ]
-    ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120,
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -49181,7 +49314,7 @@
      "url": "https://pcinternational.co.za/product/inwin-915/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "inwin-915-silver",
@@ -49227,7 +49360,22 @@
       0,
       13
      ]
-    ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120,
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -49268,7 +49416,7 @@
      "url": "https://pcinternational.co.za/product/inwin-915s/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "gigabyte-c103-glass",
@@ -50795,7 +50943,22 @@
       2,
       4
      ]
-    ]
+    ],
+    "fans": {
+     "side": "floor",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120,
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -50840,7 +51003,7 @@
      "url": "https://pcinternational.co.za/product/antec-c8-aluminum-white-c8-al/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "antec-c8-curve-wood",
@@ -50872,7 +51035,22 @@
       2,
       4
      ]
-    ]
+    ],
+    "fans": {
+     "side": "floor",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120,
+      140
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "specs": [
     [
@@ -50913,7 +51091,7 @@
      "url": "https://pcinternational.co.za/product/antec-c8-curve-wood-c8-curved-wood/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "antec-cx700-argb-white",
@@ -52748,7 +52926,20 @@
       2,
       2
      ]
-    ]
+    ],
+    "fans": {
+     "side": "side",
+     "main": [
+      2,
+      3
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "alias": [
     "Corsair 2500X"
@@ -52788,7 +52979,7 @@
      "url": "https://pcinternational.co.za/product/cc-9011265-ww/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "lian-li-alpha-550-rgb-black",
@@ -52881,7 +53072,21 @@
       4,
       4
      ]
-    ]
+    ],
+    "fans": {
+     "side": "front",
+     "main": [
+      2,
+      3,
+      4
+     ],
+     "mm": [
+      120
+     ],
+     "rear": [
+      1
+     ]
+    }
    },
    "alias": [
     "Lian Li PC-O12WX"
@@ -52929,7 +53134,7 @@
      "url": "https://pcinternational.co.za/product/lian-li-midi-tower-case-pc-o12wx/"
     }
    ],
-   "note": "Sold without fans. The fans you see are examples and not in the price."
+   "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
    "id": "lian-li-pc-o5x",
@@ -63049,6 +63254,3605 @@
      "stock": "In stock",
      "ok": true,
      "url": "https://pcinternational.co.za/product/2tb-samsung-870-evo-sata-iii-2-5-internal-solid-state-drive-ssd-mz-77e2t0bw/"
+    }
+   ]
+  },
+  {
+   "id": "fan-prisma-green-21715",
+   "kind": "fan",
+   "brand": "Fractal Design",
+   "name": "Prisma SL-14, green",
+   "code": "FD-FAN-PRI-SL14-GN",
+   "tag": "Single, 140 mm",
+   "model": "assets/fan_prisma-green.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "140 x 140 x 25 mm"
+    ],
+    [
+     "Light",
+     "Green light"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 99,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/fractal-design-prisma-140mm-case-fan-green/best-deal/21715"
+    }
+   ]
+  },
+  {
+   "id": "fan-prisma-blue-21716",
+   "kind": "fan",
+   "brand": "Fractal Design",
+   "name": "Prisma SL-14, blue",
+   "code": "FD-FAN-PRI-SL14-BU",
+   "tag": "Single, 140 mm",
+   "model": "assets/fan_prisma-blue.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "140 x 140 x 25 mm"
+    ],
+    [
+     "Light",
+     "Blue light"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 99,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/fractal-design-prisma-140mm-case-fan-blue/best-deal/21716"
+    }
+   ]
+  },
+  {
+   "id": "fan-ex12a-25985",
+   "kind": "fan",
+   "brand": "Einarex",
+   "name": "EX12A, white",
+   "code": "EXFN-12AS1-W",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_ex12a.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 600 RPM"
+    ],
+    [
+     "Airflow",
+     "82.9 CFM"
+    ],
+    [
+     "Noise",
+     "up to 40.7 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 129,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/einarex-ex12a-120mm-pwm-case-fan-white/best-deal/25985"
+    }
+   ]
+  },
+  {
+   "id": "fan-tornado14-w-25303",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "Tornado T14, white",
+   "code": "TORNADO T14 ARGB-W",
+   "tag": "Single, 140 mm",
+   "model": "assets/fan_tornado14-w.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "140 x 140 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 200 RPM"
+    ],
+    [
+     "Airflow",
+     "66.89 CFM"
+    ],
+    [
+     "Noise",
+     "up to 32.12 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 149,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-tornado-t14-argb-140mm-fan-white/best-deal/25303"
+    }
+   ]
+  },
+  {
+   "id": "fan-wfwt-25310",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "GMX-WFWT, white",
+   "code": "GMX-WFWT-PWM",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_wfwt.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": false
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "None"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Airflow",
+     "41 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 149,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-gmx-wfwt-pwm-120mm-pwm-case-fan/best-deal/25310"
+    }
+   ]
+  },
+  {
+   "id": "fan-amici5-br-26275",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Amici 5GT Reverse, black",
+   "code": "AMICI5GT-Black-1PACK-R",
+   "tag": "Single, 120 mm, reverse",
+   "model": "assets/fan_amici5-br.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 179,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-amici-5gt-120mm-argb-case-fan-black-reverse-single/best-deal/26275"
+    }
+   ]
+  },
+  {
+   "id": "fan-notus-b-22405",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "NOTUS M1-1201, black",
+   "code": "NOTUS-M1-1201",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_notus-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": false
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "None"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Airflow",
+     "57.56 CFM"
+    ],
+    [
+     "Noise",
+     "up to 25 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-notus-m1-1201-slim-case-fan/best-deal/22405"
+    }
+   ]
+  },
+  {
+   "id": "fan-fn14-b-25314",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "FN14A-S5, black",
+   "code": "FN14A-S5",
+   "tag": "Single, 140 mm",
+   "model": "assets/fan_fn14-b.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "140 x 140 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 400 RPM"
+    ],
+    [
+     "Airflow",
+     "43 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-fn14a-s5-140mm-argb-case-fan-black/best-deal/25314"
+    }
+   ]
+  },
+  {
+   "id": "fan-fn12-w-25320",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "FN12A-S5, white",
+   "code": "FN12A-S5-W",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_fn12-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-fn12a-s5-w-120mm-argb-pwm-fan/best-deal/25320"
+    }
+   ]
+  },
+  {
+   "id": "fan-fn12-b-25325",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "FN12A-S5, black",
+   "code": "FN12A-S5",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_fn12-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-fn12a-s5-120mm-argb-pwm-case-fan-black/best-deal/25325"
+    }
+   ]
+  },
+  {
+   "id": "fan-amici5-b-26274",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Amici 5GT, black",
+   "code": "AMICI5GT_Black_1PACK",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_amici5-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-amici-5gt-120mm-argb-case-fan-black-single/best-deal/26274"
+    }
+   ]
+  },
+  {
+   "id": "fan-amici5-w-26276",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Amici 5GT, white",
+   "code": "AMICI5GT_White_1PACK",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_amici5-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-amici-5gt-120mm-argb-case-fan-white-single/best-deal/26276"
+    }
+   ]
+  },
+  {
+   "id": "fan-amici5-wr-26277",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Amici 5GT Reverse, white",
+   "code": "AMICI5GT-White-1PACK-R",
+   "tag": "Single, 120 mm, reverse",
+   "model": "assets/fan_amici5-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-amici-5gt-120mm-argb-case-fan-white-reverse-single/best-deal/26277"
+    }
+   ]
+  },
+  {
+   "id": "fan-notus-lw-22407",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "NOTUS M1-1201 ARGB, white",
+   "code": "NOTUS-M1-1201-WH-ARGB",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_notus-lw.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Airflow",
+     "57.56 CFM"
+    ],
+    [
+     "Noise",
+     "up to 25 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-notus-m1-1201-argb-white-fan/best-deal/22407"
+    }
+   ]
+  },
+  {
+   "id": "fan-tornado-w-25307",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "Tornado T12, white",
+   "code": "TORNADO T12 ARGB-W",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_tornado-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 200 RPM"
+    ],
+    [
+     "Airflow",
+     "66.89 CFM"
+    ],
+    [
+     "Noise",
+     "up to 32.12 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-tornado-t12-120mm-argb-pwm-fan/best-deal/25307"
+    }
+   ]
+  },
+  {
+   "id": "fan-tornado-b-25309",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "Tornado T12, black",
+   "code": "TORNADO T12 ARGB",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_tornado-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 200 RPM"
+    ],
+    [
+     "Airflow",
+     "66.89 CFM"
+    ],
+    [
+     "Noise",
+     "up to 32.12 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-tornado-t12-120mm-argb-pwm-fan/best-deal/25309"
+    }
+   ]
+  },
+  {
+   "id": "fan-dawn-b-26236",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Dawn Pro, black",
+   "code": "DAWNPRO-Black-1PACK",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_dawn-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-dawn-pro-120mm-argb-black-case-fan/best-deal/26236"
+    }
+   ]
+  },
+  {
+   "id": "fan-dawn-w-26237",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Dawn Pro, white",
+   "code": "DAWNPRO-White-1PACK",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_dawn-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-dawn-pro-120mm-argb-white-case-fan-1-pack/best-deal/26237"
+    }
+   ]
+  },
+  {
+   "id": "fan-dawn-wr-26239",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Dawn Pro Reverse, white",
+   "code": "DAWNPRO-White-1PACK-R",
+   "tag": "Single, 120 mm, reverse",
+   "model": "assets/fan_dawn-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 850 RPM"
+    ],
+    [
+     "Airflow",
+     "71 CFM"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-dawn-pro-120mm-argb-reverse-white-case-fan-1-pack/best-deal/26239"
+    }
+   ]
+  },
+  {
+   "id": "fan-ultra-b-26245",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota Ultra, black",
+   "code": "NyotaUltra-F-BLACK-1pack",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_ultra-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-ultra-120mm-argb-case-fan-black-single/best-deal/26245"
+    }
+   ]
+  },
+  {
+   "id": "fan-ultra-br-26246",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota Ultra Reverse, black",
+   "code": "NyotaUltra-R-BLACK-1pack",
+   "tag": "Single, 120 mm, reverse",
+   "model": "assets/fan_ultra-br.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-ultra-120mm-argb-case-fan-black-reverse-single/best-deal/26246"
+    }
+   ]
+  },
+  {
+   "id": "fan-ultra-w-26247",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota Ultra, white",
+   "code": "NyotaUltra-F-WHITE-1pack",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_ultra-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-ultra-120mm-argb-case-fan-white-single/best-deal/26247"
+    }
+   ]
+  },
+  {
+   "id": "fan-ultra-wr-26248",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota Ultra Reverse, white",
+   "code": "NyotaUltra-R-WHITE-1pack",
+   "tag": "Single, 120 mm, reverse",
+   "model": "assets/fan_ultra-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-ultra-120mm-argb-case-fan-white-reverse-single/best-deal/26248"
+    }
+   ]
+  },
+  {
+   "id": "fan-aspect14-17904",
+   "kind": "fan",
+   "brand": "Fractal Design",
+   "name": "Aspect 14 RGB",
+   "code": "FD-F-AS1-1407",
+   "tag": "Pack of 3, 140 mm",
+   "model": "assets/fan_aspect14.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 3,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "140 x 140 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 700 RPM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/fractal-design-aspect-14-rgb-case-fan-3-pack/best-deal/17904"
+    }
+   ]
+  },
+  {
+   "id": "fan-aeolus-w-21557",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "AEOLUS P2-1201, white",
+   "code": "AEOLUS-P2-1201-WH",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_aeolus-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 30,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 30 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 400 RPM"
+    ],
+    [
+     "Airflow",
+     "74.97 CFM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-aeolus-p2-1201-case-fan-white/best-deal/21557"
+    }
+   ]
+  },
+  {
+   "id": "fan-notus-lb-22406",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "NOTUS M1-1201 ARGB, black",
+   "code": "NOTUS-M1-1201-ARGB",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_notus-lb.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Airflow",
+     "57.56 CFM"
+    ],
+    [
+     "Noise",
+     "up to 25 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-notus-m1-1201-argb-slim-case-fan/best-deal/22406"
+    }
+   ]
+  },
+  {
+   "id": "fan-rota-b-25275",
+   "kind": "fan",
+   "brand": "TRYX",
+   "name": "ROTA SL, black",
+   "code": "F-R120A-AM1M-G0K",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_rota-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "65.64 CFM"
+    ],
+    [
+     "Noise",
+     "up to 28.87 dBA"
+    ]
+   ],
+   "note": "The store page is not clear on whether you get one fan or three, so check before you buy. This price counts it as one.",
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/tryx-rota-sl-argb-120mm-case-fan-black/best-deal/25275"
+    }
+   ]
+  },
+  {
+   "id": "fan-s8i-w-25316",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "FN12A-S8I, white",
+   "code": "FN12A-S8I-W",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_s8i-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Noise",
+     "up to 31.21 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-fn12a-s8i-w-120mm-argb-fan/best-deal/25316"
+    }
+   ]
+  },
+  {
+   "id": "fan-s8i-wr-25317",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "FN12A-S8I Reverse, white",
+   "code": "FN12A-S8I-RW",
+   "tag": "Single, 120 mm, reverse",
+   "model": "assets/fan_s8i-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "rev": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Noise",
+     "up to 31.21 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-fn12a-s8i-rw-120mm-reverse-argb-fan-white-frame/best-deal/25317"
+    }
+   ]
+  },
+  {
+   "id": "fan-tornado14-b-25306",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "Tornado T14, black",
+   "code": "TORNADO T14 ARGB",
+   "tag": "Single, 140 mm",
+   "model": "assets/fan_tornado14-b.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "140 x 140 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 200 RPM"
+    ],
+    [
+     "Airflow",
+     "66.89 CFM"
+    ],
+    [
+     "Noise",
+     "up to 32.12 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 349,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-tornado-t14-argb-140mm-fan/best-deal/25306"
+    }
+   ]
+  },
+  {
+   "id": "fan-amicipro-w-26283",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Amici Pro, white",
+   "code": "AMICIPro_White_3PACK",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_amicipro-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 349,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-amici-pro-120mm-argb-case-fan-white-3-pack/best-deal/26283"
+    }
+   ]
+  },
+  {
+   "id": "fan-ml-white-2181",
+   "kind": "fan",
+   "brand": "Corsair",
+   "name": "ML120 Pro, white LED",
+   "code": "FA-120CMLP-W",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_ml-white.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "White light"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-ml120-pro-white-led-120mm-fan/best-deal/2181"
+    }
+   ]
+  },
+  {
+   "id": "fan-aeolus-b-20890",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "AEOLUS P2-1201, black",
+   "code": "AEOLUS-P2-1201",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_aeolus-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 30,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 30 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-aeolus-p2-1201-rgb-case-fans/best-deal/20890"
+    }
+   ]
+  },
+  {
+   "id": "fan-notus-b-22408",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "NOTUS M1-1203, black",
+   "code": "NOTUS-M1-1203",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_notus-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": false
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "None"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Airflow",
+     "57.56 CFM"
+    ],
+    [
+     "Noise",
+     "up to 25 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-notus-m1-1203-case-fans-3-pack-black/best-deal/22408"
+    }
+   ]
+  },
+  {
+   "id": "fan-notus-lw-25056",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "NOTUS M1-1203 ARGB, white",
+   "code": "NOTUS-M1-1203-WH-ARGB",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_notus-lw.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Airflow",
+     "57.56 CFM"
+    ],
+    [
+     "Noise",
+     "up to 25 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-notus-m1-1203-120mm-argb-pwm-3-pack/best-deal/25056"
+    }
+   ]
+  },
+  {
+   "id": "fan-amici5-b-26278",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Amici 5GT 3-pack, black",
+   "code": "AMICI5GT_Black_3PACK",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_amici5-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-amici-5gt-120mm-argb-case-fan-black-3-pack/best-deal/26278"
+    }
+   ]
+  },
+  {
+   "id": "fan-amici5-w-26280",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Amici 5GT 3-pack, white",
+   "code": "AMICI5GT_White_3PACK",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_amici5-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-amici-5gt-120mm-argb-case-fan-white-3-pack/best-deal/26280"
+    }
+   ]
+  },
+  {
+   "id": "fan-amici5-wr-26281",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Amici 5GT Reverse 3-pack, white",
+   "code": "AMICI5GT-White-3PACK-R",
+   "tag": "Pack of 3, 120 mm, reverse",
+   "model": "assets/fan_amici5-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-amici-5gt-120mm-argb-case-fan-white-reverse-3-pack/best-deal/26281"
+    }
+   ]
+  },
+  {
+   "id": "fan-vision-b-27095",
+   "kind": "fan",
+   "brand": "Antec",
+   "name": "Vision 120 ARGB, black",
+   "code": "0-761345-40060-2",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_vision-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "44.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 29 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/antec-vision-120-argb-fans-3-pack-black/best-deal/27095"
+    }
+   ]
+  },
+  {
+   "id": "fan-vision-br-27096",
+   "kind": "fan",
+   "brand": "Antec",
+   "name": "Vision 120R ARGB Reverse, black",
+   "code": "0-761345-40061-9",
+   "tag": "Pack of 3, 120 mm, reverse",
+   "model": "assets/fan_vision-br.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 500 RPM"
+    ],
+    [
+     "Airflow",
+     "37.2 CFM"
+    ],
+    [
+     "Noise",
+     "up to 27.5 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/antec-vision-120r-argb-reverse-fans-3-pack-black/best-deal/27096"
+    }
+   ]
+  },
+  {
+   "id": "fan-a12-b-26243",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota A12, black",
+   "code": "Nyota-A12-Black-3PACK",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_a12-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 29 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 469,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-a12-120mm-argb-case-fan-black-3-pack/best-deal/26243"
+    }
+   ]
+  },
+  {
+   "id": "fan-a12-w-26244",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota A12, white",
+   "code": "Nyota-A12-White-3PACK",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_a12-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 29 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 469,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-a12-120mm-argb-case-fan-white-3-pack/best-deal/26244"
+    }
+   ]
+  },
+  {
+   "id": "fan-n2-w-25326",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "FN12A-N2 WL, white",
+   "code": "FN12A-N2 WL-W",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_n2-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Noise",
+     "up to 30.6 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-fn12a-n2-wl-120mm-argb-fan-kit/best-deal/25326"
+    }
+   ]
+  },
+  {
+   "id": "fan-n2-wr-25328",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "FN12A-N2 WL Reverse, white",
+   "code": "FN12A-N2 WL-RW",
+   "tag": "Pack of 3, 120 mm, reverse",
+   "model": "assets/fan_n2-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.6 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30.6 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-fn12a-n2-wl-rw-120mm-argb-fan/best-deal/25328"
+    }
+   ]
+  },
+  {
+   "id": "fan-n2-br-25330",
+   "kind": "fan",
+   "brand": "GameMax",
+   "name": "FN12A-N2 WL Reverse, black",
+   "code": "FN12A-N2 WL-R",
+   "tag": "Pack of 3, 120 mm, reverse",
+   "model": "assets/fan_n2-br.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.6 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30.6 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-fn12a-n2-wl-r-wireless-120mm-argb-fan/best-deal/25330"
+    }
+   ]
+  },
+  {
+   "id": "fan-ml-blue-15208",
+   "kind": "fan",
+   "brand": "Corsair",
+   "name": "ML120 LED Elite, blue",
+   "code": "CO-9050128-WW",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_ml-blue.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Blue light"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.1 CFM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 549,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-ml120-led-elite-blue-premium-fan-white-frame/best-deal/15208"
+    }
+   ]
+  },
+  {
+   "id": "fan-pro-b-26253",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota Pro, black",
+   "code": "YMX-NyotaPRO-F-BLACK-3pack",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_pro-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 29 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 549,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-pro-120mm-argb-case-fan-black-3-pack/best-deal/26253"
+    }
+   ]
+  },
+  {
+   "id": "fan-pro-w-26254",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota Pro, white",
+   "code": "YMX-NyotaPRO-F-WHITE-3pack",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_pro-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "61.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 29 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 549,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-pro-120mm-argb-case-fan-white-3-pack/best-deal/26254"
+    }
+   ]
+  },
+  {
+   "id": "fan-ultra-b-26249",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota Ultra 3-pack, black",
+   "code": "NyotaUltra-F-BLACK-3pack",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_ultra-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 619,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-ultra-120mm-argb-case-fan-black-3-pack/best-deal/26249"
+    }
+   ]
+  },
+  {
+   "id": "fan-ultra-w-26250",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota Ultra 3-pack, white",
+   "code": "NyotaUltra-F-WHITE-3pack",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_ultra-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 619,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-ultra-120mm-argb-case-fan-white-3-pack/best-deal/26250"
+    }
+   ]
+  },
+  {
+   "id": "fan-ultra-wr-26252",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Nyota Ultra Reverse 3-pack, white",
+   "code": "NyotaUltra-R-WHITE-3pack",
+   "tag": "Pack of 3, 120 mm, reverse",
+   "model": "assets/fan_ultra-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "58.5 CFM"
+    ],
+    [
+     "Noise",
+     "up to 30 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 619,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-nyota-ultra-120mm-argb-case-fan-white-reverse-3-pack/best-deal/26252"
+    }
+   ]
+  },
+  {
+   "id": "fan-dawn-b-26183",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Dawn Pro 3-pack, black",
+   "code": "DAWNPRO-Black-3PACK",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_dawn-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 850 RPM"
+    ],
+    [
+     "Airflow",
+     "71 CFM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 639,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-dawn-pro-120mm-argb-case-fan-black-3-pack/best-deal/26183"
+    }
+   ]
+  },
+  {
+   "id": "fan-dawn-w-26240",
+   "kind": "fan",
+   "brand": "AsiaHorse",
+   "name": "Dawn Pro 3-pack, white",
+   "code": "DAWNPRO-White-3PACK",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_dawn-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 850 RPM"
+    ],
+    [
+     "Airflow",
+     "71 CFM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 639,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asiahorse-dawn-pro-120mm-argb-white-case-fan-3-pack/best-deal/26240"
+    }
+   ]
+  },
+  {
+   "id": "fan-proart-25587",
+   "kind": "fan",
+   "brand": "ASUS",
+   "name": "ProArt PF120, black",
+   "code": "90DA00M0-B09000",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_proart.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "lit": false
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "None"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 699,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-proart-pf120-pwm-120mm-fan-black/best-deal/25587"
+    }
+   ]
+  },
+  {
+   "id": "fan-af140-w-17846",
+   "kind": "fan",
+   "brand": "Corsair",
+   "name": "iCUE AF140 RGB Elite, white",
+   "code": "CO-9050159-WW",
+   "tag": "Single, 140 mm",
+   "model": "assets/fan_af140-w.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "140 x 140 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 700 RPM"
+    ],
+    [
+     "Airflow",
+     "89 CFM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 749,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-icue-af140-rgb-pwm-fan-white/best-deal/17846"
+    }
+   ]
+  },
+  {
+   "id": "fan-rs120-21253",
+   "kind": "fan",
+   "brand": "Corsair",
+   "name": "RS120 MAX, black",
+   "code": "CO-9050170-WW",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_rs120.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 30,
+    "lit": false
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 30 mm"
+    ],
+    [
+     "Light",
+     "None"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-rs120-max-120mm-pwm-thick-fan-single/best-deal/21253"
+    }
+   ]
+  },
+  {
+   "id": "fan-fd12-w-23399",
+   "kind": "fan",
+   "brand": "DeepCool",
+   "name": "FD12 ARGB, white",
+   "code": "FD12-ARGB-WH(3in1)",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_fd12-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 050 RPM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/deepcool-fd12-argb-wh-3in1/best-deal/23399"
+    }
+   ]
+  },
+  {
+   "id": "fan-rota-w-25276",
+   "kind": "fan",
+   "brand": "TRYX",
+   "name": "ROTA SL, white",
+   "code": "F-R120A-AM1M-G0W",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_rota-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "65.64 CFM"
+    ],
+    [
+     "Noise",
+     "up to 28.87 dBA"
+    ]
+   ],
+   "note": "The store page is not clear on whether you get one fan or three, so check before you buy. This price counts it as one.",
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/tryx-rota-sl-argb-120mm-case-fan-white-28-87db/best-deal/25276"
+    }
+   ]
+  },
+  {
+   "id": "fan-rx120-22303",
+   "kind": "fan",
+   "brand": "Corsair",
+   "name": "iCUE LINK RX120 MAX, black",
+   "code": "CO-9051041-WW",
+   "tag": "Single, 120 mm",
+   "model": "assets/fan_rx120.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "deep": 30,
+    "lit": false
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 30 mm"
+    ],
+    [
+     "Light",
+     "None"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "71.6 CFM"
+    ]
+   ],
+   "note": "Made for Corsair iCUE LINK. It needs an iCUE LINK hub, sold separately.",
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 899,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-icue-link-rx120-max-pwm-single-fan-expansion/best-deal/22303"
+    }
+   ]
+  },
+  {
+   "id": "fan-aeolus-b-20877",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "AEOLUS P2-1203, black",
+   "code": "AEOLUS-P2-1203",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_aeolus-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 30,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 30 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 400 RPM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-aeolus-p2-1203-rgb-case-fans-3-pack/best-deal/20877"
+    }
+   ]
+  },
+  {
+   "id": "fan-aeolus-b-20885",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "AEOLUS P2-1203U with controller, black",
+   "code": "AEOLUS-P2-1203U",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_aeolus-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 30,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 30 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 400 RPM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-aeolus-p2-1203u-case-fan/best-deal/20885"
+    }
+   ]
+  },
+  {
+   "id": "fan-rs140-21256",
+   "kind": "fan",
+   "brand": "Corsair",
+   "name": "RS140 MAX, black",
+   "code": "CO-9050174-WW",
+   "tag": "Single, 140 mm",
+   "model": "assets/fan_rs140.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 1,
+    "deep": 30,
+    "lit": false
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "140 x 140 x 30 mm"
+    ],
+    [
+     "Light",
+     "None"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-rs140-max-140mm-pwm-thick-single-fan-single/best-deal/21256"
+    }
+   ]
+  },
+  {
+   "id": "fan-aeolus-w-21553",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "AEOLUS P2-1203, white",
+   "code": "AEOLUS-P2-1203-WH",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_aeolus-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 30,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 30 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 400 RPM"
+    ],
+    [
+     "Airflow",
+     "74.97 CFM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-aeolus-p2-1203-rgb-120mm-case-fans-3-pack-white/best-deal/21553"
+    }
+   ]
+  },
+  {
+   "id": "fan-fd14-w-22139",
+   "kind": "fan",
+   "brand": "DeepCool",
+   "name": "FD14 ARGB, white",
+   "code": "FD14-WH",
+   "tag": "Pack of 3, 140 mm",
+   "model": "assets/fan_fd14-w.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 3,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "140 x 140 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 650 RPM"
+    ],
+    [
+     "Airflow",
+     "82.53 CFM"
+    ],
+    [
+     "Noise",
+     "up to 25.2 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 999,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/deepcool-fd14-argb-3-in-1-pack-white/best-deal/22139"
+    }
+   ]
+  },
+  {
+   "id": "fan-rx140-w-22299",
+   "kind": "fan",
+   "brand": "Corsair",
+   "name": "iCUE LINK RX140 MAX RGB, white",
+   "code": "CO-9051039-WW",
+   "tag": "Single, 140 mm",
+   "model": "assets/fan_rx140-w.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 1,
+    "deep": 30,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "140 x 140 x 30 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 600 RPM"
+    ],
+    [
+     "Airflow",
+     "102.9 CFM"
+    ]
+   ],
+   "note": "Made for Corsair iCUE LINK. It needs an iCUE LINK hub, sold separately.",
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1099,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-icue-link-rx140-max-rgb-pwm-thick-fan-expansion-white/best-deal/22299"
+    }
+   ]
+  },
+  {
+   "id": "fan-lx120-wr-22305",
+   "kind": "fan",
+   "brand": "Corsair",
+   "name": "iCUE LINK LX120-R RGB Reverse, white",
+   "code": "CO-9051053-WW",
+   "tag": "Single, 120 mm, reverse",
+   "model": "assets/fan_lx120-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 1,
+    "rev": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "1 fan"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 400 RPM"
+    ],
+    [
+     "Airflow",
+     "66.7 CFM"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "note": "Made for Corsair iCUE LINK. It needs an iCUE LINK hub, sold separately.",
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1099,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-icue-link-lx120-r-rgb-120mm-pwm-reverse-fan-white/best-deal/22305"
+    },
+    {
+     "store": "PC International",
+     "price": 552,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/corsair-icue-link-lx120-r-rgb-120mm-pwm-reverse-fan-expansion-white/"
+    }
+   ]
+  },
+  {
+   "id": "fan-tuf-b-25508",
+   "kind": "fan",
+   "brand": "ASUS",
+   "name": "TUF Gaming TR120, black",
+   "code": "90DA0090-B09020",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_tuf-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 28,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 28 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Noise",
+     "up to 29 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-tuf-gaming-tr120-argb-fan-black-triple-pack-90da0090-b09020/best-deal/25508"
+    }
+   ]
+  },
+  {
+   "id": "fan-tuf-wr-25511",
+   "kind": "fan",
+   "brand": "ASUS",
+   "name": "TUF Gaming TR120 Reverse, white",
+   "code": "90DA00D3-B09020",
+   "tag": "Pack of 3, 120 mm, reverse",
+   "model": "assets/fan_tuf-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "rev": 1,
+    "deep": 28,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 28 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "76.3 CFM"
+    ],
+    [
+     "Noise",
+     "up to 29 dBA"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-tuf-gaming-tr120-120mm-argb-reverse-fan-triple-pack/best-deal/25511"
+    }
+   ]
+  },
+  {
+   "id": "fan-aeolus-w-21555",
+   "kind": "fan",
+   "brand": "Gamdias",
+   "name": "AEOLUS P2-1203U with controller, white",
+   "code": "AEOLUS-P2-1203U-WH",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_aeolus-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "deep": 30,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 x 30 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 400 RPM"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-aeolus-p2-1203u-rgb-120mm-case-fans-3-pack-white/best-deal/21555"
+    }
+   ]
+  },
+  {
+   "id": "fan-fl12-wr-23391",
+   "kind": "fan",
+   "brand": "DeepCool",
+   "name": "FL12R Reverse, white",
+   "code": "FL12R-WH-3IN1",
+   "tag": "Pack of 3, 120 mm, reverse",
+   "model": "assets/fan_fl12-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "rev": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 150 RPM"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/deepcool-fl12r-wh-3in1/best-deal/23391"
+    }
+   ]
+  },
+  {
+   "id": "fan-rota-b-24160",
+   "kind": "fan",
+   "brand": "TRYX",
+   "name": "ROTA SL 3-pack, black",
+   "code": "F-R120A-AM3M-G0K",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_rota-b.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "65.64 CFM"
+    ],
+    [
+     "Noise",
+     "up to 28.87 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/tryx-rota-sl-argb-120mm-pack-of-3-black/best-deal/24160"
+    }
+   ]
+  },
+  {
+   "id": "fan-rota-br-25279",
+   "kind": "fan",
+   "brand": "TRYX",
+   "name": "ROTA SL Reverse 3-pack, black",
+   "code": "F-R120R-AM3M-G0K",
+   "tag": "Pack of 3, 120 mm, reverse",
+   "model": "assets/fan_rota-br.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "rev": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Airflow",
+     "68.44 CFM"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/tryx-rota-sl-argb-reverse-black-120mm-case-fan-3-pack/best-deal/25279"
+    }
+   ]
+  },
+  {
+   "id": "fan-rota-w-24157",
+   "kind": "fan",
+   "brand": "TRYX",
+   "name": "ROTA SL 3-pack, white",
+   "code": "F-R120A-AM3M-G0W",
+   "tag": "Pack of 3, 120 mm",
+   "model": "assets/fan_rota-w.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "1 800 RPM"
+    ],
+    [
+     "Airflow",
+     "65.64 CFM"
+    ],
+    [
+     "Noise",
+     "up to 28.87 dBA"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/tryx-rota-sl-argb-120mm-pack-3-white/best-deal/24157"
+    }
+   ]
+  },
+  {
+   "id": "fan-rota-wr-25277",
+   "kind": "fan",
+   "brand": "TRYX",
+   "name": "ROTA SL Reverse 3-pack, white",
+   "code": "F-R120R-AM3M-G0W",
+   "tag": "Pack of 3, 120 mm, reverse",
+   "model": "assets/fan_rota-wr.glb.gz",
+   "fits": {
+    "mm": 120,
+    "pack": 3,
+    "rev": 1,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "3 fans"
+    ],
+    [
+     "Fan size",
+     "120 x 120 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Airflow",
+     "68.44 CFM"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/tryx-rota-sl-argb-reverse-120mm-white-case-fan-3-pack/best-deal/25277"
+    }
+   ]
+  },
+  {
+   "id": "fan-lx140-wr-22308",
+   "kind": "fan",
+   "brand": "Corsair",
+   "name": "iCUE LINK LX140-R RGB Reverse, white",
+   "code": "CO-9051056-WW",
+   "tag": "Pack of 2, 140 mm, reverse",
+   "model": "assets/fan_lx140-wr.glb.gz",
+   "fits": {
+    "mm": 140,
+    "pack": 2,
+    "rev": 1,
+    "deep": 25,
+    "lit": true
+   },
+   "specs": [
+    [
+     "In the box",
+     "2 fans"
+    ],
+    [
+     "Fan size",
+     "140 x 140 x 25 mm"
+    ],
+    [
+     "Light",
+     "Colour changing"
+    ],
+    [
+     "Top speed",
+     "2 000 RPM"
+    ],
+    [
+     "Airflow",
+     "90.6 CFM"
+    ],
+    [
+     "Blades",
+     "Reversed, so the good side faces into the case while the fan pulls air in"
+    ]
+   ],
+   "note": "The Corsair iCUE LINK hub is in the box.",
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1799,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-icue-link-lx140-r-rgb-140mm-pwm-reverse-dual-fan-kit-white/best-deal/22308"
     }
    ]
   },

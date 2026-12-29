@@ -1,11 +1,13 @@
 // Build rules: what is picked, what fits, what it costs. No graphics in here, so it can be tested on its own.
 import { pick } from './offers.js';
 import { drives, freeKey, sata, needs, holds, bayText } from './bays.js';
+import { fanClash } from './fans.js';
 export const STEPS = [['case', 'Case'], ['board', 'Motherboard'], ['cpu', 'Processor'], ['cooler', 'Cooler'], ['ram', 'Memory'], ['gpu', 'Graphics card'], ['ssd', 'Storage'], ['psu', 'Power supply']];
 // not part of the PC itself, so the PC is complete without them
 export const DESK = [['monitor', 'Monitor'], ['keyboard', 'Keyboard'], ['mouse', 'Mouse']];
 // why a part cannot go into this build, or '' when it fits
-export function clash(p, build) {
+export function clash(p, build, zone) {
+  if (p.kind === 'fan') return fanClash(p, build.case, zone);
   const { case: c, board: b, cpu, gpu, ram, cooler, psu } = { ...build, [p.kind]: p };
   if (c && b && !c.fits.boards.includes(b.fits.form)) return p.kind === 'case' ? `Too small for your ${b.fits.form} board` : `${b.fits.form} board, too big for this case`;
   if (c && gpu?.fits.length && gpu.fits.length > c.fits.gpu) return `${gpu.fits.length} mm long, this case takes ${c.fits.gpu} mm`;
@@ -62,6 +64,7 @@ export const AISLES = {
   gpu: [['NVIDIA GeForce', 'RTX cards'], ['AMD Radeon', 'RX cards'], ['Intel Arc', 'Arc cards']],
   ssd: [['M.2 2280', 'The fastest. Plugs into the board'], ['M.2 2230', 'Short M.2 drives, 30 mm long'], ['2.5" drives', 'Slim SATA drives with a cable'], ['3.5" hard drives', 'The most space for the price']],
   psu: [['Up to 650 W', ''], ['700 to 850 W', ''], ['1000 to 1200 W', ''], ['1250 W and up', '']],
+  fan: [['Coloured light, black', 'The colours move and change'], ['Coloured light, white', 'The colours move and change'], ['One colour or no light', 'Calm and simple']],
   monitor: ['Lenovo', 'ASUS', 'Dell', 'ViewSonic', 'MSI', 'Samsung', 'LG', 'AOC', 'HP', 'Dahua'].map(b => [b, '']),
   keyboard: ['Logitech', 'Razer', 'SteelSeries', 'Marvo', 'Lorgar', 'Glorious', 'Apple', 'ASUS', 'Corsair', 'HP', 'AULA', 'Pulsar', 'Turtle Beach', 'Promate'].map(b => [b, '']),
   mouse: ['Logitech', 'Razer', 'SteelSeries', 'Pulsar', 'HP', 'Marvo', 'Corsair', 'ASUS', 'Turtle Beach', 'Dell', 'AULA', 'Gamdias', 'Lorgar', 'Promate', 'HyperX', 'Mad Catz', 'Roccat'].map(b => [b, ''])
@@ -81,6 +84,7 @@ const band = hz => HERTZ[[75, 120, 165, 210, 250, Infinity].findIndex(m => hz <=
 export const WAYS = { board: ['By size', FORMS], monitor: ['By Hz', HERTZ], keyboard: ['By size', KEYS], mouse: ['By size', MICE], ssd: ['By space', SPACE] };
 export function group(p, alt) {
   const f = p.fits, t = p.tag || '', n = p.name;
+  if (p.kind === 'fan') return [(p.specs || []).some(s => s[1] === 'Colour changing') ? `Coloured light, ${/white/i.test(n) ? 'white' : 'black'}` : 'One colour or no light', f.pack > 1 ? `Pack of ${f.pack}` : 'Single'];
   if (p.kind === 'monitor') return alt ? [band(f.hz), p.brand] : [p.brand, band(f.hz)];
   if (f.size && WAYS[p.kind]) return alt ? [f.size, p.brand] : [p.brand, f.size];
   if (p.kind === 'board') return alt ? [f.form, chipset(p)] : [chipset(p), f.form];

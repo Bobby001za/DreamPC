@@ -2,7 +2,7 @@
 export const drives = build => Object.keys(build).filter(k => /^ssd\d*$/.test(k) && build[k]).sort((a, b) => num(a) - num(b));
 const num = k => +k.slice(3) || 1;
 export const freeKey = build => { let n = 1; while (build[n > 1 ? 'ssd' + n : 'ssd']) n++; return n > 1 ? 'ssd' + n : 'ssd'; };
-export const kindOf = k => k.replace(/^ssd\d+$/, 'ssd');
+export const kindOf = k => k.replace(/^(ssd|fan)\d+$/, '$1');
 // M.2 drives sit on the board. Everything else is a SATA drive in a bay of the case.
 export const sata = p => p.kind === 'ssd' && !!p.fits.bay;
 // what this list of drives needs: [M.2 slots, SATA ports, 3.5" bays, 2.5" bays]
