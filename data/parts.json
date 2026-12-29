@@ -40690,6 +40690,2458 @@
    ]
   },
   {
+   "id": "kb-gmmk-compact-13638",
+   "kind": "keyboard",
+   "brand": "Glorious",
+   "name": "GMMK Compact",
+   "code": "GMMK-COMPACT-RGB",
+   "tag": "60%, wired, mechanical",
+   "model": "assets/kb_gmmk-compact-13638.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "293 x 103 x 44 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1349,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/glorious-gmmk-compact-modular-mechanical-keyboard/best-deal/13638"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-9-mini-16255",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex 9 Mini",
+   "code": "64837",
+   "tag": "60%, wired, linear optical",
+   "model": "assets/kb_apex-9-mini-16255.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Linear optical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "293 x 103 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-9-mini-rgb-gaming-keyboard/best-deal/16255"
+    }
+   ]
+  },
+  {
+   "id": "kb-huntsman-v3-pro-mini-20035",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "Huntsman V3 Pro Mini",
+   "code": "RZ03-04990100-R3M1",
+   "tag": "60%, analog optical",
+   "model": "assets/kb_huntsman-v3-pro-mini-20035.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Analog optical"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-huntsman-v3-pro-mini-60-keyboard/best-deal/20035"
+    }
+   ]
+  },
+  {
+   "id": "kb-g-pro-x-60-20988",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G PRO X 60",
+   "code": "920-011911",
+   "tag": "60%, wireless, tactile optical",
+   "model": "assets/kb_g-pro-x-60-20988.glb.gz",
+   "fits": {
+    "size": "60%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "60%"
+    ],
+    [
+     "Switches",
+     "Tactile optical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "290 x 103 x 39 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g-pro-x-60-lightspeed-gaming-keyboard-black/best-deal/20988"
+    }
+   ]
+  },
+  {
+   "id": "kb-titan-65-25239",
+   "kind": "keyboard",
+   "brand": "Marvo",
+   "name": "Titan 65",
+   "code": "KG984W",
+   "tag": "65%, wireless, linear mechanical",
+   "model": "assets/kb_titan-65-25239.glb.gz",
+   "fits": {
+    "size": "65%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "65%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "321 x 102 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 569,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-titan-65-tri-mode-mechanical-keyboard/best-deal/25239"
+    }
+   ]
+  },
+  {
+   "id": "kb-kbp70mw-pro-black-26688",
+   "kind": "keyboard",
+   "brand": "Lorgar",
+   "name": "KBP70MW Pro, black",
+   "code": "LRG-KBP70MW-BK-US",
+   "tag": "65%, wireless, linear mechanical",
+   "model": "assets/kb_kbp70mw-pro-black-26688.glb.gz",
+   "fits": {
+    "size": "65%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "65%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "322.3 x 116.8 x 40.5 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1049,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lorgar-kbp70mw-pro-wireless-mechanical-gaming-keyboard-black/best-deal/26688"
+    }
+   ]
+  },
+  {
+   "id": "kb-kbp70mw-pro-white-26719",
+   "kind": "keyboard",
+   "brand": "Lorgar",
+   "name": "KBP70MW Pro, white",
+   "code": "LRG-KBP70MW-WH-US",
+   "tag": "65%, wireless, linear mechanical",
+   "model": "assets/kb_kbp70mw-pro-white-26719.glb.gz",
+   "fits": {
+    "size": "65%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "65%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "322.3 x 116.8 x 40.5 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1099,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lorgar-kbp70mw-pro-wireless-mechanical-gaming-keyboard-white/best-deal/26719"
+    }
+   ]
+  },
+  {
+   "id": "kb-gmmk-pro-10802",
+   "kind": "keyboard",
+   "brand": "Glorious",
+   "name": "GMMK Pro",
+   "code": "GLO-GMMK-P75-RGB-B",
+   "tag": "75%, wired, mechanical",
+   "model": "assets/kb_gmmk-pro-10802.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "332 x 134.8 x 32 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/glorious-gmmk-pro-gaming-keyboard-black-slate/best-deal/10802"
+    }
+   ]
+  },
+  {
+   "id": "kb-blackwidow-v4-75-white-24099",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "BlackWidow V4 75%, white",
+   "code": "RZ03-05001700-R3M1",
+   "tag": "75%, wired, tactile mechanical",
+   "model": "assets/kb_blackwidow-v4-75-white-24099.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Tactile mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-blackwidow-v4-75-mechanical-gaming-keyboard-hot-swap-white/best-deal/24099"
+    }
+   ]
+  },
+  {
+   "id": "kb-blackwidow-v4-75-phantom-white-24371",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "BlackWidow V4 75%, Phantom White",
+   "code": "RZ03-05003500-R3M1",
+   "tag": "75%, wired, tactile mechanical",
+   "model": "assets/kb_blackwidow-v4-75-phantom-white-24371.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Tactile mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-blackwidow-v4-75-percent-phantom-white/best-deal/24371"
+    }
+   ]
+  },
+  {
+   "id": "kb-arma-kg936-24010",
+   "kind": "keyboard",
+   "brand": "Marvo",
+   "name": "Arma KG936",
+   "code": "KG936",
+   "tag": "75%, wired, linear mechanical",
+   "model": "assets/kb_arma-kg936-24010.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "323 x 136 x 36 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 349,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-arma-82-compact-mechanical-keyboard/best-deal/24010"
+    }
+   ]
+  },
+  {
+   "id": "kb-monka-sora-75-26451",
+   "kind": "keyboard",
+   "brand": "Marvo",
+   "name": "Monka Sora 75",
+   "code": "KG992W",
+   "tag": "75%, wireless, linear mechanical",
+   "model": "assets/kb_monka-sora-75-26451.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "332 x 141 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 719,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-kg992w-sora-75-wireless-gaming-keyboard/best-deal/26451"
+    }
+   ]
+  },
+  {
+   "id": "kb-ag75-pro-armor-silver-26847",
+   "kind": "keyboard",
+   "brand": "AULA",
+   "name": "AG75 Pro, Armor Silver",
+   "code": "AULA-AG75PRO-ARSL",
+   "tag": "75%, wired, magnetic",
+   "model": "assets/kb_ag75-pro-armor-silver-26847.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "319.8 x 143.8 x 42.1 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aula-ag75-pro-wired-magnetic-gaming-keyboard-armor-silver/best-deal/26847"
+    }
+   ]
+  },
+  {
+   "id": "kb-g316-x-75-27019",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G316 X 75",
+   "code": "920-014281",
+   "tag": "75%, wired, tactile mechanical",
+   "model": "assets/kb_g316-x-75-27019.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Tactile mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "327 x 140 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g316-x-75-gaming-keyboard-tactile-wired-black/best-deal/27019"
+    }
+   ]
+  },
+  {
+   "id": "kb-g512-x-75-26122",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G512 X 75",
+   "code": "920-013934",
+   "tag": "75%, wired, analog and mechanical",
+   "model": "assets/kb_g512-x-75-26122.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Analog and mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "330.2 x 155.2 x 46.6 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g512-x-75-tactile-gaming-keyboard-8k-pbt/best-deal/26122"
+    }
+   ]
+  },
+  {
+   "id": "kb-kbp7075w-pro-white-27029",
+   "kind": "keyboard",
+   "brand": "Lorgar",
+   "name": "KBP7075W Pro, white",
+   "code": "LRG-KBP7075W-WH-US-SN",
+   "tag": "75%, wireless, linear mechanical",
+   "model": "assets/kb_kbp7075w-pro-white-27029.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "327.6 x 138.6 x 42.35 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lorgar-kbp7075w-pro-wireless-mechanical-gaming-keyboard-white/best-deal/27029"
+    }
+   ]
+  },
+  {
+   "id": "kb-rog-azoth-extreme-27337",
+   "kind": "keyboard",
+   "brand": "ASUS",
+   "name": "ROG Azoth Extreme",
+   "code": "90MP03MA-BKUA01",
+   "tag": "75%, wireless, linear mechanical",
+   "model": "assets/kb_rog-azoth-extreme-27337.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "332 x 139 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 11199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-azoth-extreme-wireless-mechanical-keyboard-nx-snow/best-deal/27337"
+    }
+   ]
+  },
+  {
+   "id": "kb-mx-keys-mini-17040",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "MX Keys Mini",
+   "code": "920-010498",
+   "tag": "75%, wireless",
+   "model": "assets/kb_mx-keys-mini-17040.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2149,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-mx-keys-mini-compact-backlit-keyboard/best-deal/17040"
+    }
+   ]
+  },
+  {
+   "id": "kb-pebble-keys-2-k380s-white-20626",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "Pebble Keys 2 K380s, white",
+   "code": "920-011852",
+   "tag": "75%, wireless",
+   "model": "assets/kb_pebble-keys-2-k380s-white-20626.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "279 x 124 x 16 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-pebble-keys-2-keyboard-tonal-white/best-deal/20626"
+    }
+   ]
+  },
+  {
+   "id": "kb-pebble-keys-2-k380s-graphite-20627",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "Pebble Keys 2 K380s, graphite",
+   "code": "920-011851",
+   "tag": "75%, wireless",
+   "model": "assets/kb_pebble-keys-2-k380s-graphite-20627.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "279 x 124 x 16 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 549,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-pebble-keys-2-keyboard-tonal-graphite/best-deal/20627"
+    }
+   ]
+  },
+  {
+   "id": "kb-350-compact-24364",
+   "kind": "keyboard",
+   "brand": "HP",
+   "name": "350 Compact",
+   "code": "692S8AA",
+   "tag": "75%, wireless, plunger",
+   "model": "assets/kb_350-compact-24364.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Switches",
+     "Plunger"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "282.1 x 121.8 x 16 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-350-compact-wireless-keyboard-black/best-deal/24364"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-3-tkl-15148",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex 3 TKL",
+   "code": "64831",
+   "tag": "TKL (80%), wired",
+   "model": "assets/kb_apex-3-tkl-15148.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "364 x 150 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-3-tkl-rgb-gaming-keyboard/best-deal/15148"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-3-tkl-white-23537",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex 3 TKL, white",
+   "code": "64819",
+   "tag": "TKL (80%), wired",
+   "model": "assets/kb_apex-3-tkl-white-23537.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "364 x 150 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-3-tkl-rgb-gaming-keyboard-white/best-deal/23537"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-3-tkl-amethyst-26734",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex 3 TKL, Amethyst",
+   "code": "64951",
+   "tag": "TKL (80%), wired",
+   "model": "assets/kb_apex-3-tkl-amethyst-26734.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "364 x 150 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-3-tkl-gaming-keyboard-amethyst/best-deal/26734"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-9-tkl-16256",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex 9 TKL",
+   "code": "64847",
+   "tag": "TKL (80%), wired, linear optical",
+   "model": "assets/kb_apex-9-tkl-16256.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Linear optical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "355 x 128 x 42 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-9-tkl-rgb-gaming-keyboard/best-deal/16256"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-pro-tkl-wireless-2023-16587",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex Pro TKL Wireless (2023)",
+   "code": "64865",
+   "tag": "TKL (80%), wireless, adjustable magnetic",
+   "model": "assets/kb_apex-pro-tkl-wireless-2023-16587.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Adjustable magnetic"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "355 x 128 x 42 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-pro-tkl-rgb-wireless-keyboard/best-deal/16587"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-pro-tkl-gen-3-21850",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex Pro TKL Gen 3",
+   "code": "64740",
+   "tag": "TKL (80%), wired, adjustable magnetic",
+   "model": "assets/kb_apex-pro-tkl-gen-3-21850.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Adjustable magnetic"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "355 x 129 x 42 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-pro-tkl-gen-3-rgb-mechanical-gaming-keyboard/best-deal/21850"
+    }
+   ]
+  },
+  {
+   "id": "kb-g915-tkl-16556",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G915 TKL",
+   "code": "920-009503",
+   "tag": "TKL (80%), wireless, low profile tactile",
+   "model": "assets/kb_g915-tkl-16556.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Low profile tactile"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "368 x 150 x 22 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g915-tkl-wireless-rgb-mechanical-gaming-keyboard/best-deal/16556"
+    }
+   ]
+  },
+  {
+   "id": "kb-g515-tkl-22345",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G515 TKL",
+   "code": "920-012872",
+   "tag": "TKL (80%), wired, low profile tactile",
+   "model": "assets/kb_g515-tkl-22345.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Low profile tactile"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "368 x 150 x 22 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1899,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g515-tkl-lightspeed-wired-gaming-keyboard-black/best-deal/22345"
+    }
+   ]
+  },
+  {
+   "id": "kb-g515-rapid-tkl-25542",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G515 Rapid TKL",
+   "code": "920-013861",
+   "tag": "TKL (80%), wired, low profile analog",
+   "model": "assets/kb_g515-rapid-tkl-25542.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Low profile analog"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "354.75 x 146 x 22 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3249,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g515-rapid-tkl-wired-gaming-keyboard-analog-black/best-deal/25542"
+    }
+   ]
+  },
+  {
+   "id": "kb-g915-x-tkl-white-22478",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G915 X TKL, white",
+   "code": "920-012737",
+   "tag": "TKL (80%), wireless, low profile tactile",
+   "model": "assets/kb_g915-x-tkl-white-22478.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Low profile tactile"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "368 x 150 x 22.6 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g915-x-tkl-wireless-rgb-mechanical-gaming-keyboard-tactile-white/best-deal/22478"
+    }
+   ]
+  },
+  {
+   "id": "kb-g-pro-x-tkl-rapid-23559",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G PRO X TKL Rapid",
+   "code": "920-013233",
+   "tag": "TKL (80%), wired, magnetic analog",
+   "model": "assets/kb_g-pro-x-tkl-rapid-23559.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Magnetic analog"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "357 x 150 x 38 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g-pro-x-tkl-rapid-gaming-keyboard-black/best-deal/23559"
+    }
+   ]
+  },
+  {
+   "id": "kb-g-pro-x2-rapid-tkl-white-26960",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G PRO X2 Rapid TKL, white",
+   "code": "920-014097",
+   "tag": "TKL (80%), wired, magnetic analog",
+   "model": "assets/kb_g-pro-x2-rapid-tkl-white-26960.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Magnetic analog"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "363 x 143 x 38 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g-pro-x2-rapid-tkl-analog-gaming-keyboard-white/best-deal/26960"
+    }
+   ]
+  },
+  {
+   "id": "kb-huntsman-v3-pro-tkl-20040",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "Huntsman V3 Pro TKL",
+   "code": "RZ03-04980100-R3M1",
+   "tag": "TKL (80%), wired, analog optical",
+   "model": "assets/kb_huntsman-v3-pro-tkl-20040.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Analog optical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-huntsman-v3-pro-tkl-esports-gaming-keyboard/best-deal/20040"
+    }
+   ]
+  },
+  {
+   "id": "kb-huntsman-v3-pro-tkl-8khz-24375",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "Huntsman V3 Pro TKL 8KHz",
+   "code": "RZ03-05520100-R3M1",
+   "tag": "TKL (80%), wired, analog optical",
+   "model": "assets/kb_huntsman-v3-pro-tkl-8khz-24375.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Analog optical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-huntsman-v3-pro-tkl-8khz/best-deal/24375"
+    }
+   ]
+  },
+  {
+   "id": "kb-huntsman-v3-pro-tkl-8khz-white-26613",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "Huntsman V3 Pro TKL 8KHz, white",
+   "code": "RZ03-05521000-R3M1",
+   "tag": "TKL (80%), wired, analog optical",
+   "model": "assets/kb_huntsman-v3-pro-tkl-8khz-white-26613.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Analog optical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-huntsman-v3-pro-tkl-8khz-white-gaming-keyboard/best-deal/26613"
+    }
+   ]
+  },
+  {
+   "id": "kb-huntsman-v3-tkl-8khz-26606",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "Huntsman V3 TKL 8KHz",
+   "code": "RZ03-05750100-R3M1",
+   "tag": "TKL (80%), wired, analog optical",
+   "model": "assets/kb_huntsman-v3-tkl-8khz-26606.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Analog optical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-huntsman-v3-tenkeyless-8khz-gaming-keyboard/best-deal/26606"
+    }
+   ]
+  },
+  {
+   "id": "kb-huntsman-v3-pro-tkl-low-profile-26612",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "Huntsman V3 Pro TKL Low Profile",
+   "code": "RZ03-05850100-R3M1",
+   "tag": "TKL (80%), wired, low profile analog optical",
+   "model": "assets/kb_huntsman-v3-pro-tkl-low-profile-26612.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Low profile analog optical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-huntsman-v3-pro-low-profile-tkl-8khz-gaming-keyboard/best-deal/26612"
+    }
+   ]
+  },
+  {
+   "id": "kb-k55-core-tkl-25261",
+   "kind": "keyboard",
+   "brand": "Corsair",
+   "name": "K55 CORE TKL",
+   "code": "CH-9216065-NA",
+   "tag": "TKL (80%), wired, rubber dome",
+   "model": "assets/kb_k55-core-tkl-25261.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Rubber dome"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 675,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-k55-core-tkl-rgb-tenkeyless/best-deal/25261"
+    }
+   ]
+  },
+  {
+   "id": "kb-kg980b-20108",
+   "kind": "keyboard",
+   "brand": "Marvo",
+   "name": "KG980B",
+   "code": "KG980B-EN-B",
+   "tag": "TKL (80%), wired, mechanical",
+   "model": "assets/kb_kg980b-20108.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "371 x 155.5 x 39.6 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-kg980b-en-b-wired-mechanical-gaming-keyboard/best-deal/20108"
+    }
+   ]
+  },
+  {
+   "id": "kb-pcmk-3-he-tkl-26788",
+   "kind": "keyboard",
+   "brand": "Pulsar",
+   "name": "PCMK 3 HE TKL",
+   "code": "PCMK3HE801",
+   "tag": "TKL (80%), wired, magnetic",
+   "model": "assets/kb_pcmk-3-he-tkl-26788.glb.gz",
+   "fits": {
+    "size": "TKL (80%)",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "TKL (80%)"
+    ],
+    [
+     "Switches",
+     "Magnetic"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "355 x 127 x 37 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-pcmk-3-he-tkl-magnetic-gaming-keyboard-black/best-deal/26788"
+    }
+   ]
+  },
+  {
+   "id": "kb-titan-98-25241",
+   "kind": "keyboard",
+   "brand": "Marvo",
+   "name": "Titan 98",
+   "code": "KG986W",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_titan-98-25241.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "409 x 142 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-titan-98-tri-mode-mechanical-keyboard/best-deal/25241"
+    }
+   ]
+  },
+  {
+   "id": "kb-g316-x-98-26138",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G316 X 98",
+   "code": "920-014195",
+   "tag": "98%, wired, tactile mechanical",
+   "model": "assets/kb_g316-x-98-26138.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Tactile mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "384 x 140 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g316-x-98-gaming-keyboard-tactile-wired/best-deal/26138"
+    }
+   ]
+  },
+  {
+   "id": "kb-g316-x-98-white-26139",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G316 X 98, white",
+   "code": "920-014231",
+   "tag": "98%, wired, tactile mechanical",
+   "model": "assets/kb_g316-x-98-white-26139.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Tactile mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "384 x 140 x 40 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g316x-98-tactile-wired-gaming-keyboard/best-deal/26139"
+    }
+   ]
+  },
+  {
+   "id": "kb-monka-sora-98-26452",
+   "kind": "keyboard",
+   "brand": "Marvo",
+   "name": "Monka Sora 98",
+   "code": "KG993W",
+   "tag": "98%, wireless, linear mechanical",
+   "model": "assets/kb_monka-sora-98-26452.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "409 x 143 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 849,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-kg993w-tri-mode-wireless-gaming-keyboard/best-deal/26452"
+    }
+   ]
+  },
+  {
+   "id": "kb-k250-23570",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "K250",
+   "code": "920-013451",
+   "tag": "98%, wireless",
+   "model": "assets/kb_k250-23570.glb.gz",
+   "fits": {
+    "size": "98%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "98%"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-k250-bluetooth-keyboard/best-deal/23570"
+    }
+   ]
+  },
+  {
+   "id": "kb-k400-plus-3293",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "K400 Plus",
+   "code": "920-007145-SN",
+   "tag": "75%, wireless",
+   "model": "assets/kb_k400-plus-3293.glb.gz",
+   "fits": {
+    "size": "75%",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "75%"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "354.3 x 139.9 x 23.5 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 479,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-k400-plus-wireless-touch-keyboard/best-deal/3293"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-7-7828",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex 7",
+   "code": "SS64636",
+   "tag": "Full size, wired, mechanical",
+   "model": "assets/kb_apex-7-7828.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-7-rgb-mechanical-keyboard-ss64636/best-deal/7828"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-5-8603",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex 5",
+   "code": "64532-SN",
+   "tag": "Full size, wired, hybrid mechanical",
+   "model": "assets/kb_apex-5-8603.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Hybrid mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "442.8 x 139.2 x 40.5 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-5-mechanical-gaming-keyboard/best-deal/8603"
+    }
+   ]
+  },
+  {
+   "id": "kb-apex-pro-gen-3-21849",
+   "kind": "keyboard",
+   "brand": "SteelSeries",
+   "name": "Apex Pro Gen 3",
+   "code": "64660",
+   "tag": "Full size, wired, adjustable magnetic",
+   "model": "assets/kb_apex-pro-gen-3-21849.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Adjustable magnetic"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "437 x 139 x 41 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-apex-pro-gen-3-64660/best-deal/21849"
+    }
+   ]
+  },
+  {
+   "id": "kb-g213-prodigy-3083",
+   "kind": "keyboard",
+   "brand": "Logitech",
+   "name": "G213 Prodigy",
+   "code": "920-008093",
+   "tag": "Full size, wired, rubber dome",
+   "model": "assets/kb_g213-prodigy-3083.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Rubber dome"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 739,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g213-prodigy-gaming-keyboard/best-deal/3083"
+    }
+   ]
+  },
+  {
+   "id": "kb-huntsman-v2-analog-11292",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "Huntsman V2 Analog",
+   "code": "RZ03-03610100-R3M1",
+   "tag": "Full size, wired, analog optical",
+   "model": "assets/kb_huntsman-v2-analog-11292.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Analog optical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-huntsman-v2-analog-gaming-keyboard/best-deal/11292"
+    }
+   ]
+  },
+  {
+   "id": "kb-huntsman-v3-pro-8khz-24376",
+   "kind": "keyboard",
+   "brand": "Razer",
+   "name": "Huntsman V3 Pro 8KHz",
+   "code": "RZ03-05530100-R3M1",
+   "tag": "Full size, wired, analog optical",
+   "model": "assets/kb_huntsman-v3-pro-8khz-24376.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Analog optical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 5599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-huntsman-v3-pro-8khz-analog-keyboard/best-deal/24376"
+    }
+   ]
+  },
+  {
+   "id": "kb-vulcan-ii-white-25509",
+   "kind": "keyboard",
+   "brand": "Turtle Beach",
+   "name": "Vulcan II, white",
+   "code": "TBK-1002-11-US",
+   "tag": "Full size, wired, linear mechanical",
+   "model": "assets/kb_vulcan-ii-white-25509.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Linear mechanical"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "463 x 152 x 33 mm"
+    ],
+    [
+     "Lighting",
+     "Backlit keys"
+    ],
+    [
+     "In the box",
+     "Wrist rest"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/turtle-beach-vulcan-ii-white-keyboard/best-deal/25509"
+    }
+   ]
+  },
+  {
+   "id": "kb-kb005-21337",
+   "kind": "keyboard",
+   "brand": "Marvo",
+   "name": "KB005",
+   "code": "KB005",
+   "tag": "Full size, wired, membrane",
+   "model": "assets/kb_kb005-21337.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": true
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Membrane"
+    ],
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Size",
+     "440 x 140 x 32 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 159,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-kb005-104-keys-office-keyboard/best-deal/21337"
+    }
+   ]
+  },
+  {
+   "id": "kb-prokeys-x2-24857",
+   "kind": "keyboard",
+   "brand": "Promate",
+   "name": "ProKeys-X2",
+   "code": "PROKEYS-X2.EN",
+   "tag": "Full size, wireless, scissor",
+   "model": "assets/kb_prokeys-x2-24857.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Switches",
+     "Scissor"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/promate-prokeys-x2-wireless-keyboard/best-deal/24857"
+    }
+   ]
+  },
+  {
+   "id": "kb-magic-keyboard-with-touch-id-white-25824",
+   "kind": "keyboard",
+   "brand": "Apple",
+   "name": "Magic Keyboard with Touch ID, white keys",
+   "code": "MXK73Z/A",
+   "tag": "Full size, wireless",
+   "model": "assets/kb_magic-keyboard-with-touch-id-white-25824.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "418.7 x 114.9 x 10.9 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3899,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/apple-magic-wireless-touch-id-keyboard-white/best-deal/25824"
+    }
+   ]
+  },
+  {
+   "id": "kb-magic-keyboard-with-touch-id-black-25825",
+   "kind": "keyboard",
+   "brand": "Apple",
+   "name": "Magic Keyboard with Touch ID, black keys",
+   "code": "MXK83Z/A",
+   "tag": "Full size, wireless",
+   "model": "assets/kb_magic-keyboard-with-touch-id-black-25825.glb.gz",
+   "fits": {
+    "size": "Full size",
+    "wired": false
+   },
+   "specs": [
+    [
+     "Layout",
+     "Full size"
+    ],
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Size",
+     "418.7 x 114.9 x 10.9 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/apple-magic-wireless-touchid-keyboard-black/best-deal/25825"
+    }
+   ]
+  },
+  {
    "id": "lenovo-l24-4e",
    "kind": "monitor",
    "brand": "Lenovo",
@@ -46126,6 +48578,4523 @@
      "stock": "In stock",
      "ok": true,
      "url": "https://www.evetech.co.za/dahua-lm49-49-dqhd-curved-gaming-monitor/best-deal/26378"
+    }
+   ]
+  },
+  {
+   "id": "ms-g502-hero-5323",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G502 Hero",
+   "code": "910-005471",
+   "tag": "Wired, 25 600 DPI",
+   "model": "assets/ms_g502-hero-5323.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "25 600 DPI"
+    ],
+    [
+     "Buttons",
+     "11"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g502-hero-gaming-mouse/best-deal/5323"
+    }
+   ]
+  },
+  {
+   "id": "ms-g102-lightsync-black-8917",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G102 Lightsync, black",
+   "code": "910-005823-SN",
+   "tag": "Wired, 8 000 DPI, 85 g",
+   "model": "assets/ms_g102-lightsync-black-8917.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 85
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Weight",
+     "85 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "116.6 x 62.1 x 38.2 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 310,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g102-lightsync-rgb-gaming-mouse-black/best-deal/8917"
+    }
+   ]
+  },
+  {
+   "id": "ms-g203-lightsync-white-25907",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G203 Lightsync, white",
+   "code": "910-005797",
+   "tag": "Wired, 8 000 DPI, 85 g",
+   "model": "assets/ms_g203-lightsync-white-25907.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 85
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Weight",
+     "85 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "116.6 x 62.1 x 38.2 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 329,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g203-lightsync-wired-gaming-mouse-white-8k-dpi/best-deal/25907"
+    }
+   ]
+  },
+  {
+   "id": "ms-g203-lightsync-black-24062",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G203 Lightsync, black",
+   "code": "910-005796",
+   "tag": "Wired, 8 000 DPI, 85 g",
+   "model": "assets/ms_g203-lightsync-black-24062.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 85
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Weight",
+     "85 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "116.6 x 62.1 x 38.2 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 319,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g203-lightsync-wired-rgb-gaming-mouse/best-deal/24062"
+    }
+   ]
+  },
+  {
+   "id": "ms-g309-lightspeed-21422",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G309 Lightspeed",
+   "code": "910-007200",
+   "tag": "Wireless, 25 600 DPI, 86 g",
+   "model": "assets/ms_g309-lightspeed-21422.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 86
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "25 600 DPI"
+    ],
+    [
+     "Weight",
+     "86 g"
+    ],
+    [
+     "Size",
+     "120 x 64 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g309-lightspeed-wireless-mouse-black/best-deal/21422"
+    }
+   ]
+  },
+  {
+   "id": "ms-g-pro-x-superlight-2-black-19018",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G PRO X Superlight 2, black",
+   "code": "910-006631",
+   "tag": "Wireless, 44 000 DPI, 60 g",
+   "model": "assets/ms_g-pro-x-superlight-2-black-19018.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 60
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "44 000 DPI"
+    ],
+    [
+     "Weight",
+     "60 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "125 x 63.5 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g-pro-x-superlight-2-lightspeed-wireless-gaming-mouse-910-006631/best-deal/19018"
+    }
+   ]
+  },
+  {
+   "id": "ms-g-pro-x-superlight-2-white-19019",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G PRO X Superlight 2, white",
+   "code": "910-006639",
+   "tag": "Wireless, 44 000 DPI, 60 g",
+   "model": "assets/ms_g-pro-x-superlight-2-white-19019.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 60
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "44 000 DPI"
+    ],
+    [
+     "Weight",
+     "60 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "125 x 63.5 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2899,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g-pro-x-superlight-2-wireless-gaming-mouse-white/best-deal/19019"
+    }
+   ]
+  },
+  {
+   "id": "ms-g-pro-x-superlight-2c-24659",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G PRO X Superlight 2c",
+   "code": "910-007532",
+   "tag": "Wireless, 44 000 DPI, 51 g",
+   "model": "assets/ms_g-pro-x-superlight-2c-24659.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 51
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "44 000 DPI"
+    ],
+    [
+     "Weight",
+     "51 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "118.4 x 61.4 x 38.5 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g-pro-x-superlight-2c-wireless-mouse-black/best-deal/24659"
+    }
+   ]
+  },
+  {
+   "id": "ms-g-pro-x-superlight-2-se-24660",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G PRO X Superlight 2 SE",
+   "code": "910-007553",
+   "tag": "Wireless, 44 000 DPI, 60 g",
+   "model": "assets/ms_g-pro-x-superlight-2-se-24660.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 60
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "44 000 DPI"
+    ],
+    [
+     "Weight",
+     "60 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "125 x 63.5 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g-pro-x-superlight-se-wireless-mouse/best-deal/24660"
+    }
+   ]
+  },
+  {
+   "id": "ms-g-pro-x-superlight-2-dex-24661",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G PRO X Superlight 2 DEX",
+   "code": "910-007358",
+   "tag": "Wireless, 44 000 DPI, 60 g",
+   "model": "assets/ms_g-pro-x-superlight-2-dex-24661.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 60
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "44 000 DPI"
+    ],
+    [
+     "Weight",
+     "60 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "125.8 x 67.7 x 43.9 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2899,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g-pro-x-superlight-2-dex-wireless-gaming-mouse-black-910-007358/best-deal/24661"
+    }
+   ]
+  },
+  {
+   "id": "ms-g-pro-2-lightspeed-black-22490",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G PRO 2 Lightspeed, black",
+   "code": "910-007296",
+   "tag": "Wireless, 44 000 DPI, 80 g",
+   "model": "assets/ms_g-pro-2-lightspeed-black-22490.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 80
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "44 000 DPI"
+    ],
+    [
+     "Weight",
+     "80 g"
+    ],
+    [
+     "Size",
+     "125 x 63.5 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2399,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-pro-2-lightspeed-wireless-mouse/best-deal/22490"
+    }
+   ]
+  },
+  {
+   "id": "ms-g-pro-2-lightspeed-white-22491",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "G PRO 2 Lightspeed, white",
+   "code": "910-007303",
+   "tag": "Wireless, 44 000 DPI, 80 g",
+   "model": "assets/ms_g-pro-2-lightspeed-white-22491.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 80
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "44 000 DPI"
+    ],
+    [
+     "Weight",
+     "80 g"
+    ],
+    [
+     "Size",
+     "125 x 63.5 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-g-pro-2-lightspeed-wireless-gaming-mouse-white-not-specified/best-deal/22491"
+    }
+   ]
+  },
+  {
+   "id": "ms-mx-master-4-developer-edition-27570",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "MX Master 4, Developer Edition",
+   "code": "910-008020",
+   "tag": "Wireless, 8 000 DPI, 150 g",
+   "model": "assets/ms_mx-master-4-developer-edition-27570.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 150
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Weight",
+     "150 g"
+    ],
+    [
+     "Buttons",
+     "8"
+    ],
+    [
+     "Size",
+     "128.15 x 88.35 x 50.8 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2399,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-mx-master-4-wireless-mouse-developer-edition/best-deal/27570"
+    }
+   ]
+  },
+  {
+   "id": "ms-mx-master-4-creator-edition-27571",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "MX Master 4, Creator Edition",
+   "code": "910-008021",
+   "tag": "Wireless, 8 000 DPI, 150 g",
+   "model": "assets/ms_mx-master-4-creator-edition-27571.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 150
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Weight",
+     "150 g"
+    ],
+    [
+     "Buttons",
+     "8"
+    ],
+    [
+     "Size",
+     "128.15 x 88.35 x 50.8 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2399,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-mx-master-4-wireless-mouse-creator-edition/best-deal/27571"
+    }
+   ]
+  },
+  {
+   "id": "ms-lift-vertical-white-17277",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "Lift Vertical, white",
+   "code": "910-006475",
+   "tag": "Wireless, 4 000 DPI",
+   "model": "assets/ms_lift-vertical-white-17277.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1249,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-lift-vertical-ergonomic-gaming-mouse-white/best-deal/17277"
+    }
+   ]
+  },
+  {
+   "id": "ms-lift-vertical-graphite-17278",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "Lift Vertical, graphite",
+   "code": "910-006473",
+   "tag": "Wireless, 4 000 DPI, 125 g",
+   "model": "assets/ms_lift-vertical-graphite-17278.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 125
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "125 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "108 x 70 x 71 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1229,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-lift-vertical-ergonomic-mouse-910-006473-graphite/best-deal/17278"
+    }
+   ]
+  },
+  {
+   "id": "ms-signature-m650-graphite-17272",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "Signature M650, graphite",
+   "code": "910-006253",
+   "tag": "Wireless, 4 000 DPI, 101.4 g",
+   "model": "assets/ms_signature-m650-graphite-17272.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 101.4
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "101.4 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "108.2 x 61 x 38.8 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-signature-m650-wireless-mouse-graphite/best-deal/17272"
+    }
+   ]
+  },
+  {
+   "id": "ms-signature-m650-rose-17273",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "Signature M650, rose",
+   "code": "910-006254",
+   "tag": "Wireless, 4 000 DPI, 101.4 g",
+   "model": "assets/ms_signature-m650-rose-17273.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 101.4
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "101.4 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "108.2 x 61 x 38.8 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 539,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-signature-m650-wireless-mouse-rose/best-deal/17273"
+    }
+   ]
+  },
+  {
+   "id": "ms-signature-m650-off-white-17274",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "Signature M650, off-white",
+   "code": "910-006255",
+   "tag": "Wireless, 4 000 DPI, 101.4 g",
+   "model": "assets/ms_signature-m650-off-white-17274.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 101.4
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "101.4 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "108.2 x 61 x 38.8 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-signature-m650-wireless-mouse-off-white/best-deal/17274"
+    }
+   ]
+  },
+  {
+   "id": "ms-m240-silent-graphite-21178",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "M240 Silent, graphite",
+   "code": "910-007119",
+   "tag": "Wireless, 4 000 DPI, 73.8 g",
+   "model": "assets/ms_m240-silent-graphite-21178.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 73.8
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "73.8 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "99 x 60 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 279,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-m240-silent-bluetooth-mouse-graphite/best-deal/21178"
+    }
+   ]
+  },
+  {
+   "id": "ms-m240-silent-off-white-21179",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "M240 Silent, off-white",
+   "code": "910-007120",
+   "tag": "Wireless, 4 000 DPI, 73.8 g",
+   "model": "assets/ms_m240-silent-off-white-21179.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 73.8
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "73.8 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "99 x 60 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 289,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-m240-silent-bluetooth-mouse-off-white/best-deal/21179"
+    }
+   ]
+  },
+  {
+   "id": "ms-m240-silent-rose-23798",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "M240 Silent, rose",
+   "code": "910-007121",
+   "tag": "Wireless, 4 000 DPI, 73.8 g",
+   "model": "assets/ms_m240-silent-rose-23798.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 73.8
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "73.8 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "99 x 60 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 289,
+     "stock": "OutOfStock",
+     "ok": false,
+     "url": "https://www.evetech.co.za/logitech-m240-silent-bluetooth-mouse-rose/best-deal/23798"
+    }
+   ]
+  },
+  {
+   "id": "ms-m196-graphite-22120",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "M196, graphite",
+   "code": "910-007459",
+   "tag": "Wireless, 1 000 DPI, 76 g",
+   "model": "assets/ms_m196-graphite-22120.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 76
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 000 DPI"
+    ],
+    [
+     "Weight",
+     "76 g"
+    ],
+    [
+     "Size",
+     "100 x 60 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 179,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-m196-wireless-bluetooth-mouse-graphite/best-deal/22120"
+    }
+   ]
+  },
+  {
+   "id": "ms-m196-off-white-22378",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "M196, off-white",
+   "code": "910-007460",
+   "tag": "Wireless, 1 000 DPI, 76 g",
+   "model": "assets/ms_m196-off-white-22378.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 76
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 000 DPI"
+    ],
+    [
+     "Weight",
+     "76 g"
+    ],
+    [
+     "Size",
+     "100 x 60 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 179,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-m196-wireless-bluetooth-mouse-off-white/best-deal/22378"
+    }
+   ]
+  },
+  {
+   "id": "ms-pebble-mouse-2-m350s-23327",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "Pebble Mouse 2 M350s",
+   "code": "910-007015",
+   "tag": "Wireless, 4 000 DPI, 76 g",
+   "model": "assets/ms_pebble-mouse-2-m350s-23327.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 76
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "76 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "106.7 x 58.7 x 26.62 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 389,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-pebble-mouse-2-m350s-tonal-graphite/best-deal/23327"
+    }
+   ]
+  },
+  {
+   "id": "ms-m171-black-4722",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "M171, black",
+   "code": "910-004424-SN",
+   "tag": "Wireless, 1 000 DPI, 70.5 g",
+   "model": "assets/ms_m171-black-4722.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 70.5
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 000 DPI"
+    ],
+    [
+     "Weight",
+     "70.5 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "97.7 x 61.5 x 35.2 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 159,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-m171-wireless-mouse-black/best-deal/4722"
+    }
+   ]
+  },
+  {
+   "id": "ms-m171-white-20727",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "M171, white",
+   "code": "910-006867",
+   "tag": "Wireless, 1 000 DPI",
+   "model": "assets/ms_m171-white-20727.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 000 DPI"
+    ],
+    [
+     "Buttons",
+     "3"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 169,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-m171-wireless-mouse-white/best-deal/20727"
+    }
+   ]
+  },
+  {
+   "id": "ms-m185-red-22671",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "M185, red",
+   "code": "910-002237-SN",
+   "tag": "Wireless, 1 000 DPI",
+   "model": "assets/ms_m185-red-22671.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 000 DPI"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 179,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-m185-wireless-mouse-red-2-4ghz/best-deal/22671"
+    }
+   ]
+  },
+  {
+   "id": "ms-m90-23555",
+   "kind": "mouse",
+   "brand": "Logitech",
+   "name": "M90",
+   "code": "910-001793",
+   "tag": "Wired, 1 000 DPI, 81 g",
+   "model": "assets/ms_m90-23555.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 81
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "1 000 DPI"
+    ],
+    [
+     "Weight",
+     "81 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 69,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/logitech-m90-wired-mouse-1000-dpi/best-deal/23555"
+    }
+   ]
+  },
+  {
+   "id": "ms-deathadder-essential-5553",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "DeathAdder Essential",
+   "code": "RZ01-03850100-R3M1",
+   "tag": "Wired, 6 400 DPI, 96 g",
+   "model": "assets/ms_deathadder-essential-5553.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 96
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "6 400 DPI"
+    ],
+    [
+     "Weight",
+     "96 g"
+    ],
+    [
+     "Buttons",
+     "5"
+    ],
+    [
+     "Size",
+     "127 x 61.7 x 42.7 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 899,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-deathadder-essential-gaming-mouse/best-deal/5553"
+    }
+   ]
+  },
+  {
+   "id": "ms-deathadder-v2-x-hyperspeed-13369",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "DeathAdder V2 X HyperSpeed",
+   "code": "RZ01-04130100-R3G1",
+   "tag": "Wireless, 14 000 DPI, 103 g",
+   "model": "assets/ms_deathadder-v2-x-hyperspeed-13369.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 103
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "14 000 DPI"
+    ],
+    [
+     "Weight",
+     "103 g"
+    ],
+    [
+     "Buttons",
+     "7"
+    ],
+    [
+     "Size",
+     "127 x 70.1 x 42.7 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-deathadder-v2-x-hyperspeed-wireless-mouse/best-deal/13369"
+    }
+   ]
+  },
+  {
+   "id": "ms-deathadder-v3-hyperspeed-23920",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "DeathAdder V3 HyperSpeed",
+   "code": "RZ01-05140100-R3G1",
+   "tag": "Wireless, 26 000 DPI, 55 g",
+   "model": "assets/ms_deathadder-v3-hyperspeed-23920.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 55
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "55 g"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2349,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-deathadder-v3-hyperspeed-wireless-gaming-mouse-black/best-deal/23920"
+    }
+   ]
+  },
+  {
+   "id": "ms-deathadder-v3-pro-24386",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "DeathAdder V3 Pro",
+   "code": "RZ01-04630300-R3WL",
+   "tag": "Wireless, 30 000 DPI, 63 g",
+   "model": "assets/ms_deathadder-v3-pro-24386.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 63
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "30 000 DPI"
+    ],
+    [
+     "Weight",
+     "63 g"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2899,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-deathadder-v3-pro-hyperpolling-black/best-deal/24386"
+    }
+   ]
+  },
+  {
+   "id": "ms-viper-v3-hyperspeed-20020",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "Viper V3 HyperSpeed",
+   "code": "RZ01-04910100-R3M1",
+   "tag": "Wireless, 30 000 DPI, 82 g",
+   "model": "assets/ms_viper-v3-hyperspeed-20020.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 82
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "30 000 DPI"
+    ],
+    [
+     "Weight",
+     "82 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "127.1 x 63.9 x 39.9 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-viper-v3-hyperspeed-wireless-esports-gaming-mouse/best-deal/20020"
+    }
+   ]
+  },
+  {
+   "id": "ms-viper-v3-pro-white-21794",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "Viper V3 Pro, white",
+   "code": "RZ01-05120100-R3G1",
+   "tag": "Wireless, 35 000 DPI, 54 g",
+   "model": "assets/ms_viper-v3-pro-white-21794.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 54
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "35 000 DPI"
+    ],
+    [
+     "Weight",
+     "54 g"
+    ],
+    [
+     "Size",
+     "127.1 x 63.9 x 39.9 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-viper-v3-pro-hyperspeed-wireless-mouse/best-deal/21794"
+    }
+   ]
+  },
+  {
+   "id": "ms-cobra-18587",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "Cobra",
+   "code": "RZ01-04650100-R3M1",
+   "tag": "Wired, 8 500 DPI, 58 g",
+   "model": "assets/ms_cobra-18587.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 58
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 500 DPI"
+    ],
+    [
+     "Weight",
+     "58 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "119.6 x 62.5 x 38.1 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-cobra-wired-gaming-mouse/best-deal/18587"
+    }
+   ]
+  },
+  {
+   "id": "ms-orochi-v2-white-15429",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "Orochi V2, white",
+   "code": "RZ01-03730400-R3G1",
+   "tag": "Wireless, 18 000 DPI",
+   "model": "assets/ms_orochi-v2-white-15429.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-orochi-v2-wireless-gaming-mouse-white/best-deal/15429"
+    }
+   ]
+  },
+  {
+   "id": "ms-orochi-v2-18k-black-26604",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "Orochi V2 18K, black",
+   "code": "RZ01-05690100-R3M1",
+   "tag": "Wireless, 18 000 DPI",
+   "model": "assets/ms_orochi-v2-18k-black-26604.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "108 x 62.6 x 38.5 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1349,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-orochi-v2-2026-wireless-gaming-mouse-black/best-deal/26604"
+    }
+   ]
+  },
+  {
+   "id": "ms-orochi-v2-18k-quartz-26607",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "Orochi V2 18K, Quartz",
+   "code": "RZ01-05690300-R3M1",
+   "tag": "Wireless, 18 000 DPI",
+   "model": "assets/ms_orochi-v2-18k-quartz-26607.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1349,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-orochi-v2-2026-quartz-wireless-gaming-mouse/best-deal/26607"
+    }
+   ]
+  },
+  {
+   "id": "ms-naga-v2-hyperspeed-17488",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "Naga V2 HyperSpeed",
+   "code": "RZ01-03600100-R3G1",
+   "tag": "Wireless, 30 000 DPI, 95 g",
+   "model": "assets/ms_naga-v2-hyperspeed-17488.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 95
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "30 000 DPI"
+    ],
+    [
+     "Weight",
+     "95 g"
+    ],
+    [
+     "Buttons",
+     "19"
+    ],
+    [
+     "Size",
+     "119.5 x 75 x 43.5 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-naga-v2-hyperspeed-wireless-mmo-mouse/best-deal/17488"
+    }
+   ]
+  },
+  {
+   "id": "ms-basilisk-v4-hyperspeed-white-27038",
+   "kind": "mouse",
+   "brand": "Razer",
+   "name": "Basilisk V4 HyperSpeed, white",
+   "code": "RZ01-05680200-R3M1",
+   "tag": "Wireless, 33 000 DPI, 95 g",
+   "model": "assets/ms_basilisk-v4-hyperspeed-white-27038.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 95
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "33 000 DPI"
+    ],
+    [
+     "Weight",
+     "95 g"
+    ],
+    [
+     "Buttons",
+     "10"
+    ],
+    [
+     "Size",
+     "127.5 x 75.8 x 42.7 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/razer-basilisk-v4-hyperspeed-wireless-gaming-mouse-white/best-deal/27038"
+    }
+   ]
+  },
+  {
+   "id": "ms-rival-3-wireless-11368",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Rival 3 Wireless",
+   "code": "62521",
+   "tag": "Wireless, 18 000 DPI, 106 g",
+   "model": "assets/ms_rival-3-wireless-11368.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 106
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Weight",
+     "106 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-rival-3-wireless-gaming-mouse/best-deal/11368"
+    }
+   ]
+  },
+  {
+   "id": "ms-rival-3-gen-2-black-23332",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Rival 3 Gen 2, black",
+   "code": "62515",
+   "tag": "Wired, 8 500 DPI, 77 g",
+   "model": "assets/ms_rival-3-gen-2-black-23332.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 77
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 500 DPI"
+    ],
+    [
+     "Weight",
+     "77 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "120.6 x 67 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 549,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-rival-3-gen-2-gaming-mouse-black/best-deal/23332"
+    }
+   ]
+  },
+  {
+   "id": "ms-rival-3-gen-2-white-23333",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Rival 3 Gen 2, white",
+   "code": "62516",
+   "tag": "Wired, 8 500 DPI, 77 g",
+   "model": "assets/ms_rival-3-gen-2-white-23333.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 77
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 500 DPI"
+    ],
+    [
+     "Weight",
+     "77 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "120.6 x 67 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-rival-3-gen-2-gaming-mouse-white/best-deal/23333"
+    }
+   ]
+  },
+  {
+   "id": "ms-rival-3-wireless-gen-2-black-24905",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Rival 3 Wireless Gen 2, black",
+   "code": "62523",
+   "tag": "Wireless, 18 000 DPI, 106 g",
+   "model": "assets/ms_rival-3-wireless-gen-2-black-24905.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 106
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Weight",
+     "106 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "120.61 x 67.05 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-rival-3-wireless-gen-2-black-gaming-mouse/best-deal/24905"
+    }
+   ]
+  },
+  {
+   "id": "ms-rival-3-wireless-gen-2-white-24631",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Rival 3 Wireless Gen 2, white",
+   "code": "62524",
+   "tag": "Wireless, 18 000 DPI, 106 g",
+   "model": "assets/ms_rival-3-wireless-gen-2-white-24631.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 106
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Weight",
+     "106 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "120.61 x 67.05 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-rival-3-gen-2-wireless-mouse/best-deal/24631"
+    }
+   ]
+  },
+  {
+   "id": "ms-rival-3-wireless-gen-2-lavender-23336",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Rival 3 Wireless Gen 2, Lavender",
+   "code": "62525",
+   "tag": "Wireless, 106 g",
+   "model": "assets/ms_rival-3-wireless-gen-2-lavender-23336.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 106
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Weight",
+     "106 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "120.61 x 67.05 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-rival-3-gen-2-wireless-gaming-mouse-lavender/best-deal/23336"
+    }
+   ]
+  },
+  {
+   "id": "ms-rival-3-wireless-gen-2-aqua-23337",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Rival 3 Wireless Gen 2, Aqua",
+   "code": "62526",
+   "tag": "Wireless, 18 000 DPI, 106 g",
+   "model": "assets/ms_rival-3-wireless-gen-2-aqua-23337.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 106
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Weight",
+     "106 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "120.61 x 67.05 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-rival-3-gen-2-wireless-gaming-mouse-aqua/best-deal/23337"
+    }
+   ]
+  },
+  {
+   "id": "ms-aerox-3-wireless-onyx-15152",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Aerox 3 Wireless, Onyx",
+   "code": "62612",
+   "tag": "Wireless, 18 000 DPI, 68 g",
+   "model": "assets/ms_aerox-3-wireless-onyx-15152.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 68
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Weight",
+     "68 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-aerox-3-wireless-rgb-gaming-mouse/best-deal/15152"
+    }
+   ]
+  },
+  {
+   "id": "ms-aerox-3-onyx-19389",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Aerox 3, Onyx",
+   "code": "62611",
+   "tag": "Wired, 8 500 DPI, 59 g",
+   "model": "assets/ms_aerox-3-onyx-19389.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 59
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 500 DPI"
+    ],
+    [
+     "Weight",
+     "59 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-aerox-3-2022-gaming-mouse-onyx/best-deal/19389"
+    }
+   ]
+  },
+  {
+   "id": "ms-aerox-3-snow-20942",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Aerox 3, Snow",
+   "code": "62603",
+   "tag": "Wired, 8 500 DPI, 59 g",
+   "model": "assets/ms_aerox-3-snow-20942.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 59
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 500 DPI"
+    ],
+    [
+     "Weight",
+     "59 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-aerox-3-gaming-mouse-snow/best-deal/20942"
+    }
+   ]
+  },
+  {
+   "id": "ms-aerox-3-wireless-gen-2-ghost-26735",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Aerox 3 Wireless Gen 2, Ghost",
+   "code": "62715",
+   "tag": "Wireless, 26 000 DPI, 68 g",
+   "model": "assets/ms_aerox-3-wireless-gen-2-ghost-26735.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 68
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "68 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-aerox-3-wireless-gen-2-gaming-mouse-ghost/best-deal/26735"
+    }
+   ]
+  },
+  {
+   "id": "ms-aerox-3-wireless-gen-2-magenta-haz-26736",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Aerox 3 Wireless Gen 2, Magenta Haze",
+   "code": "62716",
+   "tag": "Wireless, 26 000 DPI",
+   "model": "assets/ms_aerox-3-wireless-gen-2-magenta-haz-26736.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1899,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-aerox-3-wireless-gen-2-gaming-mouse-magenta-haze/best-deal/26736"
+    }
+   ]
+  },
+  {
+   "id": "ms-aerox-3-wireless-gen-2-shadow-26737",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Aerox 3 Wireless Gen 2, Shadow",
+   "code": "62717",
+   "tag": "Wireless, 26 000 DPI",
+   "model": "assets/ms_aerox-3-wireless-gen-2-shadow-26737.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1949,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-aerox-3-wireless-gen-2-gaming-mouse-shadow/best-deal/26737"
+    }
+   ]
+  },
+  {
+   "id": "ms-prime-pro-12210",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Prime Pro",
+   "code": "SS62533-SN",
+   "tag": "Wired, 18 000 DPI, 69 g",
+   "model": "assets/ms_prime-pro-12210.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 69
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "18 000 DPI"
+    ],
+    [
+     "Weight",
+     "69 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-prime-pro-series-gaming-mouse/best-deal/12210"
+    }
+   ]
+  },
+  {
+   "id": "ms-sensei-pro-21091",
+   "kind": "mouse",
+   "brand": "SteelSeries",
+   "name": "Sensei Pro",
+   "code": "62625",
+   "tag": "Wireless, 42 000 DPI, 53 g",
+   "model": "assets/ms_sensei-pro-21091.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 53
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "42 000 DPI"
+    ],
+    [
+     "Weight",
+     "53 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "125.6 x 66.5 x 38.6 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 4599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/steelseries-sensei-pro-gaming-mouse-black/best-deal/21091"
+    }
+   ]
+  },
+  {
+   "id": "ms-710-silent-19872",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "710 Silent",
+   "code": "6E6F2AA-SN",
+   "tag": "Wireless, 3 000 DPI, 84 g",
+   "model": "assets/ms_710-silent-19872.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 84
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "3 000 DPI"
+    ],
+    [
+     "Weight",
+     "84 g"
+    ],
+    [
+     "Size",
+     "102.1 x 57.1 x 36.2 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-710-rechargeable-silent-mouse-6e6f2aa-sn/best-deal/19872"
+    }
+   ]
+  },
+  {
+   "id": "ms-700-rechargeable-25212",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "700 Rechargeable",
+   "code": "AZ7B0AA",
+   "tag": "Wireless, 1 200 DPI",
+   "model": "assets/ms_700-rechargeable-25212.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 200 DPI"
+    ],
+    [
+     "Size",
+     "118 x 61 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 899,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-700-rechargeable-wireless-mouse-1200-dpi/best-deal/25212"
+    }
+   ]
+  },
+  {
+   "id": "ms-420-programmable-23745",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "420 Programmable",
+   "code": "7M1D3AA",
+   "tag": "Wireless, 4 000 DPI, 89 g",
+   "model": "assets/ms_420-programmable-23745.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 89
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "4 000 DPI"
+    ],
+    [
+     "Weight",
+     "89 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "108.6 x 61.6 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-420-wireless-bluetooth-mouse/best-deal/23745"
+    }
+   ]
+  },
+  {
+   "id": "ms-z3700-dual-black-23806",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "Z3700 Dual, black",
+   "code": "758A8AA",
+   "tag": "Wireless, 1 600 DPI",
+   "model": "assets/ms_z3700-dual-black-23806.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 600 DPI"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "101 x 60 x 25.3 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 339,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-z3700-dual-black-mouse/best-deal/23806"
+    }
+   ]
+  },
+  {
+   "id": "ms-z3700-dual-ceramic-white-23807",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "Z3700 Dual, Ceramic White",
+   "code": "171D8AA",
+   "tag": "Wireless, 1 600 DPI",
+   "model": "assets/ms_z3700-dual-ceramic-white-23807.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 600 DPI"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "101 x 60 x 25.3 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-z3700-dual-ceramic-white-mouse/best-deal/23807"
+    }
+   ]
+  },
+  {
+   "id": "ms-z3700-dual-silver-23810",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "Z3700 Dual, silver",
+   "code": "758A9AA",
+   "tag": "Wireless, 1 600 DPI",
+   "model": "assets/ms_z3700-dual-silver-23810.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 600 DPI"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "101 x 60 x 25.3 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 339,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-z3700-dual-silver-mouse/best-deal/23810"
+    }
+   ]
+  },
+  {
+   "id": "ms-z3700-dual-red-23811",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "Z3700 Dual, red",
+   "code": "V0L82AA",
+   "tag": "Wireless, 1 600 DPI",
+   "model": "assets/ms_z3700-dual-red-23811.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 600 DPI"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "101 x 60 x 25.3 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 289,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-z3700-dual-red-mouse/best-deal/23811"
+    }
+   ]
+  },
+  {
+   "id": "ms-z3700-black-and-silver-23784",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "Z3700, black and silver",
+   "code": "X7Q44AA",
+   "tag": "Wireless, 1 200 DPI",
+   "model": "assets/ms_z3700-black-and-silver-23784.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 200 DPI"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "101 x 60 x 25.3 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 329,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-z3700-wireless-mouse-black-silver/best-deal/23784"
+    }
+   ]
+  },
+  {
+   "id": "ms-410-slim-23744",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "410 Slim",
+   "code": "4M0X5AA",
+   "tag": "Wireless, 44.5 g",
+   "model": "assets/ms_410-slim-23744.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 44.5
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Weight",
+     "44.5 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "101.6 x 64.5 x 25.1 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-410-slim-bt-mouse-black/best-deal/23744"
+    }
+   ]
+  },
+  {
+   "id": "ms-230-slim-25476",
+   "kind": "mouse",
+   "brand": "HP",
+   "name": "230 Slim",
+   "code": "AJ7C2AA",
+   "tag": "Wireless, 1 600 DPI, 69 g",
+   "model": "assets/ms_230-slim-25476.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 69
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 600 DPI"
+    ],
+    [
+     "Weight",
+     "69 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hp-230-slim-wireless-mouse-1600-dpi-2-4ghz/best-deal/25476"
+    }
+   ]
+  },
+  {
+   "id": "ms-wm126-20913",
+   "kind": "mouse",
+   "brand": "Dell",
+   "name": "WM126",
+   "code": "WM126-BK",
+   "tag": "Wireless, 1 000 DPI",
+   "model": "assets/ms_wm126-20913.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 000 DPI"
+    ],
+    [
+     "Buttons",
+     "3"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 179,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-wm126-wireless-mouse/best-deal/20913"
+    }
+   ]
+  },
+  {
+   "id": "ms-wm118-27213",
+   "kind": "mouse",
+   "brand": "Dell",
+   "name": "WM118",
+   "code": "570-BBMJ",
+   "tag": "Wireless, 1 000 DPI, 58 g",
+   "model": "assets/ms_wm118-27213.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 58
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "1 000 DPI"
+    ],
+    [
+     "Weight",
+     "58 g"
+    ],
+    [
+     "Buttons",
+     "3"
+    ],
+    [
+     "Size",
+     "105 x 58.3 x 38.9 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 229,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/dell-wm118-wireless-mouse-black/best-deal/27213"
+    }
+   ]
+  },
+  {
+   "id": "ms-rog-harpe-ii-ace-white-27331",
+   "kind": "mouse",
+   "brand": "ASUS",
+   "name": "ROG Harpe II Ace, white",
+   "code": "90MP0490-BMUA10",
+   "tag": "Wireless, 42 000 DPI, 48 g",
+   "model": "assets/ms_rog-harpe-ii-ace-white-27331.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 48
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "42 000 DPI"
+    ],
+    [
+     "Weight",
+     "48 g"
+    ],
+    [
+     "Size",
+     "126.1 x 63.9 x 39.7 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 3599,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-harpe-ii-ace-wireless-gaming-mouse-white/best-deal/27331"
+    }
+   ]
+  },
+  {
+   "id": "ms-rog-keris-ii-ace-black-27332",
+   "kind": "mouse",
+   "brand": "ASUS",
+   "name": "ROG Keris II Ace, black",
+   "code": "90MP03N0-BMUA00",
+   "tag": "Wireless, 42 000 DPI, 54 g",
+   "model": "assets/ms_rog-keris-ii-ace-black-27332.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 54
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "42 000 DPI"
+    ],
+    [
+     "Weight",
+     "54 g"
+    ],
+    [
+     "Size",
+     "121 x 67 x 42 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-keris-ii-ace-wireless-gaming-mouse-black/best-deal/27332"
+    }
+   ]
+  },
+  {
+   "id": "ms-rog-keris-ii-ace-white-27333",
+   "kind": "mouse",
+   "brand": "ASUS",
+   "name": "ROG Keris II Ace, white",
+   "code": "90MP03N0-BMUA10",
+   "tag": "Wireless, 42 000 DPI, 54 g",
+   "model": "assets/ms_rog-keris-ii-ace-white-27333.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 54
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "42 000 DPI"
+    ],
+    [
+     "Weight",
+     "54 g"
+    ],
+    [
+     "Size",
+     "121 x 67 x 42 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/asus-rog-keris-ii-ace-wireless-gaming-mouse-white/best-deal/27333"
+    }
+   ]
+  },
+  {
+   "id": "ms-x2-crazylight-medium-jet-black-26747",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "X2 CrazyLight Medium, Jet Black",
+   "code": "PX2CL201",
+   "tag": "Wireless, 32 000 DPI, 39 g",
+   "model": "assets/ms_x2-crazylight-medium-jet-black-26747.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 39
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "39 g"
+    ],
+    [
+     "Size",
+     "120.4 x 63 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-x2-crazylight-medium-wireless-gaming-mouse-jet-black/best-deal/26747"
+    }
+   ]
+  },
+  {
+   "id": "ms-x2-crazylight-medium-uyuni-white-26748",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "X2 CrazyLight Medium, Uyuni White",
+   "code": "PX2CL202",
+   "tag": "Wireless, 32 000 DPI, 39 g",
+   "model": "assets/ms_x2-crazylight-medium-uyuni-white-26748.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 39
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "39 g"
+    ],
+    [
+     "Size",
+     "120.4 x 63 x 38 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-x2-crazylight-medium-wireless-gaming-mouse-uyuni-white/best-deal/26748"
+    }
+   ]
+  },
+  {
+   "id": "ms-x2-crazylight-mini-uyuni-white-26749",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "X2 CrazyLight Mini, Uyuni White",
+   "code": "PX2CL108",
+   "tag": "Wireless, 32 000 DPI, 35 g",
+   "model": "assets/ms_x2-crazylight-mini-uyuni-white-26749.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 35
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "35 g"
+    ],
+    [
+     "Size",
+     "115.6 x 61 x 36.6 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-x2-crazylight-mini-wireless-gaming-mouse-uyuni-white/best-deal/26749"
+    }
+   ]
+  },
+  {
+   "id": "ms-xlite-crazylight-medium-jet-black-26751",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "Xlite CrazyLight Medium, Jet Black",
+   "code": "PXLCL201",
+   "tag": "Wireless, 32 000 DPI, 44 g",
+   "model": "assets/ms_xlite-crazylight-medium-jet-black-26751.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 44
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "44 g"
+    ],
+    [
+     "Size",
+     "122 x 66 x 43 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-xlite-crazylight-medium-wireless-gaming-mouse-jet-black/best-deal/26751"
+    }
+   ]
+  },
+  {
+   "id": "ms-xlite-crazylight-medium-uyuni-whit-26752",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "Xlite CrazyLight Medium, Uyuni White",
+   "code": "PXLCL202",
+   "tag": "Wireless, 32 000 DPI, 44 g",
+   "model": "assets/ms_xlite-crazylight-medium-uyuni-whit-26752.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 44
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "44 g"
+    ],
+    [
+     "Size",
+     "122 x 66 x 43 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-xlite-crazylight-medium-wireless-gaming-mouse-uyuni-white/best-deal/26752"
+    }
+   ]
+  },
+  {
+   "id": "ms-xlite-crazylight-medium-wildscape--26753",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "Xlite CrazyLight Medium, Wildscape Rock",
+   "code": "PXLCL210",
+   "tag": "Wireless, 32 000 DPI, 44 g",
+   "model": "assets/ms_xlite-crazylight-medium-wildscape--26753.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 44
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "44 g"
+    ],
+    [
+     "Size",
+     "122 x 66 x 43 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-xlite-crazylight-medium-wireless-gaming-mouse-wildscape-rock/best-deal/26753"
+    }
+   ]
+  },
+  {
+   "id": "ms-x3-crazylight-medium-jet-black-26755",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "X3 CrazyLight Medium, Jet Black",
+   "code": "PX3RCL201",
+   "tag": "Wireless, 32 000 DPI, 46 g",
+   "model": "assets/ms_x3-crazylight-medium-jet-black-26755.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 46
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "46 g"
+    ],
+    [
+     "Size",
+     "124.7 x 69.5 x 43.1 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-x3-crazylight-medium-wireless-gaming-mouse-jet-black/best-deal/26755"
+    }
+   ]
+  },
+  {
+   "id": "ms-x3-crazylight-medium-uyuni-white-26756",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "X3 CrazyLight Medium, Uyuni White",
+   "code": "PX3RCL202",
+   "tag": "Wireless, 32 000 DPI, 46 g",
+   "model": "assets/ms_x3-crazylight-medium-uyuni-white-26756.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 46
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "46 g"
+    ],
+    [
+     "Size",
+     "124.7 x 69.5 x 43.1 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-x3-crazylight-medium-wireless-gaming-mouse-uyuni-white/best-deal/26756"
+    }
+   ]
+  },
+  {
+   "id": "ms-zywoo-the-chosen-gen-2-26769",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "ZywOo The Chosen Gen.2",
+   "code": "PZWG221",
+   "tag": "Wireless, 32 000 DPI, 62 g",
+   "model": "assets/ms_zywoo-the-chosen-gen-2-26769.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 62
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "62 g"
+    ],
+    [
+     "Size",
+     "119.4 x 67.5 x 43.5 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-zywoo-the-chosen-gen-2-medium-wireless-gaming-mouse-black/best-deal/26769"
+    }
+   ]
+  },
+  {
+   "id": "ms-susanto-x-26770",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "Susanto-X",
+   "code": "PSSTX21",
+   "tag": "Wireless, 32 000 DPI, 50 g",
+   "model": "assets/ms_susanto-x-26770.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 50
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "50 g"
+    ],
+    [
+     "Size",
+     "118.7 x 62.3 x 38.6 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-susanto-x-medium-wireless-gaming-mouse-black/best-deal/26770"
+    }
+   ]
+  },
+  {
+   "id": "ms-jv-x-white-26771",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "JV-X, white",
+   "code": "PJVX22",
+   "tag": "Wireless, 32 000 DPI, 56 g",
+   "model": "assets/ms_jv-x-white-26771.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 56
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "56 g"
+    ],
+    [
+     "Size",
+     "121 x 62 x 40.6 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-jv-x-medium-wireless-gaming-mouse-white/best-deal/26771"
+    }
+   ]
+  },
+  {
+   "id": "ms-carpe-x-carp-orange-26772",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "CARPE-X, Carp Orange",
+   "code": "PCRPX21",
+   "tag": "Wireless, 32 000 DPI, 60 g",
+   "model": "assets/ms_carpe-x-carp-orange-26772.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 60
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "60 g"
+    ],
+    [
+     "Size",
+     "126 x 65 x 40.3 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-carpe-x-medium-wireless-gaming-mouse-carp-orange/best-deal/26772"
+    }
+   ]
+  },
+  {
+   "id": "ms-buzz-x-moon-gray-26773",
+   "kind": "mouse",
+   "brand": "Pulsar",
+   "name": "BUZZ-X, Moon Gray",
+   "code": "PBZX21",
+   "tag": "Wireless, 32 000 DPI, 61 g",
+   "model": "assets/ms_buzz-x-moon-gray-26773.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 61
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "32 000 DPI"
+    ],
+    [
+     "Weight",
+     "61 g"
+    ],
+    [
+     "Size",
+     "124.6 x 65.4 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/pulsar-buzz-x-medium-wireless-gaming-mouse-moon-gray/best-deal/26773"
+    }
+   ]
+  },
+  {
+   "id": "ms-sabre-v2-pro-ultralight-black-26390",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "Sabre v2 Pro Ultralight, black",
+   "code": "CH-931G000-WW",
+   "tag": "Wireless, 33 000 DPI, 36 g",
+   "model": "assets/ms_sabre-v2-pro-ultralight-black-26390.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 36
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "33 000 DPI"
+    ],
+    [
+     "Weight",
+     "36 g"
+    ],
+    [
+     "Size",
+     "119.25 x 62.55 x 38.21 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1999,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-sabre-v2-pro-ultralight-wireless-gaming-mouse-black/best-deal/26390"
+    }
+   ]
+  },
+  {
+   "id": "ms-sabre-v2-pro-ultralight-white-26391",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "Sabre v2 Pro Ultralight, white",
+   "code": "CH-931G001-WW",
+   "tag": "Wireless, 33 000 DPI, 36 g",
+   "model": "assets/ms_sabre-v2-pro-ultralight-white-26391.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 36
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "33 000 DPI"
+    ],
+    [
+     "Weight",
+     "36 g"
+    ],
+    [
+     "Size",
+     "119.25 x 62.55 x 38.21 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2099,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-sabre-v2-pro-ultralight-wireless-gaming-mouse-white/best-deal/26391"
+    }
+   ]
+  },
+  {
+   "id": "ms-sabre-v2-pro-mg-black-26392",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "Sabre v2 Pro MG, black",
+   "code": "CH-931G100-WW",
+   "tag": "Wireless, 33 000 DPI, 56 g",
+   "model": "assets/ms_sabre-v2-pro-mg-black-26392.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 56
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "33 000 DPI"
+    ],
+    [
+     "Weight",
+     "56 g"
+    ],
+    [
+     "Size",
+     "122.85 x 64.12 x 38.83 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-sabre-v2-pro-wireless-mg-gaming-mouse-black/best-deal/26392"
+    }
+   ]
+  },
+  {
+   "id": "ms-sabre-v2-pro-mg-white-26393",
+   "kind": "mouse",
+   "brand": "Corsair",
+   "name": "Sabre v2 Pro MG, white",
+   "code": "CH-931G101-WW",
+   "tag": "Wireless, 33 000 DPI, 56 g",
+   "model": "assets/ms_sabre-v2-pro-mg-white-26393.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 56
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "33 000 DPI"
+    ],
+    [
+     "Weight",
+     "56 g"
+    ],
+    [
+     "Size",
+     "122.85 x 64.12 x 38.83 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2499,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/corsair-sabre-v2-pro-wireless-mg-gaming-mouse-white/best-deal/26393"
+    }
+   ]
+  },
+  {
+   "id": "ms-burst-ii-air-white-25477",
+   "kind": "mouse",
+   "brand": "Turtle Beach",
+   "name": "Burst II Air, white",
+   "code": "TBM-2101-15",
+   "tag": "Wireless, 26 000 DPI, 47 g",
+   "model": "assets/ms_burst-ii-air-white-25477.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 47
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "47 g"
+    ],
+    [
+     "Size",
+     "122.2 x 67.3 x 39.2 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/turtle-beach-burst-ii-air-wireless-mouse/best-deal/25477"
+    }
+   ]
+  },
+  {
+   "id": "ms-pure-air-white-25483",
+   "kind": "mouse",
+   "brand": "Turtle Beach",
+   "name": "Pure Air, white",
+   "code": "TBM-1102-15",
+   "tag": "Wireless, 26 000 DPI, 54 g",
+   "model": "assets/ms_pure-air-white-25483.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 54
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "54 g"
+    ],
+    [
+     "Size",
+     "121.1 x 69.3 x 38.3 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 2799,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/turtle-beach-pure-air-wireless-mouse/best-deal/25483"
+    }
+   ]
+  },
+  {
+   "id": "ms-pure-sel-white-25510",
+   "kind": "mouse",
+   "brand": "Turtle Beach",
+   "name": "Pure SEL, white",
+   "code": "TBM-1001-15",
+   "tag": "Wired, 8 000 DPI, 49 g",
+   "model": "assets/ms_pure-sel-white-25510.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 49
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Weight",
+     "49 g"
+    ],
+    [
+     "Size",
+     "121.1 x 69.3 x 38.3 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/turtle-beach-pure-sel-gaming-mouse/best-deal/25510"
+    }
+   ]
+  },
+  {
+   "id": "ms-sc900-max-black-26854",
+   "kind": "mouse",
+   "brand": "AULA",
+   "name": "SC900 MAX, black",
+   "code": "AULA-SC900MAX-BK",
+   "tag": "Wireless, 30 000 DPI, 50 g",
+   "model": "assets/ms_sc900-max-black-26854.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 50
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "30 000 DPI"
+    ],
+    [
+     "Weight",
+     "50 g"
+    ],
+    [
+     "Size",
+     "126 x 68 x 44 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 749,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aula-sc900-max-wireless-gaming-mouse-black/best-deal/26854"
+    }
+   ]
+  },
+  {
+   "id": "ms-sc800-max-white-26858",
+   "kind": "mouse",
+   "brand": "AULA",
+   "name": "SC800 MAX, white",
+   "code": "AULA-SC800MAX-WH",
+   "tag": "Wireless, 48 g",
+   "model": "assets/ms_sc800-max-white-26858.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 48
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Weight",
+     "48 g"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 629,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/aula-sc800-max-wireless-gaming-mouse-white/best-deal/26858"
+    }
+   ]
+  },
+  {
+   "id": "ms-pulsefire-core-17311",
+   "kind": "mouse",
+   "brand": "HyperX",
+   "name": "Pulsefire Core",
+   "code": "4P4F8AA",
+   "tag": "Wired, 6 200 DPI, 87 g",
+   "model": "assets/ms_pulsefire-core-17311.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 87
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "6 200 DPI"
+    ],
+    [
+     "Weight",
+     "87 g"
+    ],
+    [
+     "Buttons",
+     "7"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 719,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/hyperx-pulsefire-core-rgb-mouse/best-deal/17311"
+    }
+   ]
+  },
+  {
+   "id": "ms-m-o-j-o-m1-10826",
+   "kind": "mouse",
+   "brand": "Mad Catz",
+   "name": "M.O.J.O. M1",
+   "code": "MM04DCINBL000-0-SN",
+   "tag": "Wired, 12 000 DPI, 70 g",
+   "model": "assets/ms_m-o-j-o-m1-10826.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 70
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "70 g"
+    ],
+    [
+     "Size",
+     "120 x 79.3 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 699,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/mad-catz-mojo-m1-lightweight-gaming-mouse/best-deal/10826"
+    }
+   ]
+  },
+  {
+   "id": "ms-burst-core-white-11670",
+   "kind": "mouse",
+   "brand": "Roccat",
+   "name": "Burst Core, white",
+   "code": "ROC-11-751",
+   "tag": "Wired, 8 500 DPI, 68 g",
+   "model": "assets/ms_burst-core-white-11670.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": true,
+    "grams": 68
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 500 DPI"
+    ],
+    [
+     "Weight",
+     "68 g"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/roccat-burst-core-gaming-mouse-white/best-deal/11670"
+    }
+   ]
+  },
+  {
+   "id": "ms-monka-guru-white-20098",
+   "kind": "mouse",
+   "brand": "Marvo",
+   "name": "Monka Guru, white",
+   "code": "G995W-GURU",
+   "tag": "Wireless, 26 000 DPI, 58 g",
+   "model": "assets/ms_monka-guru-white-20098.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 58
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "58 g"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 559,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-monka-guru-wireless-gaming-mouse/best-deal/20098"
+    }
+   ]
+  },
+  {
+   "id": "ms-monka-prime-white-22105",
+   "kind": "mouse",
+   "brand": "Marvo",
+   "name": "Monka Prime, white",
+   "code": "G997W",
+   "tag": "Wireless, 26 000 DPI, 53 g",
+   "model": "assets/ms_monka-prime-white-22105.glb.gz",
+   "fits": {
+    "size": "Medium",
+    "wired": false,
+    "grams": 53
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "26 000 DPI"
+    ],
+    [
+     "Weight",
+     "53 g"
+    ],
+    [
+     "Size",
+     "119.8 x 62.96 x 38.1 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 899,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-monka-prime-wireless-gaming-mouse-white/best-deal/22105"
+    }
+   ]
+  },
+  {
+   "id": "ms-niro-40-black-22058",
+   "kind": "mouse",
+   "brand": "Marvo",
+   "name": "Niro 40, black",
+   "code": "G950-BK",
+   "tag": "Wired, 12 000 DPI, 53 g",
+   "model": "assets/ms_niro-40-black-22058.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 53
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "53 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "124 x 64 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-g950-niro-40-gaming-mouse-black/best-deal/22058"
+    }
+   ]
+  },
+  {
+   "id": "ms-niro-40-white-22059",
+   "kind": "mouse",
+   "brand": "Marvo",
+   "name": "Niro 40, white",
+   "code": "G950-WH",
+   "tag": "Wired, 12 000 DPI, 53 g",
+   "model": "assets/ms_niro-40-white-22059.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 53
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "53 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ],
+    [
+     "Size",
+     "124 x 64 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 229,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-g950-niro-40-gaming-mouse-white/best-deal/22059"
+    }
+   ]
+  },
+  {
+   "id": "ms-niro-60-white-22061",
+   "kind": "mouse",
+   "brand": "Marvo",
+   "name": "Niro 60, white",
+   "code": "G964W-WH",
+   "tag": "Wireless, 12 000 DPI, 55 g",
+   "model": "assets/ms_niro-60-white-22061.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 55
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "12 000 DPI"
+    ],
+    [
+     "Weight",
+     "55 g"
+    ],
+    [
+     "Size",
+     "124 x 64 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 299,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-g964w-niro-60-gaming-mouse-white/best-deal/22061"
+    }
+   ]
+  },
+  {
+   "id": "ms-niro-50-white-24008",
+   "kind": "mouse",
+   "brand": "Marvo",
+   "name": "Niro 50, white",
+   "code": "G912W-WT",
+   "tag": "Wireless, 8 000 DPI",
+   "model": "assets/ms_niro-50-white-24008.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Buttons",
+     "7"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-niro-50-g912w-wireless-gaming-mouse-white/best-deal/24008"
+    }
+   ]
+  },
+  {
+   "id": "ms-capo-30-24014",
+   "kind": "mouse",
+   "brand": "Marvo",
+   "name": "Capo 30",
+   "code": "M528-BK",
+   "tag": "Wired, 12 800 DPI, 83 g",
+   "model": "assets/ms_capo-30-24014.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 83
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "12 800 DPI"
+    ],
+    [
+     "Weight",
+     "83 g"
+    ],
+    [
+     "Buttons",
+     "7"
+    ],
+    [
+     "Size",
+     "128 x 67 x 42 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 179,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/marvo-capo-30-m528-gaming-mouse/best-deal/24014"
+    }
+   ]
+  },
+  {
+   "id": "ms-zeus-e4-22410",
+   "kind": "mouse",
+   "brand": "Gamdias",
+   "name": "ZEUS E4",
+   "code": "ZEUS-E4",
+   "tag": "Wired, 7 200 DPI, 120 g",
+   "model": "assets/ms_zeus-e4-22410.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 120
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "7 200 DPI"
+    ],
+    [
+     "Weight",
+     "120 g"
+    ],
+    [
+     "Size",
+     "133 x 71 x 40 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 199,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-zeus-e4-rgb-optical-gaming-mouse/best-deal/22410"
+    }
+   ]
+  },
+  {
+   "id": "ms-aura-gs3-21550",
+   "kind": "mouse",
+   "brand": "Gamdias",
+   "name": "AURA GS3",
+   "code": "AURA-GS3",
+   "tag": "Wired, 3 600 DPI, 95 g",
+   "model": "assets/ms_aura-gs3-21550.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 95
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "3 600 DPI"
+    ],
+    [
+     "Weight",
+     "95 g"
+    ],
+    [
+     "Size",
+     "124 x 61 x 39 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 249,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-aura-gs3-optical-gaming-mouse/best-deal/21550"
+    }
+   ]
+  },
+  {
+   "id": "ms-jetter-357-25117",
+   "kind": "mouse",
+   "brand": "Lorgar",
+   "name": "Jetter 357",
+   "code": "LRG-GMS357",
+   "tag": "Wired, 8 000 DPI, 75 g",
+   "model": "assets/ms_jetter-357-25117.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 75
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Top speed",
+     "8 000 DPI"
+    ],
+    [
+     "Weight",
+     "75 g"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 279,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lorgar-jetter-357-wired-mouse/best-deal/25117"
+    }
+   ]
+  },
+  {
+   "id": "ms-msa10-white-25121",
+   "kind": "mouse",
+   "brand": "Lorgar",
+   "name": "MSA10, white",
+   "code": "LRG-MSA10-WH",
+   "tag": "Wired",
+   "model": "assets/ms_msa10-white-25121.glb.gz",
+   "fits": {
+    "size": "Large",
+    "wired": true,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wired"
+    ],
+    [
+     "Buttons",
+     "6"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 439,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/lorgar-msa10-wired-gaming-mouse-white/best-deal/25121"
+    }
+   ]
+  },
+  {
+   "id": "ms-samotri-black-24838",
+   "kind": "mouse",
+   "brand": "Promate",
+   "name": "SamoTri, black",
+   "code": "SAMOTRI.BLACK",
+   "tag": "Wireless, 3 200 DPI",
+   "model": "assets/ms_samotri-black-24838.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "3 200 DPI"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/promate-samotri-tri-connect-wireless-mouse/best-deal/24838"
+    }
+   ]
+  },
+  {
+   "id": "ms-samotri-white-24840",
+   "kind": "mouse",
+   "brand": "Promate",
+   "name": "SamoTri, white",
+   "code": "SAMOTRI.WHITE",
+   "tag": "Wireless, 3 200 DPI",
+   "model": "assets/ms_samotri-white-24840.glb.gz",
+   "fits": {
+    "size": "Small",
+    "wired": false,
+    "grams": 0
+   },
+   "specs": [
+    [
+     "Connection",
+     "Wireless"
+    ],
+    [
+     "Top speed",
+     "3 200 DPI"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 399,
+     "stock": "InStock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/promate-samotri-tri-connect-wireless-mouse/best-deal/24840"
     }
    ]
   },
