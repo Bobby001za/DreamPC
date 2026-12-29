@@ -12,6 +12,7 @@ export function clash(p, build) {
   if (b?.fits.sticks && ram?.fits.sticks > b.fits.sticks) return p.kind === 'ram' ? `${ram.fits.sticks} sticks, this board has ${b.fits.sticks} slots` : `Only ${b.fits.sticks} memory slots, your kit has ${ram.fits.sticks} sticks`;
   if (c && cooler?.fits.rad > 120 && c.fits.rad !== undefined && cooler.fits.rad > c.fits.rad) return c.fits.rad ? `${cooler.fits.rad} mm radiator, this roof takes ${c.fits.rad} mm` : `No room for a ${cooler.fits.rad} mm radiator in the roof`;
   if (c?.fits.cooler && cooler?.fits.height > c.fits.cooler) return `${cooler.fits.height} mm tall, this case takes ${c.fits.cooler} mm`;
+  if (c?.fits.sfx && psu && !psu.fits.sfx) return p.kind === 'psu' ? 'This case needs a small SFX power supply' : 'Needs a small SFX power supply, yours is full size';
   if (c && psu?.fits.length && c.fits.psu && psu.fits.length > c.fits.psu) return `${psu.fits.length} mm long, this case takes ${c.fits.psu} mm`;
   if (psu && gpu?.fits.watts && psu.fits.watts < gpu.fits.watts) return p.kind === 'psu' ? `${psu.fits.watts} W, your card needs ${gpu.fits.watts} W` : `Needs a ${gpu.fits.watts} W power supply`;
   return '';
@@ -43,7 +44,7 @@ export function group(p) {
   if (p.kind === 'ram') { const m = t.match(/(\d) x (\d+) GB/), g = m ? m[1] * m[2] : +(t.match(/(\d+) GB/) || [])[1] || 0; return [f.mem, `${g} GB`]; }
   if (p.kind === 'ssd') { const [, a, u] = n.match(/(\d+(?:\.\d+)?) ?([TG]B)/) || [], g = a * (u === 'TB' ? 1000 : 1); return [g < 900 ? '500 GB or less' : g < 1900 ? '1 TB' : g < 3000 ? '2 TB' : '4 TB and up', /PCIe \d/.exec(t + ' ' + p.specs.flat().join(' '))?.[0].replace(/$/, '.0') || 'Other']; }
   if (p.kind === 'psu') { const w = f.watts; return [w <= 650 ? 'Up to 650 W' : w <= 850 ? '700 to 850 W' : w <= 1200 ? '1000 to 1200 W' : '1250 W and up', /80 Plus (Bronze|Silver|Gold|Platinum|Titanium)/i.exec(t)?.[1] || 'Other ratings']; }
-  const size = t.split(',')[0]; return [/^(Micro|Mini|Small)/.test(size) ? 'Small tower' : size, /pink|green|silver/i.test(n) ? 'Other colours' : /white|snow|stealth ice/i.test(n) && !/black/i.test(n) || p.id === 'evetech-nova-tempered-glass' ? 'White' : 'Black'];     // names that give no colour were checked against their pictures
+  const size = t.split(',')[0]; return [/^(Micro|Mini|Small)/.test(size) ? 'Small tower' : size, /pink|green|silver|camo/i.test(n) ? 'Other colours' : /white|snow|arctic|stealth ice/i.test(n) && !/black/i.test(n) || p.id === 'evetech-nova-tempered-glass' ? 'White' : 'Black'];     // names that give no colour were checked against their pictures
 }
 const watts = p => +((p?.specs || []).find(s => s[0] === 'Power')?.[1].match(/\d+/) || [])[0] || 0;
 // plain advice about a build that fits but may surprise its owner

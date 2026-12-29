@@ -8857,12 +8857,19 @@
      "Micro-ATX",
      "Mini-ITX"
     ],
-    "gpu": 400
+    "gpu": 400,
+    "cooler": 170,
+    "psu": 250
    },
    "alias": [
-    "Lian Li PC-A550 Alpha 550 White"
+    "Lian Li PC-A550 Alpha 550 White",
+    "Lian Li Alpha 550 RGB White"
    ],
    "specs": [
+    [
+     "Size",
+     "520 x 230 x 490 mm"
+    ],
     [
      "Fits boards",
      "ATX, Micro-ATX, Mini-ITX"
@@ -8870,6 +8877,10 @@
     [
      "Longest graphics card",
      "400 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
     ],
     [
      "Fans included",
@@ -8883,6 +8894,13 @@
      "stock": "In stock",
      "ok": true,
      "url": "https://pcinternational.co.za/product/lian-li-alpha550-all-white-atx-chassis-pc-a550/"
+    },
+    {
+     "store": "Progenix",
+     "price": 1961,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Lian-Li-Alpha-550-RGB-Mid-Tower-ATX-Case-White"
     }
    ]
   },
@@ -30245,9 +30263,15 @@
      "Mini-ITX"
     ],
     "gpu": 400,
-    "rad": 360
+    "rad": 360,
+    "cooler": 180,
+    "psu": 170
    },
    "specs": [
+    [
+     "Size",
+     "460 x 240 x 460 mm"
+    ],
     [
      "Fits boards",
      "ATX, Micro-ATX, Mini-ITX"
@@ -30261,6 +30285,10 @@
      "up to 360 mm"
     ],
     [
+     "Tallest cooler",
+     "180 mm"
+    ],
+    [
      "Fans included",
      "5 fans, 120 and 140 mm, ARGB"
     ]
@@ -30272,8 +30300,19 @@
      "stock": "In stock",
      "ok": true,
      "url": "https://pcinternational.co.za/product/antec-flux-rear-argb-tempered-glass-steel-atx-mid-tower-gaming-case/"
+    },
+    {
+     "store": "Evetech",
+     "price": 1449,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/antec-flux-rear-mid-tower-case-black/best-deal/27072"
     }
-   ]
+   ],
+   "alias": [
+    "Antec Flux Rear - Black"
+   ],
+   "code": "0-761345-10241-4"
   },
   {
    "id": "antec-c8-aluminum-white",
@@ -30990,6 +31029,1430 @@
      "stock": "In stock",
      "ok": true,
      "url": "https://pcinternational.co.za/product/m340-ba/"
+    }
+   ]
+  },
+  {
+   "id": "gamdias-aura-gc4-walnut-mesh",
+   "kind": "case",
+   "brand": "Gamdias",
+   "name": "AURA GC4 Walnut Mesh",
+   "code": "AURA-GC4",
+   "tag": "Mid tower, 3 fans included",
+   "model": "assets/case_gam_gc4.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 300,
+    "cooler": 160,
+    "psu": 150,
+    "rad": 0
+   },
+   "alias": [
+    "Gamdias AURA GC4 Walnut Mesh"
+   ],
+   "specs": [
+    [
+     "Size",
+     "370 x 210 x 450 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "300 mm"
+    ],
+    [
+     "Tallest cooler",
+     "160 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm RGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-aura-gc4-gaming-case-black/best-deal/20082"
+    }
+   ]
+  },
+  {
+   "id": "gamdias-talos-e3-mesh-camo",
+   "kind": "case",
+   "brand": "Gamdias",
+   "name": "TALOS E3 Mesh Camo",
+   "code": "TALOS-E3-MESH-CAMO",
+   "tag": "Mid tower, 3 fans included",
+   "model": "assets/case_gam_camo.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 300,
+    "cooler": 160,
+    "psu": 150,
+    "rad": 240
+   },
+   "alias": [
+    "Gamdias TALOS E3 Mesh Camo"
+   ],
+   "specs": [
+    [
+     "Size",
+     "363 x 210 x 447 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "300 mm"
+    ],
+    [
+     "Tallest cooler",
+     "160 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 240 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1199,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-talos-e3-mesh-gaming-case-camo/best-deal/21858"
+    }
+   ]
+  },
+  {
+   "id": "gamdias-apollo-e2-elite-black",
+   "kind": "case",
+   "brand": "Gamdias",
+   "name": "APOLLO E2 Elite Black",
+   "code": "APOLLO-E2-ELITE",
+   "tag": "Mid tower, 3 fans included",
+   "model": "assets/case_gam_e2.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 392,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 340,
+    "cooler": 190,
+    "psu": 180,
+    "rad": 280
+   },
+   "alias": [
+    "Gamdias APOLLO E2 Elite - Black"
+   ],
+   "specs": [
+    [
+     "Size",
+     "392 x 230 x 467 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "340 mm"
+    ],
+    [
+     "Tallest cooler",
+     "190 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 280 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 200 mm ARGB, 1 x 120 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-apollo-e2-elite-tempered-glass-mid-tower-gaming-case-black/best-deal/11233"
+    }
+   ]
+  },
+  {
+   "id": "gamdias-aura-gc5-elite",
+   "kind": "case",
+   "brand": "Gamdias",
+   "name": "AURA GC5 Elite",
+   "code": "AURA-GC5-ELITE",
+   "tag": "Mid tower, 3 fans included",
+   "model": "assets/case_gam_gc5.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 392,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 300,
+    "cooler": 160,
+    "psu": 150,
+    "rad": 240
+   },
+   "alias": [
+    "Gamdias Aura GC5 Elite"
+   ],
+   "specs": [
+    [
+     "Size",
+     "392 x 195 x 468 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "300 mm"
+    ],
+    [
+     "Tallest cooler",
+     "160 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 240 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1299,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-aura-gc5-elite-argb-mid-tower-case/best-deal/24436"
+    }
+   ]
+  },
+  {
+   "id": "gamdias-atlas-e1-wh",
+   "kind": "case",
+   "brand": "Gamdias",
+   "name": "ATLAS E1 White",
+   "code": "ATLAS-E1-WH",
+   "tag": "Mid tower, 3 fans included",
+   "model": "assets/case_gam_e1w.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 440,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 340,
+    "cooler": 160,
+    "psu": 160,
+    "rad": 240
+   },
+   "alias": [
+    "Gamdias ATLAS E1 WH"
+   ],
+   "specs": [
+    [
+     "Size",
+     "360 x 210 x 480 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "340 mm"
+    ],
+    [
+     "Tallest cooler",
+     "160 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 240 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-atlas-e1-gaming-case-white/best-deal/22391"
+    }
+   ]
+  },
+  {
+   "id": "gamdias-talos-m3-mesh-white",
+   "kind": "case",
+   "brand": "Gamdias",
+   "name": "TALOS M3 MESH White",
+   "code": "TALOS-M3-MESH-WH",
+   "tag": "Large mid tower, 3 fans included",
+   "model": "assets/case_gam_tm3w.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 460,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 390,
+    "cooler": 180,
+    "psu": 200,
+    "rad": 360
+   },
+   "alias": [
+    "Gamdias TALOS M3 MESH White"
+   ],
+   "specs": [
+    [
+     "Size",
+     "440 x 230 x 480 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "390 mm"
+    ],
+    [
+     "Tallest cooler",
+     "180 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 140 mm ARGB, 1 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1399,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-talos-m3-mesh-white-gaming-case/best-deal/22585"
+    }
+   ]
+  },
+  {
+   "id": "gamdias-athena-m6-lite-white",
+   "kind": "case",
+   "brand": "Gamdias",
+   "name": "ATHENA M6 Lite White",
+   "code": "ATHENA-M6-LITE-WH",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_gam_m6w.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 410,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 340,
+    "cooler": 190,
+    "psu": 180,
+    "rad": 240
+   },
+   "alias": [
+    "Gamdias ATHENA M6 Lite White"
+   ],
+   "specs": [
+    [
+     "Size",
+     "410 x 230 x 477 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "340 mm"
+    ],
+    [
+     "Tallest cooler",
+     "190 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 240 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-athena-m6-lite-gaming-case-white/best-deal/16933"
+    }
+   ]
+  },
+  {
+   "id": "gamdias-athena-p3-black",
+   "kind": "case",
+   "brand": "Gamdias",
+   "name": "ATHENA P3 Black",
+   "code": "ATHENA-P3",
+   "tag": "Large mid tower, 4 fans included",
+   "model": "assets/case_gam_p3.glb.gz",
+   "room": {
+    "top": 500,
+    "deep": 500,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 430,
+    "cooler": 180,
+    "psu": 220,
+    "rad": 360
+   },
+   "alias": [
+    "Gamdias ATHENA P3 - Black"
+   ],
+   "specs": [
+    [
+     "Size",
+     "500 x 238 x 500 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "430 mm"
+    ],
+    [
+     "Tallest cooler",
+     "180 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 140 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1499,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-athena-p3-mid-tower-case-black/best-deal/27155"
+    }
+   ]
+  },
+  {
+   "id": "gamdias-atlas-m4-black",
+   "kind": "case",
+   "brand": "Gamdias",
+   "name": "ATLAS M4 Black",
+   "code": "ATLAS-M4",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_gam_m4.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 440,
+    "low": 46,
+    "psu": 168
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 425,
+    "cooler": 175,
+    "psu": 160,
+    "rad": 360
+   },
+   "alias": [
+    "Gamdias ATLAS M4 - Black"
+   ],
+   "specs": [
+    [
+     "Size",
+     "430 x 235 x 434 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "425 mm"
+    ],
+    [
+     "Tallest cooler",
+     "175 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "About this 3D model",
+     "Power supply shown behind the board. The real case holds it at the front, so it is 42 mm slimmer"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamdias-atlas-m4-mid-tower-case-black/best-deal/27156"
+    }
+   ]
+  },
+  {
+   "id": "xigmatek-aqua-ultra-air",
+   "kind": "case",
+   "brand": "Xigmatek",
+   "name": "Aqua Ultra Air Arctic",
+   "code": "EN41914",
+   "tag": "Large mid tower, 7 fans included",
+   "model": "assets/case_xig_ultraw.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 460,
+    "low": 35,
+    "psu": 157
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 430,
+    "cooler": 185,
+    "rad": 360
+   },
+   "alias": [
+    "Xigmatek Aqua Ultra Air"
+   ],
+   "specs": [
+    [
+     "Size",
+     "460 x 285 x 445 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "430 mm"
+    ],
+    [
+     "Tallest cooler",
+     "185 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "7 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/xigmatek-aqua-ultra-air-mid-tower-gaming-case-white/best-deal/22254"
+    }
+   ]
+  },
+  {
+   "id": "gamemax-nex-c53-white-argb",
+   "kind": "case",
+   "brand": "GAMEMAX",
+   "name": "NEX C53 White ARGB",
+   "code": "NEX C53 WH",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_gmx_c53w.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 440,
+    "low": 45,
+    "psu": 167
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 410,
+    "cooler": 175,
+    "rad": 360
+   },
+   "alias": [
+    "GAMEMAX NEX C53 White ARGB"
+   ],
+   "specs": [
+    [
+     "Size",
+     "435 x 235 x 435 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "410 mm"
+    ],
+    [
+     "Tallest cooler",
+     "175 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "4 x 120 mm ARGB"
+    ],
+    [
+     "About this 3D model",
+     "Power supply shown behind the board. The real case holds it at the front, so it is 42 mm slimmer"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Evetech",
+     "price": 1599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://www.evetech.co.za/gamemax-nex-c53-wh-argb-atx-case/best-deal/25362"
+    }
+   ]
+  },
+  {
+   "id": "thermaltake-versa-h16",
+   "kind": "case",
+   "brand": "Thermaltake",
+   "name": "Versa H16 TG ARGB Black",
+   "code": "CA-1Y8-00S1WN-02",
+   "tag": "Micro-ATX tower, 3 fans included",
+   "model": "assets/case_tt_h16.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 330,
+    "cooler": 175,
+    "psu": 170,
+    "rad": 240
+   },
+   "alias": [
+    "Thermaltake Versa H16"
+   ],
+   "specs": [
+    [
+     "Size",
+     "378 x 216 x 404 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "330 mm"
+    ],
+    [
+     "Tallest cooler",
+     "175 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 240 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1137,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/thermaltake-ca-1y8-00s1wn-02/"
+    }
+   ]
+  },
+  {
+   "id": "thermaltake-versa-h16-snow",
+   "kind": "case",
+   "brand": "Thermaltake",
+   "name": "Versa H16 TG ARGB Snow",
+   "code": "CA-1Y8-00S6WN-01",
+   "tag": "Micro-ATX tower, 3 fans included",
+   "model": "assets/case_tt_h16w.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 330,
+    "cooler": 175,
+    "psu": 170,
+    "rad": 240
+   },
+   "alias": [
+    "Thermaltake Versa H16 Snow"
+   ],
+   "specs": [
+    [
+     "Size",
+     "378 x 216 x 404 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "330 mm"
+    ],
+    [
+     "Tallest cooler",
+     "175 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 240 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1390,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/thermaltake-ca-1y8-00s6wn-01/"
+    }
+   ]
+  },
+  {
+   "id": "thermaltake-v150-breeze",
+   "kind": "case",
+   "brand": "Thermaltake",
+   "name": "V150 TG ARGB Breeze",
+   "code": "CA-1R1-00S1WN-02",
+   "tag": "Micro-ATX tower, 3 fans included",
+   "model": "assets/case_tt_v150.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 440,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 350,
+    "cooler": 155,
+    "psu": 220,
+    "rad": 0
+   },
+   "alias": [
+    "Thermaltake V150 Breeze"
+   ],
+   "specs": [
+    [
+     "Size",
+     "440 x 208 x 398 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "350 mm"
+    ],
+    [
+     "Tallest cooler",
+     "155 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1449,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/thermaltake-v150-tg-argb-breeze-edition-micro-atx-mini-tower-gaming-case/"
+    }
+   ]
+  },
+  {
+   "id": "thermaltake-level-20-rs",
+   "kind": "case",
+   "brand": "Thermaltake",
+   "name": "Level 20 RS ARGB",
+   "code": "CA-1P8-00M1WN-00",
+   "tag": "Mid tower, 3 fans included",
+   "model": "assets/case_tt_l20.glb.gz",
+   "room": {
+    "top": 524,
+    "deep": 553,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 400,
+    "cooler": 172,
+    "psu": 220,
+    "rad": 360
+   },
+   "alias": [
+    "Thermaltake Level 20 RS"
+   ],
+   "specs": [
+    [
+     "Size",
+     "553 x 240.8 x 524 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "400 mm"
+    ],
+    [
+     "Tallest cooler",
+     "172 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "2 x 200 mm ARGB, 1 x 120 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2599,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/thermaltake-level-20-rs-argb-atx-mid-tower-gaming-case/"
+    }
+   ]
+  },
+  {
+   "id": "thermaltake-cte-t500-snow",
+   "kind": "case",
+   "brand": "Thermaltake",
+   "name": "CTE T500 TG ARGB Snow",
+   "code": "CA-1X8-00F6WN-01",
+   "tag": "Full tower, 3 fans included",
+   "model": "assets/case_tt_t500w.glb.gz",
+   "room": {
+    "top": 615,
+    "deep": 516,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 385,
+    "cooler": 195,
+    "psu": 180
+   },
+   "alias": [
+    "Thermaltake CTE T500 Snow"
+   ],
+   "specs": [
+    [
+     "Size",
+     "516 x 275 x 615 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "385 mm"
+    ],
+    [
+     "Tallest cooler",
+     "195 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 140 mm ARGB"
+    ],
+    [
+     "About this 3D model",
+     "Board shown upright. The real case turns it a quarter, and holds 360 mm radiators at the front and rear"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 3656,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/thermaltake-cte-t500-tg-argb-snow-e-atx-full-tower-gaming-case/"
+    }
+   ]
+  },
+  {
+   "id": "corsair-2800x-rs-r",
+   "kind": "case",
+   "brand": "Corsair",
+   "name": "2800X RS-R ARGB White",
+   "code": "CC-9011348-WW",
+   "tag": "Micro-ATX tower, 3 fans included",
+   "model": "assets/case_cor_2800w.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 440,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 410,
+    "rad": 360
+   },
+   "alias": [
+    "Corsair 2800X RS-R"
+   ],
+   "specs": [
+    [
+     "Size",
+     "436.4 x 232 x 447 mm"
+    ],
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "410 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm ARGB"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1323,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/corsair-2800x-rs-r-argb-micro-atx-mini-tower-gaming-case-white/"
+    }
+   ]
+  },
+  {
+   "id": "corsair-2500x",
+   "kind": "case",
+   "brand": "Corsair",
+   "name": "2500X Black",
+   "code": "CC-9011265-WW",
+   "tag": "Micro-ATX tower, no fans included",
+   "model": "assets/case_cor_2500b.glb.gz",
+   "room": {
+    "top": 480,
+    "deep": 469,
+    "low": 104,
+    "psu": 226
+   },
+   "fits": {
+    "boards": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 400,
+    "cooler": 180,
+    "rad": 360
+   },
+   "alias": [
+    "Corsair 2500X"
+   ],
+   "specs": [
+    [
+     "Fits boards",
+     "Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "400 mm"
+    ],
+    [
+     "Tallest cooler",
+     "180 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "None"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 2402,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/cc-9011265-ww/"
+    }
+   ]
+  },
+  {
+   "id": "lian-li-alpha-550-rgb-black",
+   "kind": "case",
+   "brand": "Lian Li",
+   "name": "Alpha 550 RGB Black",
+   "code": "ALPHA 550X",
+   "tag": "Mid tower, 4 fans included",
+   "model": "assets/case_lian_a550x.glb.gz",
+   "room": {
+    "top": 528,
+    "deep": 520,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 400,
+    "cooler": 170,
+    "psu": 250,
+    "rad": 420
+   },
+   "alias": [
+    "Lian Li Alpha 550 RGB Black"
+   ],
+   "specs": [
+    [
+     "Size",
+     "520 x 230 x 490 mm"
+    ],
+    [
+     "Fits boards",
+     "ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "400 mm"
+    ],
+    [
+     "Tallest cooler",
+     "170 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 420 mm"
+    ],
+    [
+     "Fans included",
+     "3 x 120 mm RGB, 1 x 120 mm"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "Progenix",
+     "price": 1946,
+     "stock": "In stock with supplier",
+     "ok": true,
+     "url": "https://progenix.co.za/Lian-Li-Alpha-550-RGB-Mid-Tower-ATX-Case-Black"
+    }
+   ]
+  },
+  {
+   "id": "lian-li-pc-o12wx",
+   "kind": "case",
+   "brand": "Lian Li",
+   "name": "PC-O12WX",
+   "code": "PC-O12WX",
+   "tag": "Large mid tower, no fans included",
+   "model": "assets/case_lian_o12wx.glb.gz",
+   "room": {
+    "top": 508,
+    "deep": 550,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "E-ATX",
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "gpu": 430,
+    "cooler": 150,
+    "rad": 360
+   },
+   "alias": [
+    "Lian Li PC-O12WX"
+   ],
+   "specs": [
+    [
+     "Size",
+     "550 x 203 x 508 mm"
+    ],
+    [
+     "Fits boards",
+     "E-ATX, ATX, Micro-ATX, Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "430 mm"
+    ],
+    [
+     "Tallest cooler",
+     "150 mm"
+    ],
+    [
+     "Roof radiator",
+     "up to 360 mm"
+    ],
+    [
+     "Fans included",
+     "None"
+    ],
+    [
+     "About this 3D model",
+     "Board shown the usual way up. The real case holds it upside down"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 4817,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/lian-li-midi-tower-case-pc-o12wx/"
+    }
+   ]
+  },
+  {
+   "id": "lian-li-pc-o5x",
+   "kind": "case",
+   "brand": "Lian Li",
+   "name": "PC-O5X",
+   "code": "PC-O5X",
+   "tag": "Mini-ITX tower, 1 fan included",
+   "model": "assets/case_lian_o5x.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Mini-ITX"
+    ],
+    "gpu": 190,
+    "cooler": 85,
+    "rad": 0,
+    "sfx": true
+   },
+   "alias": [
+    "Lian Li PC-O5X"
+   ],
+   "specs": [
+    [
+     "Size",
+     "384 x 148 x 390 mm"
+    ],
+    [
+     "Fits boards",
+     "Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "190 mm"
+    ],
+    [
+     "Tallest cooler",
+     "85 mm"
+    ],
+    [
+     "Power supply",
+     "Small SFX size only"
+    ],
+    [
+     "Fans included",
+     "1 x 140 mm"
+    ],
+    [
+     "About this 3D model",
+     "Drawn a little bigger than the real case"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 3473,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/lian-li-side-panel-mini-itx-chassis/"
+    }
+   ]
+  },
+  {
+   "id": "lian-li-pc-q30",
+   "kind": "case",
+   "brand": "Lian Li",
+   "name": "PC-Q30 Silver",
+   "code": "PC-Q30",
+   "tag": "Mini-ITX tower, 1 fan included",
+   "model": "assets/case_lian_q30.glb.gz",
+   "room": {
+    "top": 458,
+    "deep": 390,
+    "low": 0
+   },
+   "fits": {
+    "boards": [
+     "Mini-ITX"
+    ],
+    "gpu": 200,
+    "cooler": 130,
+    "rad": 0,
+    "sfx": true
+   },
+   "alias": [
+    "Lian Li PC-Q30"
+   ],
+   "specs": [
+    [
+     "Fits boards",
+     "Mini-ITX"
+    ],
+    [
+     "Longest graphics card",
+     "200 mm"
+    ],
+    [
+     "Tallest cooler",
+     "130 mm"
+    ],
+    [
+     "Power supply",
+     "Small SFX size only"
+    ],
+    [
+     "Fans included",
+     "1 x 140 mm"
+    ],
+    [
+     "About this 3D model",
+     "Drawn bigger than the real case"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 1254,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/lia-li-aluminium-mini-itx-tower-pc-q30/"
+    }
+   ]
+  },
+  {
+   "id": "fsp-dagger-pro-850w-sfx",
+   "kind": "psu",
+   "brand": "FSP",
+   "name": "Dagger Pro 850W SFX",
+   "code": "SDA2-850 GEN5",
+   "tag": "850 W, 80 Plus Gold, small SFX size, modular",
+   "model": "assets/psu_fsp_dagger_850.glb.gz",
+   "fits": {
+    "watts": 850,
+    "length": 100,
+    "sfx": true
+   },
+   "specs": [
+    [
+     "Power",
+     "850 W"
+    ],
+    [
+     "Efficiency",
+     "80 Plus Gold"
+    ],
+    [
+     "Size",
+     "SFX, 125 x 100 x 63.5 mm"
+    ],
+    [
+     "Cables",
+     "Fully modular"
+    ],
+    [
+     "In the box",
+     "Bracket for normal ATX cases"
+    ]
+   ],
+   "offers": [
+    {
+     "store": "PC International",
+     "price": 3266,
+     "stock": "In stock",
+     "ok": true,
+     "url": "https://pcinternational.co.za/product/850w-fsp-dagger-pro-sfx-80-plus-gold-fully-modular-power-supply/"
     }
    ]
   },
@@ -42861,506 +44324,6 @@
      "url": "https://pcinternational.co.za/product/snv3sm3-2t0/"
     }
    ]
-  },
-  {
-   "id": "gamdias-aura-gc4-walnut-mesh",
-   "kind": "case",
-   "brand": "Gamdias",
-   "name": "AURA GC4 Walnut Mesh",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1199,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "gamdias-talos-e3-mesh-camo",
-   "kind": "case",
-   "brand": "Gamdias",
-   "name": "TALOS E3 Mesh Camo",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1199,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "gamdias-apollo-e2-elite-black",
-   "kind": "case",
-   "brand": "Gamdias",
-   "name": "APOLLO E2 Elite - Black",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1299,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "gamdias-aura-gc5-elite",
-   "kind": "case",
-   "brand": "Gamdias",
-   "name": "Aura GC5 Elite",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1299,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "gamdias-atlas-e1-wh",
-   "kind": "case",
-   "brand": "Gamdias",
-   "name": "ATLAS E1 WH",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1399,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "gamdias-talos-m3-mesh-white",
-   "kind": "case",
-   "brand": "Gamdias",
-   "name": "TALOS M3 MESH White",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1399,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "antec-flux-rear-black",
-   "kind": "case",
-   "brand": "Antec",
-   "name": "Flux Rear - Black",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1449,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "gamdias-athena-m6-lite-white",
-   "kind": "case",
-   "brand": "Gamdias",
-   "name": "ATHENA M6 Lite White",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1499,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "gamdias-athena-p3-black",
-   "kind": "case",
-   "brand": "Gamdias",
-   "name": "ATHENA P3 - Black",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1499,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "xigmatek-aqua-ultra-air",
-   "kind": "case",
-   "brand": "Xigmatek",
-   "name": "Aqua Ultra Air",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1599,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "gamemax-nex-c53-white-argb",
-   "kind": "case",
-   "brand": "GAMEMAX",
-   "name": "NEX C53 White ARGB",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1599,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "gamdias-atlas-m4-black",
-   "kind": "case",
-   "brand": "Gamdias",
-   "name": "ATLAS M4 - Black",
-   "offers": [
-    {
-     "store": "Evetech",
-     "price": 1599,
-     "stock": "Listed",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "thermaltake-versa-h16",
-   "kind": "case",
-   "brand": "Thermaltake",
-   "name": "Versa H16",
-   "offers": [
-    {
-     "store": "PC International",
-     "price": 1137,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "thermaltake-v150-breeze",
-   "kind": "case",
-   "brand": "Thermaltake",
-   "name": "V150 Breeze",
-   "offers": [
-    {
-     "store": "PC International",
-     "price": 1449,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "Micro tower",
-   "fits": {
-    "boards": [
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "thermaltake-level-20-rs",
-   "kind": "case",
-   "brand": "Thermaltake",
-   "name": "Level 20 RS",
-   "offers": [
-    {
-     "store": "PC International",
-     "price": 2599,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "thermaltake-cte-t500-snow",
-   "kind": "case",
-   "brand": "Thermaltake",
-   "name": "CTE T500 Snow",
-   "offers": [
-    {
-     "store": "PC International",
-     "price": 3656,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "Full tower",
-   "fits": {
-    "boards": [
-     "E-ATX",
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "corsair-2800x-rs-r",
-   "kind": "case",
-   "brand": "Corsair",
-   "name": "2800X RS-R",
-   "offers": [
-    {
-     "store": "PC International",
-     "price": 1323,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "Micro tower",
-   "fits": {
-    "boards": [
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "corsair-2500x",
-   "kind": "case",
-   "brand": "Corsair",
-   "name": "2500X",
-   "offers": [
-    {
-     "store": "PC International",
-     "price": 2402,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "Micro tower",
-   "fits": {
-    "boards": [
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "lian-li-alpha-550-rgb-black",
-   "kind": "case",
-   "brand": "Lian Li",
-   "name": "Alpha 550 RGB Black",
-   "offers": [
-    {
-     "store": "Progenix",
-     "price": 1946,
-     "stock": "In stock with supplier",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "lian-li-alpha-550-rgb-white",
-   "kind": "case",
-   "brand": "Lian Li",
-   "name": "Alpha 550 RGB White",
-   "offers": [
-    {
-     "store": "Progenix",
-     "price": 1961,
-     "stock": "In stock with supplier",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "lian-li-pc-o12wx",
-   "kind": "case",
-   "brand": "Lian Li",
-   "name": "PC-O12WX",
-   "offers": [
-    {
-     "store": "PC International",
-     "price": 4817,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "Mid tower",
-   "fits": {
-    "boards": [
-     "ATX",
-     "Micro-ATX",
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "lian-li-pc-o5x",
-   "kind": "case",
-   "brand": "Lian Li",
-   "name": "PC-O5X",
-   "offers": [
-    {
-     "store": "PC International",
-     "price": 3473,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "Mini tower",
-   "fits": {
-    "boards": [
-     "Mini-ITX"
-    ]
-   }
-  },
-  {
-   "id": "lian-li-pc-q30",
-   "kind": "case",
-   "brand": "Lian Li",
-   "name": "PC-Q30",
-   "offers": [
-    {
-     "store": "PC International",
-     "price": 1254,
-     "stock": "In stock",
-     "ok": true
-    }
-   ],
-   "tag": "Mini tower",
-   "fits": {
-    "boards": [
-     "Mini-ITX"
-    ]
-   }
   },
   {
    "id": "geil-orion-16gb-ddr5-6000",
