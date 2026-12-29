@@ -20,7 +20,7 @@ export class Hands {
     addEventListener('keydown', e => { if (e.target !== cv) this.type(e); }); addEventListener('keyup', e => this.untype(e.code)); addEventListener('blur', () => { for (const c in this.down) this.untype(c); });
   }
   get near() { return this.s.look === 'keyboard' || this.s.look === 'mouse'; }
-  map() { return this.data ||= fetch('data/hands.json').then(r => { if (!r.ok) throw Error('hands ' + r.status); return r.json(); }).catch(e => { this.data = null; throw e; }); }
+  map() { return this.data ||= fetch('data/hands.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error('hands ' + r.status); return r.json(); }).catch(e => { this.data = null; throw e; }); }
   // gets a keyboard or mouse ready the first time it stands on the desk
   async meet(o) {
     if (o.k === 'monitor') return this.shine(); let H; try { H = await this.map(); } catch (e) { return console.warn(e); } if (this.s.out[o.k] !== o) return; const g = o.g, id = o.p.model.split('/').pop().slice(3).replace('.glb.gz', '');
