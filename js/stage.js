@@ -163,7 +163,7 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=p*1.5; for(in
   }
   async add(p, quiet) {
     if (!PLACE[p.kind]) return this.screen(p, quiet); const k = p.kind, P = PLACE[k]; this.want[k] = p; const g = await this.load(p); if (this.want[k] !== p) return;      // the person changed their mind while it loaded
-    if (this.parts[k]) this.rig.remove(this.parts[k].g); this.moves = this.moves.filter(m => m.k !== k); this.parts[k] = { g, p }; g.quaternion.copy(P.turn || new T.Quaternion()); this.rig.add(g); this.arrange(k, quiet); this.settle(quiet); this.plan(); if (quiet) this.place(1); const at = this.parts[k].at;
+    if (this.parts[k]) this.rig.remove(this.parts[k].g); this.moves = this.moves.filter(m => m.k !== k); this.parts[k] = { g, p }; if (k === 'ram') this.sticks(g, p); g.quaternion.copy(P.turn || new T.Quaternion()); this.rig.add(g); this.arrange(k, quiet); this.settle(quiet); this.plan(); if (quiet) this.place(1); const at = this.parts[k].at;
     if (quiet || calm) { g.position.copy(at); } else { const f = k === 'psu' && this.room().psu ? BACKROOM.from : P.from; g.position.copy(at).add(f); this.moves.push({ k, g, t: 0, f, x: this.parts[k] }); this.focus(k); }
     this.fanList = Object.values(this.parts).flatMap(x => x.g.userData.fans); this.trim();
   }
@@ -209,6 +209,15 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.12; vec2 q=p*1.5; for(in
       if (!to && !o.userData.home) return; o.userData.home ||= at.array.slice(); to ||= o.userData.home.slice();
       if (now || calm) { at.array.set(to); at.needsUpdate = true; o.geometry.computeBoundingSphere(); this.bends.delete(o); o.userData.ease = null; } else { o.userData.ease = { from: at.array.slice(), to, t: 0 }; this.bends.add(o); } });
     this.rest = 0;
+  }
+  // fills as many memory slots as the person chose, by copying one stick of the model. Two sticks go in every second slot, as board makers advise.
+  sticks(g, p) {
+    const n = p.fits.sticks || +(p.tag.match(/(\d) x/) || [0, 2])[1], want = { 1: [0], 2: [0, 2], 3: [0, 2, -1], 4: [-1, 0, 1, 2] }[n]; if (g.userData.sticks === n) return; g.userData.sticks = n; const base = this.frame('ram', g), v = new T.Vector3(), L = [], seen = {};
+    g.traverse(o => { if (!o.isMesh) return; const G = o.userData.whole ||= o.geometry, at = G.attributes.position, m = base.clone().multiply(o.matrixWorld), ix = G.index, c = ix ? ix.count : at.count, by = {}; for (let i = 0; i < c; i += 3) { let x = 0; const T3 = [0, 1, 2].map(q => ix ? ix.getX(i + q) : i + q); for (const q of T3) x += v.fromBufferAttribute(at, q).applyMatrix4(m).x * 1000; const s = Math.max(-1, Math.min(2, Math.round((x / 3 - 213.2) / 10.2))); (by[s] ||= []).push(...T3); seen[s] = (seen[s] || 0) + 1; } L.push({ o, G, by, m }); });
+    const src = 0 in seen ? 0 : +Object.keys(seen)[0];
+    for (const { o, G, by, m } of L) { const T3 = by[src]; o.visible = !!T3; if (!T3) continue; const old = new Map(), V = [], I = T3.map(i => { if (!old.has(i)) { old.set(i, V.length); V.push(i); } return old.get(i); }), back = new T.Matrix3().setFromMatrix4(m).invert(), H = new T.BufferGeometry();
+      for (const [name, a] of Object.entries(G.attributes)) { const z = a.itemSize, pos = name === 'position', out = new Float32Array(V.length * z * want.length); want.forEach((slot, w) => { const d = pos ? new T.Vector3((slot - src) * .0102, 0, 0).applyMatrix3(back).toArray() : [0, 0, 0]; V.forEach((i, j) => { for (let q = 0; q < z; q++) out[(w * V.length + j) * z + q] = a.getComponent(i, q) + (d[q] || 0) * pos; }); }); H.setAttribute(name, new T.BufferAttribute(out, z)); }
+      H.setIndex(want.flatMap((_, w) => I.map(i => i + w * V.length))); H.computeBoundingSphere(); H.computeBoundingBox(); if (o.geometry !== G) o.geometry.dispose(); o.geometry = H; o.userData.home = o.userData.ease = null; this.bends.delete(o); }
   }
   // with no case, the lowest part stands on the table instead of hanging in the air
   settle(now) { this.rest = 0; const low = Math.min(...Object.keys(this.parts).map(k => k === 'cooler' ? this.parts[k].g.userData.low + (this.tower() ? this.off(k)[1] / 1000 : 0) : PLACE[k].low + this.off(k)[1] / 1000)); this.base = this.parts.case ? -(this.room().low || 0) / 1000 : !isFinite(low) ? 0 : .006 - low; if (now) this.lift = this.base; const b = this.parts.case?.g.userData.bits; if (b) { const s = this.spots().slot; b.covers.forEach(c => { const n = +c.name.slice(-1); c.visible = !(this.parts.gpu && (n === s + 1 || n === s + 2)); }); } }

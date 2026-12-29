@@ -6,12 +6,13 @@ export const DESK = [['monitor', 'Monitor'], ['keyboard', 'Keyboard'], ['mouse',
 // why a part cannot go into this build, or '' when it fits
 export function clash(p, build) {
   const { case: c, board: b, cpu, gpu, ram, cooler, psu } = { ...build, [p.kind]: p };
-  if (c && b && !c.fits.boards.includes(b.fits.form)) return `${b.fits.form} board, too big for this case`;
+  if (c && b && !c.fits.boards.includes(b.fits.form)) return p.kind === 'case' ? `Too small for your ${b.fits.form} board` : `${b.fits.form} board, too big for this case`;
   if (c && gpu?.fits.length && gpu.fits.length > c.fits.gpu) return `${gpu.fits.length} mm long, this case takes ${c.fits.gpu} mm`;
   if (b && cpu && cpu.fits.socket !== b.fits.socket) return p.kind === 'cpu' ? `Needs an ${cpu.fits.socket} board` : `Your processor needs ${cpu.fits.socket}`;
   const sock = b?.fits.socket || cpu?.fits.socket; if (cooler?.fits.sockets && sock && !cooler.fits.sockets.includes(sock)) return p.kind === 'cooler' ? `Its bracket does not fit ${sock}` : `Your cooler does not fit ${sock}`;
   if (b && ram && b.fits.mem && ram.fits.mem !== b.fits.mem) return p.kind === 'ram' ? `${ram.fits.mem}, this board takes ${b.fits.mem}` : `Your memory is ${ram.fits.mem}`;
   if (b?.fits.sticks && ram?.fits.sticks > b.fits.sticks) return p.kind === 'ram' ? `${ram.fits.sticks} sticks, this board has ${b.fits.sticks} slots` : `Only ${b.fits.sticks} memory slots, your kit has ${ram.fits.sticks} sticks`;
+  if (b?.fits.most && ram && sticks(ram)[0] * sticks(ram)[1] > b.fits.most) return p.kind === 'ram' ? `${sticks(ram)[0] * sticks(ram)[1]} GB, this board takes ${b.fits.most} GB` : `Takes ${b.fits.most} GB, your memory is ${sticks(ram)[0] * sticks(ram)[1]} GB`;
   if (c && cooler?.fits.rad > 120 && c.fits.rad !== undefined && cooler.fits.rad > c.fits.rad) return c.fits.rad ? `${cooler.fits.rad} mm radiator, this roof takes ${c.fits.rad} mm` : `No room for a ${cooler.fits.rad} mm radiator in the roof`;
   if (c?.fits.cooler && cooler?.fits.height > c.fits.cooler) return `${cooler.fits.height} mm tall, this case takes ${c.fits.cooler} mm`;
   if (c?.fits.sfx && psu && !psu.fits.sfx) return p.kind === 'psu' ? 'This case needs a small SFX power supply' : 'Needs a small SFX power supply, yours is full size';
@@ -19,6 +20,15 @@ export function clash(p, build) {
   if (psu && gpu?.fits.watts && psu.fits.watts < gpu.fits.watts) return p.kind === 'psu' ? `${psu.fits.watts} W, your card needs ${gpu.fits.watts} W` : `Needs a ${gpu.fits.watts} W power supply`;
   return '';
 }
+// how many sticks a kit has, and how big each one is
+export const sticks = p => ((p.tag || '').match(/(\d) x (\d+) GB/) || [0, 1, 0]).slice(1).map(Number);
+// enough kits of one kind to fill n slots, or null when this kit cannot do it. The result works like any other part.
+export function stack(p, n) {
+  const [k, gb] = sticks(p), q = n / k; if (!gb || q % 1) return null; if (q === 1) return p; const sum = n * gb;
+  return { ...p, id: `${p.id}~${n}`, base: p.id, name: p.name.replace(/\b\d+GB\b/, sum + 'GB'), tag: p.tag.replace(/\d x/, n + ' x'), kits: q, fits: { ...p.fits, sticks: n }, note: `${p.note ? p.note + ' ' : ''}You buy ${q} of the same ${k > 1 ? `${k} x ${gb} GB kit` : `${gb} GB stick`}.`, specs: [['Size', `${sum} GB, ${n} sticks of ${gb} GB`], ['You buy', `${q} ${k > 1 ? `kits of ${k} x ${gb} GB` : `single ${gb} GB sticks`}`], ...p.specs.filter(s => s[0] !== 'Size')], offers: p.offers.map(o => ({ ...o, price: o.price && o.price * q })) };
+}
+// every amount n sticks can make from these kits, smallest first: [total GB, GB in each stick]
+export const amounts = (kits, n) => [...new Set(kits.filter(p => stack(p, n)).map(p => sticks(p)[1]))].sort((a, b) => a - b).map(gb => [n * gb, gb]);
 export function total(build, mode) {
   let sum = 0, missing = 0; const stores = new Set();
   for (const p of Object.values(build)) { const { best } = pick(p.offers, mode); if (best) { sum += best.price; stores.add(best.store); } else missing++; }
@@ -29,7 +39,7 @@ export const nextStep = build => STEPS.map(s => s[0]).find(k => !build[k] && !(k
 // The aisles of the shop. Every kind has a few big categories, and group(p) says which one a part is in, then its smaller group inside it.
 export const AISLES = {
   case: [['Mid tower', 'The usual size'], ['Large mid tower', 'More room inside'], ['Full tower', 'The biggest'], ['Small tower', 'Takes less space']],
-  board: [['For AMD Ryzen', 'AM5 and AM4'], ['For Intel Core', 'LGA1851 and LGA1700']],
+  board: [['X870E', 5], ['X870', 5], ['B850', 5], ['B840', 5], ['X670E', 5], ['X670', 5], ['B650E', 5], ['B650', 5], ['A620', 5], ['X570', 4], ['B550', 4], ['B450', 4], ['A520', 4], ['Z890', 1851], ['Q870', 1851], ['B860', 1851], ['H810', 1851], ['Z790', 1700], ['B760', 1700], ['Z690', 1700], ['B660', 1700], ['H610', 1700]].map(([c, s]) => [c, s < 9 ? `AMD AM${s}, DDR${s}` : `Intel LGA${s}`]),
   cpu: [['AMD Ryzen', 'Ryzen 3 to Ryzen 9'], ['Intel Core', 'Core i3 to Core Ultra 9']],
   cooler: [['Liquid coolers', 'Radiator and pump'], ['Air coolers', 'Heatsink and fan']],
   ram: [['DDR5', 'For newer motherboards'], ['DDR4', 'For older motherboards']],
@@ -45,14 +55,17 @@ export const KEYS = [['60%', 'Letters and numbers only'], ['65%', 'Adds arrow ke
 export const MICE = [['Small', 'Under 113 mm long'], ['Medium', '113 to 123 mm long'], ['Large', '124 mm and longer']];
 // the second way to sort monitors: by how many pictures they show each second
 export const HERTZ = [['60 to 75 Hz', 'Work and films'], ['100 to 120 Hz', 'Smooth everyday use'], ['144 to 165 Hz', 'Good for gaming'], ['175 to 210 Hz', 'Fast gaming'], ['240 to 250 Hz', 'Competitive gaming'], ['280 Hz and up', 'The fastest']];
+// motherboards by size, biggest first
+export const FORMS = [['E-ATX', 'The biggest, for large cases'], ['ATX', 'The usual full size'], ['Micro-ATX', 'Shorter, fits small cases too'], ['Mini-ITX', 'The smallest']];
+export const chipset = p => p.name.match(/\b([ABHQXZ]\d{3})(E?)/)?.slice(1).join('');
 const band = hz => HERTZ[[75, 120, 165, 210, 250, Infinity].findIndex(m => hz <= m)][0];
 // what the switch above the list says, and the categories it shows
-export const WAYS = { monitor: ['By Hz', HERTZ], keyboard: ['By size', KEYS], mouse: ['By size', MICE] };
+export const WAYS = { board: ['By size', FORMS], monitor: ['By Hz', HERTZ], keyboard: ['By size', KEYS], mouse: ['By size', MICE] };
 export function group(p, alt) {
   const f = p.fits, t = p.tag || '', n = p.name;
   if (p.kind === 'monitor') return alt ? [band(f.hz), p.brand] : [p.brand, band(f.hz)];
   if (f.size && WAYS[p.kind]) return alt ? [f.size, p.brand] : [p.brand, f.size];
-  if (p.kind === 'board') return [/^AM/.test(f.socket) ? 'For AMD Ryzen' : 'For Intel Core', `${f.socket}, ${f.mem}`];
+  if (p.kind === 'board') return alt ? [f.form, chipset(p)] : [chipset(p), f.form];
   if (p.kind === 'cpu') return p.brand === 'AMD' ? ['AMD Ryzen', /Ryzen [579]/.exec(n)?.[0] || 'Ryzen 3 and Athlon'] : ['Intel Core', /Core Ultra \d/.exec(n)?.[0] || /Core i[579]/.exec(n)?.[0] || 'Core i3 and basic'];
   if (p.kind === 'gpu') { const m = /\b(RTX|RX) (\d{4})(?: (Ti|XT|GRE)\b)?/.exec(n); return m?.[1] === 'RTX' ? ['NVIDIA GeForce', m[0]] : m ? ['AMD Radeon', m[2] < 9000 ? `RX ${m[2][0]}000 series` : m[0]] : ['Intel Arc', /Arc [AB]/.exec(n)?.[0] + ' series']; }
   if (p.kind === 'cooler') return f.rad ? ['Liquid coolers', `${f.rad} mm`] : ['Air coolers', f.height < 140 ? 'Small' : 'Tall'];

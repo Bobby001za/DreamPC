@@ -4,7 +4,8 @@ See your PC in 3D before you buy it.
 
 **Open it: https://bobby001za.github.io/DreamPC/**
 
-- 815 real PC parts, every one with a 3D model
+- 915 real PC parts, every one with a 3D model, including 225 motherboards sorted by chipset or size
+- Pick how many memory sticks you want, then how much memory, up to what your board takes
 - 88 monitors, 58 keyboards and 109 mice that stand on the desk beside your PC, sorted by brand, or by Hz or size
 - Only shows parts that fit together, and says why when one does not
 - Dated South African prices, from all stores or from Evetech only
