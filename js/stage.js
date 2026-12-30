@@ -235,7 +235,7 @@ void main(){ vec2 p=(u-.5)*vec2(wide,1.); float t=time*.32, roll=time*.028, up=b
   seats() {
     const s = this.spots(), M = s.m2?.filter(m => m[4] !== 2) || [], bay = [], out = {}; let n = 0; if (!M.length) M.push([s.ssd[0], s.ssd[1], s.ssd[2] || 0, 1, 0]);
     for (const k of drives(this.parts)) if (sata(this.parts[k].p)) bay.push(k); else { out[k] = { m: M[Math.min(n, M.length - 1)] }; n++; }
-    const q = this.room(), L = mounts({ hi: this.parts.case?.g.userData.hi || 417, psu: q.psu, top: q.top, low: q.low }, bay.map(k => this.parts[k].p.fits.bay)); bay.forEach((k, i) => out[k] = { bay: L[i], port: i }); this.nest = out;
+    const q = this.room(), L = mounts({ hi: this.parts.case?.g.userData.hi || 417, psu: q.psu, top: q.top, low: q.low, nest: this.parts.case?.p.nest }, bay.map(k => this.parts[k].p.fits.bay)); bay.forEach((k, i) => out[k] = { bay: L[i], port: i }); this.nest = out;
   }
   bayView([zone, x, , z]) { return zone === 'back' ? { ...BACKROOM.view, dist: .9, x: x / 1000 - .02, y: Math.min(.36, z / 1000 - .03) } : zone === 'cage' ? { yaw: .12, pitch: .56, dist: .78, x: x / 1000 - .03, y: .15, z: .02 } : { yaw: .1, pitch: .42, dist: .68, x: x / 1000 - .02, y: .18, z: .02 }; }
   // the way a drive or a plug is turned, from where its wide side, its far end and its face look

@@ -15,13 +15,15 @@ export const bayText = bays => bays.map(([a, b]) => [a && `${a} x 3.5"`, b && `$
 // The bays of a case in 3D. box is { hi: front end of the power supply cover, psu, top, low } and sizes lists the drives in order. Gives [zone, x, y, z] for the plug end of each drive.
 // cage: under the cover, label up, plugs to the back. shelf: flat on top of the cover. back: upright behind the board, in cases with two rooms.
 // The big drives choose first, then the small ones take what is left. When every place is full a second drive goes on top of the first, like in a real drive cage.
+// nest: places measured for one case, { big: [[x, y, z]..], thin: [[zone, x, y, z]..] }, for cases with a low, curved or sloped cover or with fans lying on it (scripts/drive_solve.js finds them).
 export function mounts(box, sizes) {
-  const { hi, psu, top = 480, low = 0 } = box, line = (n, f) => Array.from({ length: Math.max(0, n) }, (_, i) => f(i)), out = []; let big, thin;
-  if (psu) {
+  const { hi, psu, top = 480, low = 0, nest } = box, line = (n, f) => Array.from({ length: Math.max(0, n) }, (_, i) => f(i)), out = []; let big, thin;
+  if (nest) { big = nest.big.map(m => ['cage', ...m]); thin = [...nest.thin]; }
+  else if (psu) {
     const x = hi - 162, rows = Math.max(1, Math.floor((top - 18 - low - 30) / 110)), own = Math.max(1, Math.floor((top - 30 - psu - 92) / 80)), z = i => top - 72 - 110 * i; big = [0, 1, 2].flatMap(k => line(rows, i => ['back', x, 84 + 28 * k, z(i)])); const free = big.slice(sizes.filter(s => s === 3.5).length, rows).map(m => ['back', x + 40, 84, m[3]]);
     const small = k => line(own, i => ['back', x - 130, 84 + 9 * k, top - 56 - 80 * i]); thin = [...small(0), ...free, ...small(1), ...small(2), ...small(3), ...small(4)];
   } else {
-    const shelf = Math.min(5, Math.floor((hi - 20) / 78)), at = (n, z) => ['shelf', hi - 48 - 78 * n, 12, z]; big = line(hi - 63 - 112 - 51 >= 190 ? 6 : 3, i => ['cage', hi - 63 - 112 * Math.floor(i / 3), 49, 98 - 33.5 * (i % 3)]); const n = sizes.filter(s => s === 3.5).length;
+    const shelf = Math.min(5, Math.floor((hi - 20) / 78)), at = (n, z) => ['shelf', hi - 48 - 78 * n, 12, z]; big = line(hi - 63 - 112 - 51 >= 190 ? 6 : 3, i => ['cage', hi - 63 - 112 * Math.floor(i / 3), 51, 98 - 33.5 * (i % 3)]); const n = sizes.filter(s => s === 3.5).length;
     // the first place on the shelf is right above the hard drives, so it is the last one used when there are any
     thin = [...line(shelf, i => at(n ? (i + 1) % shelf : i, 137)), ...big.slice(n), ...line(shelf, i => at(i, 146))];
   }

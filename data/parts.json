@@ -95,7 +95,42 @@
    ],
    "alias": [
     "Antec C3 ARGB Mid-Tower"
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      230,
+      54,
+      36
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      213,
+      12,
+      136
+     ],
+     [
+      "cage",
+      242,
+      51,
+      62
+     ],
+     [
+      "cage",
+      234,
+      51,
+      72
+     ],
+     [
+      "cage",
+      226,
+      51,
+      84
+     ]
+    ]
+   }
   },
   {
    "id": "msi-mag-b850-tomahawk-max-wifi-ii",
@@ -562,7 +597,42 @@
    ],
    "alias": [
     "Antec C3 ARGB White"
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      230,
+      54,
+      36
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      213,
+      12,
+      136
+     ],
+     [
+      "cage",
+      242,
+      51,
+      62
+     ],
+     [
+      "cage",
+      234,
+      51,
+      72
+     ],
+     [
+      "cage",
+      226,
+      51,
+      84
+     ]
+    ]
+   }
   },
   {
    "id": "corsair-3200d-rs-argb-black",
@@ -637,7 +707,30 @@
    ],
    "alias": [
     "Corsair 3200D RS ARGB"
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      359,
+      51,
+      92
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      370,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      298,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "msi-rtx-5070-ventus-3x-oc",
@@ -4844,7 +4937,24 @@
      "ok": true,
      "url": "https://www.evetech.co.za/nantec-c6-curve-argb-mid-tower-case-black/best-deal/27069"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      350,
+      51,
+      64
+     ]
+    ],
+    "thin": [
+     [
+      "cage",
+      339,
+      51,
+      114
+     ]
+    ]
+   }
   },
   {
    "id": "antec-c5-argb-white",
@@ -5232,7 +5342,47 @@
      "ok": true,
      "url": "https://www.evetech.co.za/nantec-p30-argb-mid-tower-case-black/best-deal/27074"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      373,
+      51,
+      88
+     ],
+     [
+      373,
+      51,
+      58
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      384,
+      12,
+      136
+     ],
+     [
+      "cage",
+      389,
+      51,
+      116
+     ],
+     [
+      "cage",
+      389,
+      51,
+      47.5
+     ],
+     [
+      "cage",
+      389,
+      51,
+      39.5
+     ]
+    ]
+   }
   },
   {
    "id": "antec-c8-argb-white",
@@ -6656,7 +6806,30 @@
      "ok": true,
      "url": "https://www.evetech.co.za/ndeepcool-ch690-digital-white-pc-case/best-deal/24474"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      422,
+      51,
+      86
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      437,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      365,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "deepcool-ch780-panoramic-black",
@@ -6862,7 +7035,24 @@
      "ok": true,
      "url": "https://www.evetech.co.za/neinarex-prisma-s800-mid-tower-case-black/best-deal/24578"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      356,
+      51,
+      46
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      394,
+      12,
+      121
+     ]
+    ]
+   }
   },
   {
    "id": "einarex-prisma-s800-white",
@@ -6933,7 +7123,24 @@
      "ok": true,
      "url": "https://www.evetech.co.za/neinarex-prisma-s800-atx-mid-tower-case-white/best-deal/24579"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      356,
+      51,
+      46
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      394,
+      12,
+      121
+     ]
+    ]
+   }
   },
   {
    "id": "einarex-pulse-p800",
@@ -7721,7 +7928,47 @@
      "ok": true,
      "url": "https://www.evetech.co.za/ngamemax-n90-bk-atx-mid-tower-case/best-deal/24185"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      300,
+      51,
+      88
+     ],
+     [
+      300,
+      51,
+      56
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      390,
+      12,
+      136
+     ],
+     [
+      "cage",
+      395,
+      51,
+      50
+     ],
+     [
+      "cage",
+      395,
+      51,
+      42
+     ],
+     [
+      "cage",
+      395,
+      51,
+      34
+     ]
+    ]
+   }
   },
   {
    "id": "gamdias-talos-e3-white-argb",
@@ -8108,7 +8355,29 @@
      "ok": true,
      "url": "https://www.evetech.co.za/ngamdias-atlas-m5-cg-curved-glass-mid-tower-case-black/best-deal/27157"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      352,
+      51,
+      40
+     ],
+     [
+      245,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      395,
+      30,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "gamdias-atlas-p6-cg-black",
@@ -8791,7 +9060,41 @@
      "ok": true,
      "url": "https://www.evetech.co.za/nmsi-mag-pano-130r-pz-white-mid-tower-gaming-case/best-deal/25267"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      401,
+      51,
+      90
+     ],
+     [
+      401,
+      51,
+      60
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      416,
+      12,
+      118
+     ],
+     [
+      "shelf",
+      344,
+      12,
+      118
+     ],
+     [
+      "shelf",
+      264,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "msi-mag-forge-340r-airflow",
@@ -9191,6 +9494,70 @@
      "url": "https://www.evetech.co.za/ntryx-luca-l70-e-atx-mid-tower-gaming-case-black/best-deal/24165"
     }
    ],
+   "nest": {
+    "big": [
+     [
+      481,
+      51,
+      88
+     ],
+     [
+      481,
+      51,
+      58
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      496,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      424,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      352,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      280,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      208,
+      12,
+      136
+     ],
+     [
+      "cage",
+      497,
+      51,
+      115
+     ],
+     [
+      "cage",
+      497,
+      51,
+      47.5
+     ],
+     [
+      "cage",
+      497,
+      51,
+      39.5
+     ]
+    ]
+   },
    "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
@@ -9281,6 +9648,70 @@
      "url": "https://www.evetech.co.za/ntryx-luca-l70-e-atx-mid-tower-white/best-deal/24158"
     }
    ],
+   "nest": {
+    "big": [
+     [
+      481,
+      51,
+      88
+     ],
+     [
+      481,
+      51,
+      58
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      496,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      424,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      352,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      280,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      208,
+      12,
+      136
+     ],
+     [
+      "cage",
+      497,
+      51,
+      115
+     ],
+     [
+      "cage",
+      497,
+      51,
+      47.5
+     ],
+     [
+      "cage",
+      497,
+      51,
+      39.5
+     ]
+    ]
+   },
    "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
@@ -9637,7 +10068,47 @@
      "ok": true,
      "url": "https://www.evetech.co.za/nxigmatek-alphard-pro-arctic-mid-tower-case/best-deal/24621"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      381,
+      51,
+      94
+     ],
+     [
+      381,
+      51,
+      64
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      396,
+      12,
+      123
+     ],
+     [
+      "cage",
+      397,
+      51,
+      53.5
+     ],
+     [
+      "cage",
+      397,
+      51,
+      45.5
+     ],
+     [
+      "cage",
+      397,
+      51,
+      37.5
+     ]
+    ]
+   }
   },
   {
    "id": "xigmatek-endorphin-wd-arctic",
@@ -9795,7 +10266,35 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/thermaltake-view-270-tg-argb-e-atx-mid-tower-gaming-case/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      397,
+      51,
+      86
+     ],
+     [
+      397,
+      51,
+      56
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      412,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      340,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "thermaltake-view-270-tg-argb-snow",
@@ -9872,7 +10371,35 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/thermaltake-view-270-tg-argb-snow-e-atx-mid-tower-gaming-case/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      397,
+      51,
+      86
+     ],
+     [
+      397,
+      51,
+      56
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      412,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      340,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "thermaltake-s200-tg-argb",
@@ -46571,7 +47098,47 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/corsair-cc-9011314-ww-desktop-case/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      340,
+      51,
+      90
+     ],
+     [
+      340,
+      51,
+      58
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      428,
+      12,
+      127
+     ],
+     [
+      "shelf",
+      356,
+      12,
+      127
+     ],
+     [
+      "shelf",
+      264,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      192,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "corsair-frame-4500x-lx-r-rgb-black",
@@ -46632,7 +47199,47 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/corsair-cc-9011316-ww-desktop-case/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      340,
+      51,
+      90
+     ],
+     [
+      340,
+      51,
+      58
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      428,
+      12,
+      127
+     ],
+     [
+      "shelf",
+      356,
+      12,
+      127
+     ],
+     [
+      "shelf",
+      264,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      192,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "corsair-5000d-airflow-white",
@@ -49695,7 +50302,30 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/c500p/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      385,
+      51,
+      84
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      396,
+      12,
+      113
+     ],
+     [
+      "shelf",
+      264,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "gigabyte-c500-panoramic-white",
@@ -49764,7 +50394,30 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/c500pw/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      385,
+      51,
+      84
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      396,
+      12,
+      113
+     ],
+     [
+      "shelf",
+      264,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "gigabyte-c500-panoramic-stealth-ice",
@@ -49803,7 +50456,47 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/gigabyte-gb-c500pi-st/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      387,
+      51,
+      84
+     ],
+     [
+      387,
+      51,
+      54
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      402,
+      12,
+      113
+     ],
+     [
+      "shelf",
+      330,
+      12,
+      114
+     ],
+     [
+      "shelf",
+      262,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      190,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "gigabyte-aorus-c400-glass",
@@ -50354,7 +51047,35 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/asus-a31plus-bk/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      382,
+      51,
+      80
+     ],
+     [
+      382,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      397,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      265,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "asus-a31-plus-argb-white",
@@ -50422,7 +51143,35 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/asus-a31plus-wh/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      382,
+      51,
+      80
+     ],
+     [
+      382,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      397,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      265,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "asus-a32-plus-argb-black",
@@ -50832,7 +51581,47 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/flux-pro-w/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      440,
+      51,
+      86
+     ],
+     [
+      440,
+      51,
+      56
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      451,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      379,
+      12,
+      136
+     ],
+     [
+      "cage",
+      456,
+      51,
+      116
+     ],
+     [
+      "cage",
+      456,
+      51,
+      45.5
+     ]
+    ]
+   }
   },
   {
    "id": "antec-flux-rear-argb",
@@ -50912,7 +51701,30 @@
    "alias": [
     "Antec Flux Rear - Black"
    ],
-   "code": "0-761345-10241-4"
+   "code": "0-761345-10241-4",
+   "nest": {
+    "big": [
+     [
+      355,
+      51,
+      98
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      366,
+      12,
+      136
+     ],
+     [
+      "cage",
+      371,
+      51,
+      87.5
+     ]
+    ]
+   }
   },
   {
    "id": "antec-c8-aluminum-white",
@@ -51146,7 +51958,47 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/antec-cx700-argb-w/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      386,
+      51,
+      88
+     ],
+     [
+      386,
+      51,
+      58
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      401,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      329,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      257,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      185,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "deepcool-cg580-4f-v2-black",
@@ -51201,7 +52053,47 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/deepcool-cg580-4f-v2-argb-atx-gaming-chassis-black/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      385,
+      51,
+      80
+     ],
+     [
+      385,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      396,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      264,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      192,
+      12,
+      136
+     ],
+     [
+      "cage",
+      401,
+      51,
+      39.5
+     ]
+    ]
+   }
   },
   {
    "id": "deepcool-cg580-4f-v2-white",
@@ -51256,7 +52148,47 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/deepcool-cg580-4f-v2-argb-atx-gaming-case/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      385,
+      51,
+      80
+     ],
+     [
+      385,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      396,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      264,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      192,
+      12,
+      136
+     ],
+     [
+      "cage",
+      401,
+      51,
+      39.5
+     ]
+    ]
+   }
   },
   {
    "id": "deepcool-cg530-4f-black",
@@ -51746,7 +52678,47 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/m340-ba/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      379,
+      51,
+      80
+     ],
+     [
+      379,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      390,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      262,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      190,
+      12,
+      136
+     ],
+     [
+      "cage",
+      395,
+      51,
+      39.5
+     ]
+    ]
+   }
   },
   {
    "id": "gamdias-aura-gc4-walnut-mesh",
@@ -52067,7 +53039,30 @@
      "ok": true,
      "url": "https://www.evetech.co.za/gamdias-atlas-e1-gaming-case-white/best-deal/22391"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      381,
+      51,
+      90
+     ]
+    ],
+    "thin": [
+     [
+      "cage",
+      397,
+      51,
+      79.5
+     ],
+     [
+      "cage",
+      397,
+      51,
+      71.5
+     ]
+    ]
+   }
   },
   {
    "id": "gamdias-talos-m3-mesh-white",
@@ -52258,7 +53253,47 @@
      "ok": true,
      "url": "https://www.evetech.co.za/gamdias-athena-p3-mid-tower-case-black/best-deal/27155"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      395,
+      51,
+      88
+     ],
+     [
+      395,
+      51,
+      58
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      406,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      334,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      262,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      190,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "gamdias-atlas-m4-black",
@@ -52827,7 +53862,69 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/thermaltake-cte-t500-tg-argb-snow-e-atx-full-tower-gaming-case/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      411,
+      51,
+      88
+     ],
+     [
+      411,
+      51,
+      58
+     ],
+     [
+      305,
+      51,
+      80
+     ],
+     [
+      305,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      422,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      350,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      278,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      206,
+      12,
+      136
+     ],
+     [
+      "cage",
+      427,
+      51,
+      118
+     ],
+     [
+      "cage",
+      427,
+      51,
+      47.5
+     ]
+    ]
+   }
   },
   {
    "id": "corsair-2800x-rs-r",
@@ -52897,7 +53994,30 @@
      "ok": true,
      "url": "https://pcinternational.co.za/product/corsair-2800x-rs-r-argb-micro-atx-mini-tower-gaming-case-white/"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      379,
+      51,
+      80
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      390,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      262,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "corsair-2500x",
@@ -53134,6 +54254,56 @@
      "url": "https://pcinternational.co.za/product/lian-li-midi-tower-case-pc-o12wx/"
     }
    ],
+   "nest": {
+    "big": [
+     [
+      445,
+      51,
+      88
+     ],
+     [
+      445,
+      51,
+      58
+     ],
+     [
+      339,
+      51,
+      80
+     ],
+     [
+      339,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      456,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      384,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      312,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      240,
+      12,
+      136
+     ]
+    ]
+   },
    "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
@@ -53646,7 +54816,41 @@
      "ok": true,
      "url": "https://www.wootware.co.za/aerocool-acl-p500a-bk-frpb-p500a-argb-tempered-glass-steel-black-atx-mid-tower-desktop-chassis.html"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      391,
+      51,
+      80
+     ],
+     [
+      391,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      410,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      338,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      262,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "aerocool-p500a-white",
@@ -53732,7 +54936,41 @@
      "ok": true,
      "url": "https://www.wootware.co.za/aerocool-acl-p500a-wt-frpw-p500a-argb-tempered-glass-steel-white-atx-mid-tower-desktop-chassis.html"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      391,
+      51,
+      80
+     ],
+     [
+      391,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      410,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      338,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      262,
+      12,
+      136
+     ]
+    ]
+   }
   },
   {
    "id": "aerocool-trinity-mini-black",
@@ -54119,7 +55357,35 @@
      "ok": true,
      "url": "https://www.wootware.co.za/montech-king-15-pro-argb-curved-tempered-glass-black-micro-atx-mid-tower-desktop-chassis.html"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      369,
+      51,
+      92
+     ],
+     [
+      369,
+      51,
+      62
+     ]
+    ],
+    "thin": [
+     [
+      "cage",
+      405,
+      51,
+      51.5
+     ],
+     [
+      "cage",
+      405,
+      51,
+      43.5
+     ]
+    ]
+   }
   },
   {
    "id": "montech-sky-3-black",
@@ -54190,7 +55456,35 @@
      "ok": true,
      "url": "https://www.wootware.co.za/montech-sky-3-tempered-glass-black-atx-mid-tower-desktop-chassis.html"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      408,
+      51,
+      88
+     ],
+     [
+      408,
+      51,
+      58
+     ]
+    ],
+    "thin": [
+     [
+      "cage",
+      424,
+      51,
+      115
+     ],
+     [
+      "cage",
+      424,
+      51,
+      47.5
+     ]
+    ]
+   }
   },
   {
    "id": "huntkey-gs450c-black",
@@ -54439,6 +55733,23 @@
      "url": "https://www.wootware.co.za/huntkey-gx760a-fortune-tempered-glass-black-steel-atx-mid-tower-desktop-chassis-710-434760d4r6.html"
     }
    ],
+   "nest": {
+    "big": [
+     [
+      381,
+      51,
+      80
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      396,
+      12,
+      108
+     ]
+    ]
+   },
    "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
@@ -54518,7 +55829,35 @@
      "ok": true,
      "url": "https://www.wootware.co.za/lian-li-g99-lan207dx-00-lancool-207-digital-clear-tempered-glass-black-steel-atx-mid-tower-desktop-chassis.html"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      355,
+      51,
+      98
+     ],
+     [
+      355,
+      51,
+      68
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      366,
+      12,
+      136
+     ],
+     [
+      "cage",
+      371,
+      51,
+      57.5
+     ]
+    ]
+   }
   },
   {
    "id": "apnx-v1-black",
@@ -55615,6 +56954,80 @@
      "url": "https://www.wootware.co.za/havn-hvn-ca-hs420-06-hs-420-panoramic-unisheet-glass-black-sgcc-steel-e-atx-mid-tower-desktop-chassis.html"
     }
    ],
+   "nest": {
+    "big": [
+     [
+      482,
+      51,
+      88
+     ],
+     [
+      482,
+      51,
+      58
+     ],
+     [
+      376,
+      51,
+      80
+     ],
+     [
+      376,
+      51,
+      50
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      497,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      425,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      353,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      281,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      209,
+      12,
+      136
+     ],
+     [
+      "cage",
+      498,
+      51,
+      115
+     ],
+     [
+      "cage",
+      498,
+      51,
+      47.5
+     ],
+     [
+      "cage",
+      498,
+      51,
+      39.5
+     ]
+    ]
+   },
    "note": "Sold without fans. You can choose real ones under Case fans."
   },
   {
@@ -55695,7 +57108,59 @@
      "ok": true,
      "url": "https://www.wootware.co.za/arctic-acpcc00016a-xtender-vg-tinted-tempered-glass-black-e-atx-mid-tower-desktop-chassis.html"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      236,
+      51,
+      74
+     ],
+     [
+      236,
+      51,
+      44
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      263,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      191,
+      12,
+      136
+     ],
+     [
+      "cage",
+      256,
+      51,
+      33.5
+     ],
+     [
+      "cage",
+      248,
+      51,
+      118
+     ],
+     [
+      "cage",
+      248,
+      51,
+      110
+     ],
+     [
+      "cage",
+      248,
+      51,
+      102
+     ]
+    ]
+   }
   },
   {
    "id": "arctic-xtender-white",
@@ -55775,7 +57240,59 @@
      "ok": true,
      "url": "https://www.wootware.co.za/arctic-acpcc00014a-xtender-tinted-tempered-glass-white-e-atx-mid-tower-desktop-chassis.html"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      236,
+      51,
+      74
+     ],
+     [
+      236,
+      51,
+      44
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      263,
+      12,
+      136
+     ],
+     [
+      "shelf",
+      191,
+      12,
+      136
+     ],
+     [
+      "cage",
+      256,
+      51,
+      33.5
+     ],
+     [
+      "cage",
+      248,
+      51,
+      118
+     ],
+     [
+      "cage",
+      248,
+      51,
+      110
+     ],
+     [
+      "cage",
+      248,
+      51,
+      102
+     ]
+    ]
+   }
   },
   {
    "id": "corsair-warthog-black",
@@ -56611,7 +58128,30 @@
      "ok": true,
      "url": "https://www.wootware.co.za/msi-mag-pano-m100r-pz-black-clear-tempered-glass-steel-micro-atx-mid-tower-desktop-chassis.html"
     }
-   ]
+   ],
+   "nest": {
+    "big": [
+     [
+      411,
+      51,
+      80
+     ]
+    ],
+    "thin": [
+     [
+      "shelf",
+      438,
+      12,
+      108
+     ],
+     [
+      "shelf",
+      366,
+      12,
+      108
+     ]
+    ]
+   }
   },
   {
    "id": "msi-pro-forge-m050a-black",
